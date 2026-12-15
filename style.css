@@ -292,3 +292,6 @@ details.card::after{content:"";display:block;clear:both}
 .numerals{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:10px 0}
 .numerals span{display:flex;flex-direction:column;align-items:center;background:rgba(0,0,0,.22);border:1px solid var(--line2);border-radius:10px;padding:6px 0;font:700 14px var(--display);color:var(--terra)}
 .numerals b{font:700 26px/1.2 "Noto Naskh Arabic","Geeza Pro",serif;color:#fff3d6}
+.numerals.big{grid-template-columns:repeat(4,1fr)}
+.numerals i{font-style:normal;font:500 12px var(--sans);color:var(--mute);margin-top:2px}
+.numerals.big b{font-size:32px}
