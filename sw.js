@@ -1,0 +1,79 @@
+// Offline cache for the Egypt trip site
+var VER = '359847be';
+var CORE = ["./", "index.html", "d0104.html", "d0105.html", "d0106.html", "d0107.html", "d0109.html", "d0120.html", "tips.html", "souvenirs.html", "arabic.html", "symbols.html", "style.css", "app.js", "icon.png", "manifest.webmanifest", "evolution.jpg", "djoser.jpg", "red.jpg", "bent.jpg", "black.jpg", "crystal.jpg", "white.jpg"];
+var IMGS = ["https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/White_Desert%2C_Farafra_depression%2C_Egypt.jpg/1280px-White_Desert%2C_Farafra_depression%2C_Egypt.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Grand_Egyptian_Museum_2025.jpg/1280px-Grand_Egyptian_Museum_2025.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Tomb_of_Mehu%2C_chief_justice_and_vizier_of_King_Teti%2C_6th_dynasty%2C_ca_2345-2323_BCE%3B_Saqqara_%2883%29.jpg/1280px-Tomb_of_Mehu%2C_chief_justice_and_vizier_of_King_Teti%2C_6th_dynasty%2C_ca_2345-2323_BCE%3B_Saqqara_%2883%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Crystal_Mountain%2C_White_Desert%2C_Egypt_42.jpg/1280px-Crystal_Mountain%2C_White_Desert%2C_Egypt_42.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/In_ther_pyramid_of_Teti_1.jpg/1280px-In_ther_pyramid_of_Teti_1.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tomb_of_Queen_Meresankh_III%2C_wife_of_Khafra%2C_4th_dynasty%2C_ca._2640_BCE%3B_Giza_%2860%29.jpg/1280px-Tomb_of_Queen_Meresankh_III%2C_wife_of_Khafra%2C_4th_dynasty%2C_ca._2640_BCE%3B_Giza_%2860%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/White_Desert%2C_Rock_formations_in_desert_landscape%2C_Egypt.jpg/1280px-White_Desert%2C_Rock_formations_in_desert_landscape%2C_Egypt.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/In_Mastaba_of_Mereruka_2.jpg/1280px-In_Mastaba_of_Mereruka_2.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/By_ovedc_-_Mastaba_of_Mereruka_-19.jpg/1280px-By_ovedc_-_Mastaba_of_Mereruka_-19.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Looking_upwards%2C_along_the_Grand_Gallery%2C_inside_the_Great_Pyramid_1984_%2850535456558%29.jpg/1280px-Looking_upwards%2C_along_the_Grand_Gallery%2C_inside_the_Great_Pyramid_1984_%2850535456558%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/White_Desert%2C_Stark_desert_landscape%2C_Rock_formations%2C_Egypt.jpg/1280px-White_Desert%2C_Stark_desert_landscape%2C_Rock_formations%2C_Egypt.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Bent_Pyramid_featuring_the_original_polished_limestone_outer_casing_that_the_pyramids_used_to_have_%2814616487960%29.jpg/1280px-Bent_Pyramid_featuring_the_original_polished_limestone_outer_casing_that_the_pyramids_used_to_have_%2814616487960%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mask_of_Tutankhamun_in_2025.jpg/1280px-Mask_of_Tutankhamun_in_2025.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Hanging_Church%2C_Old_Cairo%2C_Egypt3.jpg/1280px-Hanging_Church%2C_Old_Cairo%2C_Egypt3.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Pyramid_of_Djoser_2010.jpg/1280px-Pyramid_of_Djoser_2010.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Great_Sphinx_of_Giza_%282%29.jpg/1280px-Great_Sphinx_of_Giza_%282%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Saqqara%2C_Pyramid_of_Djoser%2C_Ancient_Egypt.jpg/1280px-Saqqara%2C_Pyramid_of_Djoser%2C_Ancient_Egypt.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Inside_the_Tomb_of_Meresankh_III.jpg/1280px-Inside_the_Tomb_of_Meresankh_III.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Grand_Egyptian_Museum_Grand_Staircase.jpg/1280px-Grand_Egyptian_Museum_Grand_Staircase.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Samaan_monastery.jpg/1280px-Samaan_monastery.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Bahariya_Oasis_in_Egypt.jpg/1280px-Bahariya_Oasis_in_Egypt.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Black_Desert%2C_Egypt_06.jpg/1280px-Black_Desert%2C_Egypt_06.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_pyramid_of_Teti_5.jpg/1280px-The_pyramid_of_Teti_5.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Red_Pyramid_at_Dahshur.jpg/1280px-Red_Pyramid_at_Dahshur.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Black_Desert%2C_Egypt_12.jpg/1280px-Black_Desert%2C_Egypt_12.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Tomb_of_Mehu%2C_chief_justice_and_vizier_of_King_Teti%2C_6th_dynasty%2C_ca_2345-2323_BCE%3B_Saqqara_%2887%29.jpg/1280px-Tomb_of_Mehu%2C_chief_justice_and_vizier_of_King_Teti%2C_6th_dynasty%2C_ca_2345-2323_BCE%3B_Saqqara_%2887%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Great_Pyramid_of_Giza_Grand_Gallery.jpg/1280px-Great_Pyramid_of_Giza_Grand_Gallery.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/1280px-All_Gizah_Pyramids.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Bent_Pyramid_of_Snofru.jpg/1280px-Bent_Pyramid_of_Snofru.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Statue_of_Ramesses_II_at_the_Grand_Egyptian_Museum.jpg/1280px-Statue_of_Ramesses_II_at_the_Grand_Egyptian_Museum.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Manshiyat_naser-Garbage_City%2C_Cairo%2C_Egypt1.jpg/1280px-Manshiyat_naser-Garbage_City%2C_Cairo%2C_Egypt1.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Wall_of_cuboid_blocks%2C_Valley_Temple_of_Khafre.jpg/1280px-Wall_of_cuboid_blocks%2C_Valley_Temple_of_Khafre.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Pyramid_Texts_in_Unas%E2%80%99_Pyramid_2017.jpg/1280px-Pyramid_Texts_in_Unas%E2%80%99_Pyramid_2017.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Dahshur%2C_Red_Pyramid_%286201580430%29.jpg/1280px-Dahshur%2C_Red_Pyramid_%286201580430%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Saint_Samaan_Church.jpg/1280px-Saint_Samaan_Church.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Great_Sphinx_%28%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84%29.jpg/1280px-Great_Sphinx_%28%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Apis_Sarcophagus_of_Khabash.jpg/1280px-Apis_Sarcophagus_of_Khabash.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/By_ovedc_-_Mastaba_of_Mereruka_-10.jpg/1280px-By_ovedc_-_Mastaba_of_Mereruka_-10.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Crystal_Mountain%2C_White_Desert%2C_Egypt_03.jpg/1280px-Crystal_Mountain%2C_White_Desert%2C_Egypt_03.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Tomb_of_Mehu%2C_chief_justice_and_vizier_of_King_Teti%2C_6th_dynasty%2C_ca_2345-2323_BCE%3B_Saqqara_%2868%29.jpg/1280px-Tomb_of_Mehu%2C_chief_justice_and_vizier_of_King_Teti%2C_6th_dynasty%2C_ca_2345-2323_BCE%3B_Saqqara_%2868%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Saqqara_-_Pyramid_of_Djoser_complex_-_Heb-sed_Court_-_chapel.JPG/1280px-Saqqara_-_Pyramid_of_Djoser_complex_-_Heb-sed_Court_-_chapel.JPG", "https://upload.wikimedia.org/wikipedia/commons/5/56/Stones_piled_on_a_sacrophagus_in_the_Serapeum_of_Saqqara.png"];
+var LIBS = [
+  'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css',
+  'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js'
+];
+var PAGES_CACHE = 'pages-' + VER, MEDIA = 'media-v1', TILES = 'tiles-v1';
+
+self.addEventListener('install', function (e) {
+  e.waitUntil(caches.open(PAGES_CACHE).then(function (c) {
+    return c.addAll(CORE).then(function () {
+      return Promise.all(LIBS.map(function (u) { return c.add(new Request(u, { mode: 'cors' })).catch(function () {}); }));
+    });
+  }).then(function () { return self.skipWaiting(); }));
+});
+
+self.addEventListener('activate', function (e) {
+  e.waitUntil(caches.keys().then(function (keys) {
+    return Promise.all(keys.filter(function (k) { return k.indexOf('pages-') === 0 && k !== PAGES_CACHE; })
+      .map(function (k) { return caches.delete(k); }));
+  }).then(function () { return self.clients.claim(); }));
+});
+
+function cacheFirst(req, name) {
+  return caches.match(req).then(function (hit) {
+    if (hit) return hit;
+    return fetch(req).then(function (res) {
+      if (res && (res.ok || res.type === 'opaque')) {
+        var copy = res.clone();
+        caches.open(name).then(function (c) { c.put(req, copy); });
+      }
+      return res;
+    });
+  });
+}
+
+self.addEventListener('fetch', function (e) {
+  var req = e.request;
+  if (req.method !== 'GET') return;
+  var url = new URL(req.url);
+  if (url.hostname.indexOf('tile.openstreetmap.org') >= 0) {
+    e.respondWith(cacheFirst(req, TILES).catch(function () { return new Response('', { status: 504 }); }));
+    return;
+  }
+  if (url.hostname.indexOf('wikimedia.org') >= 0 || url.hostname === 'cdnjs.cloudflare.com' || req.destination === 'image') {
+    e.respondWith(cacheFirst(req, MEDIA));
+    return;
+  }
+  if (url.origin === self.location.origin) {
+    // pages: network first so updates show, fall back to cache offline
+    e.respondWith(fetch(req).then(function (res) {
+      var copy = res.clone();
+      caches.open(PAGES_CACHE).then(function (c) { c.put(req, copy); });
+      return res;
+    }).catch(function () {
+      return caches.match(req, { ignoreSearch: true }).then(function (hit) { return hit || caches.match('index.html'); });
+    }));
+  }
+});
+
+self.addEventListener('message', function (e) {
+  if (!e.data || e.data.type !== 'saveAll') return;
+  var client = e.source, ok = 0, fail = 0, total = CORE.length + IMGS.length + LIBS.length;
+  function tick(done) { client.postMessage({ type: 'saveProgress', ok: ok, fail: fail, total: total, done: done }); }
+  function grab(cacheName, url, opts) {
+    return caches.open(cacheName).then(function (c) {
+      return fetch(new Request(url, opts || {})).then(function (res) {
+        if (res.ok || res.type === 'opaque') { ok++; return c.put(url, res); }
+        fail++;
+      });
+    }).catch(function () { fail++; }).then(function () { if ((ok + fail) % 5 === 0) tick(false); });
+  }
+  var jobs = CORE.map(function (u) { return grab(PAGES_CACHE, u); })
+    .concat(LIBS.map(function (u) { return grab(MEDIA, u, { mode: 'cors' }); }))
+    .concat(IMGS.map(function (u) { return grab(MEDIA, u, { mode: 'no-cors' }); }));
+  e.waitUntil(Promise.all(jobs).then(function () { tick(true); }));
+});
