@@ -209,3 +209,114 @@
     }
   }
 })();
+
+// ---------- open the section a link points to (#id), used by search results
+(function () {
+  function reveal() {
+    var id = decodeURIComponent(location.hash.slice(1));
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (!el) return;
+    if (el.tagName === 'DETAILS') el.open = true;
+    var p = el.parentElement;
+    while (p) { if (p.tagName === 'DETAILS') p.open = true; p = p.parentElement; }
+    setTimeout(function () {
+      var y = el.getBoundingClientRect().top + window.scrollY - 70;
+      window.scrollTo({ top: y, behavior: 'smooth' });
+      el.classList.add('flash');
+      setTimeout(function () { el.classList.remove('flash'); }, 2200);
+    }, 60);
+  }
+  window.addEventListener('hashchange', reveal);
+  window.addEventListener('load', reveal);
+})();
+
+// ---------- site search
+(function () {
+  var box = document.getElementById('srch'), q = document.getElementById('srch-q'), res = document.getElementById('srch-r');
+  if (!box) return;
+  var data = null, loading = null;
+  function load() {
+    if (data) return Promise.resolve(data);
+    if (!loading) loading = fetch('search.json').then(function (r) { return r.json(); }).then(function (d) { data = d; return d; });
+    return loading;
+  }
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function snippet(x, terms) {
+    var low = x.toLowerCase(), pos = -1;
+    for (var i = 0; i < terms.length; i++) { var p = low.indexOf(terms[i]); if (p >= 0 && (pos < 0 || p < pos)) pos = p; }
+    var start = Math.max(0, pos - 24), s = x.slice(start, start + 90);
+    s = esc(s);
+    terms.forEach(function (t) {
+      if (!t) return;
+      s = s.replace(new RegExp(t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), function (m) { return '<mark>' + m + '</mark>'; });
+    });
+    return (start > 0 ? '…' : '') + s + (start + 90 < x.length ? '…' : '');
+  }
+  function run() {
+    var v = q.value.trim().toLowerCase();
+    if (!v) { res.innerHTML = '<p class="srch-hint">輸入關鍵字，例如：小費、廁所、聖甲蟲、駱駝、落地簽、行李</p>'; return; }
+    load().then(function (d) {
+      var terms = v.split(/\s+/).filter(Boolean), hits = [];
+      d.forEach(function (e) {
+        var t = e.t.toLowerCase(), x = e.x.toLowerCase(), score = 0;
+        for (var i = 0; i < terms.length; i++) {
+          var inT = t.indexOf(terms[i]) >= 0, inX = x.indexOf(terms[i]) >= 0;
+          if (!inT && !inX) return;
+          score += inT ? 10 : 1;
+        }
+        hits.push({ e: e, s: score });
+      });
+      hits.sort(function (a, b) { return b.s - a.s; });
+      if (!hits.length) { res.innerHTML = '<p class="srch-hint">找不到「' + esc(v) + '」，換個說法試試。</p>'; return; }
+      res.innerHTML = '<p class="srch-n">找到 ' + hits.length + ' 筆</p>' + hits.slice(0, 40).map(function (h) {
+        var e = h.e;
+        return '<a class="srch-item" href="' + e.p + '.html' + (e.a ? '#' + e.a : '') + '"><span class="srch-p">' + esc(e.l) + '</span><b>' + esc(e.t) + '</b><span class="srch-x2">' + snippet(e.x, terms) + '</span></a>';
+      }).join('');
+    }).catch(function () { res.innerHTML = '<p class="srch-hint">搜尋資料還沒載入，連上網路後再試一次。</p>'; });
+  }
+  var timer;
+  q.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 120); });
+  res.addEventListener('click', function (e) {
+    var a = e.target.closest('a.srch-item');
+    if (!a) return;
+    var url = new URL(a.href);
+    if (url.pathname === location.pathname) { e.preventDefault(); closeSearch(); location.hash = url.hash; if (url.hash === location.hash) window.dispatchEvent(new HashChangeEvent('hashchange')); }
+  });
+  window.openSearch = function () { box.hidden = false; document.body.style.overflow = 'hidden'; load(); run(); setTimeout(function () { q.focus(); }, 30); };
+  window.closeSearch = function () { box.hidden = true; document.body.style.overflow = ''; };
+  box.addEventListener('click', function (e) { if (e.target === box) closeSearch(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !box.hidden) closeSearch(); });
+})();
+
+// ---------- Arabic pronunciation (device speech, works offline)
+(function () {
+  if (!document.querySelector('.say')) return;
+  var synth = window.speechSynthesis, voice = null;
+  function pick() {
+    if (!synth) return;
+    var vs = synth.getVoices();
+    voice = vs.find(function (v) { return /^ar[-_]EG/i.test(v.lang); }) || vs.find(function (v) { return /^ar/i.test(v.lang); }) || null;
+  }
+  if (synth) { pick(); synth.onvoiceschanged = pick; }
+  function toast(msg) {
+    var t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t);
+    setTimeout(function () { t.remove(); }, 4200);
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('.say');
+    if (!b) return;
+    e.preventDefault();
+    if (!synth) { toast('這個瀏覽器不支援語音播放'); return; }
+    pick();
+    synth.cancel();
+    var u = new SpeechSynthesisUtterance(b.dataset.ar);
+    u.lang = voice ? voice.lang : 'ar-EG';
+    if (voice) u.voice = voice;
+    u.rate = 0.8;
+    b.classList.add('playing');
+    u.onend = u.onerror = function () { b.classList.remove('playing'); };
+    synth.speak(u);
+    if (!voice) toast('如果沒有聲音：iPhone 到「設定 → 輔助使用 → 朗讀內容 → 聲音」下載阿拉伯語；Android 到文字轉語音設定安裝阿拉伯語');
+  });
+})();
