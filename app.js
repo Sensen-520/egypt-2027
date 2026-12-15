@@ -53,8 +53,9 @@
     boxes.forEach(function (el) {
       var pts = JSON.parse(el.dataset.pts);
       var map = L.map(el, { scrollWheelZoom: false, tap: true });
-      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        maxZoom: 18, attribution: '© OpenStreetMap'
+      L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+        maxZoom: 19, subdomains: 'abcd',
+        attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> © <a href="https://carto.com/attributions">CARTO</a>'
       }).addTo(map);
       var ll = [];
       pts.forEach(function (p, i) {
@@ -90,7 +91,7 @@
         var d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
         now.innerHTML = '<div class="now-card"><p class="now-k">距離出發（1/4 18:40 桃園起飛）還有</p>' +
           '<div class="count"><div><b>' + d + '</b><span>天</span></div><div><b>' + h + '</b><span>時</span></div><div><b>' + m + '</b><span>分</span></div><div><b>' + sec + '</b><span>秒</span></div></div>' +
-          '<p style="margin:10px 0 0"><a class="btn" href="d0104.html">先看第一天 ›</a></p></div>';
+          '<p style="margin:12px 0 0;display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="d0104.html">先看第一天 ›</a><a class="btn" style="background:transparent;color:#f1d27a;border:1px solid rgba(212,175,55,.5);box-shadow:none" href="weather.html">看天氣</a></p></div>';
         return;
       }
       var today = cairoDate();
@@ -110,6 +111,82 @@
     setInterval(render, 1000);
     setInterval(mark, 60000);
   }
+
+
+  // ---------- weather (Open-Meteo live forecast, cached for offline)
+  (function () {
+    var WX = window.WX; if (!WX) return;
+    var C = WX.climate, keys = Object.keys(C);
+    var EXTRA = { bahariya: ['2027-01-07'], aswan: ['2027-01-09', '2027-01-10', '2027-01-11'], sharm: ['2027-01-19'], white: [], abusimbel: [] };
+    function tripDates(loc) {
+      var out = (EXTRA[loc] || []).slice();
+      Object.keys(WX.dayloc).forEach(function (d) { if (WX.dayloc[d] === loc && out.indexOf(d) < 0) out.push(d); });
+      return out.sort();
+    }
+    function icon(code) {
+      var n = code <= 1 ? 'noon' : (code >= 51 && code <= 67) || (code >= 80 && code <= 99) ? 'rain' : 'cloud';
+      return '<svg class="ic" aria-hidden="true"><use href="#i-' + n + '"/></svg>';
+    }
+    function md(d) { return (+d.slice(5, 7)) + '/' + (+d.slice(8, 10)); }
+    function cairoToday() {
+      return new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    }
+    function row(d, f, label) {
+      return '<div class="fc"><span class="d">' + (label || md(d)) + '</span>' + icon(f.c) +
+        '<span class="t"><b>' + Math.round(f.hi) + '°</b> / <span>' + Math.round(f.lo) + '°</span></span>' +
+        '<span class="p">降雨 ' + (f.p == null ? '–' : f.p + '%') + '・風 ' + Math.round(f.w) + ' km/h</span></div>';
+    }
+    function apply(data, stamp) {
+      var today = cairoToday();
+      document.querySelectorAll('.dc-wx[data-loc]').forEach(function (el) {
+        var f = data[el.dataset.loc] && data[el.dataset.loc][el.dataset.date];
+        if (f) { el.textContent = '預報 ' + Math.round(f.hi) + '° / ' + Math.round(f.lo) + '°'; el.classList.add('live'); }
+      });
+      document.querySelectorAll('.wx-mini[data-loc]').forEach(function (el) {
+        var d = data[el.dataset.loc] || {}, html = '';
+        el.dataset.dates.split(',').forEach(function (dt) { if (d[dt]) html += row(dt, d[dt]); });
+        if (html) {
+          el.querySelector('.wx-live').innerHTML = '<div class="fc-h">即時預報</div>' + html;
+          var tag = el.querySelector('.wx-tag'); tag.textContent = '有預報了'; tag.classList.add('live');
+        }
+      });
+      document.querySelectorAll('.wx[data-loc]').forEach(function (el) {
+        var loc = el.dataset.loc, d = data[loc] || {}, html = '';
+        tripDates(loc).forEach(function (dt) { if (d[dt]) html += row(dt, d[dt]); });
+        if (html) html = '<div class="fc-h">你們在這裡的那幾天：即時預報</div>' + html;
+        else if (d[today]) html = '<div class="fc-h">現在這裡的天氣（今天 ' + md(today) + ' 的預報）</div>' + row(today, d[today], '今天');
+        el.querySelector('.wx-live').innerHTML = html;
+      });
+      var st = document.getElementById('wx-status');
+      if (st && stamp) {
+        var t = new Date(stamp);
+        st.textContent = '預報更新時間：' + (t.getMonth() + 1) + '/' + t.getDate() + ' ' + String(t.getHours()).padStart(2, '0') + ':' + String(t.getMinutes()).padStart(2, '0') + (navigator.onLine ? '' : '（離線，顯示上次的資料）');
+      }
+    }
+    var cached = null;
+    try { cached = JSON.parse(localStorage.getItem('wx-fc') || 'null'); } catch (e) {}
+    if (cached && cached.data) apply(cached.data, cached.t);
+    if (!navigator.onLine || (cached && Date.now() - cached.t < 2 * 3600 * 1000)) return;
+    var lat = keys.map(function (k) { return C[k].lat; }).join(','), lon = keys.map(function (k) { return C[k].lon; }).join(',');
+    var el = keys.map(function (k) { return k === 'sinai' ? 2285 : 'nan'; }).join(',');
+    fetch('https://api.open-meteo.com/v1/forecast?latitude=' + lat + '&longitude=' + lon + '&elevation=' + el +
+      '&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code,wind_speed_10m_max&forecast_days=16&timezone=Africa%2FCairo')
+      .then(function (r) { return r.json(); })
+      .then(function (arr) {
+        if (!Array.isArray(arr)) arr = [arr];
+        var data = {};
+        arr.forEach(function (res, i) {
+          var dd = res.daily, o = {};
+          dd.time.forEach(function (t, j) {
+            o[t] = { hi: dd.temperature_2m_max[j], lo: dd.temperature_2m_min[j], p: dd.precipitation_probability_max[j], c: dd.weather_code[j], w: dd.wind_speed_10m_max[j] };
+          });
+          data[keys[i]] = o;
+        });
+        var rec = { t: Date.now(), data: data };
+        try { localStorage.setItem('wx-fc', JSON.stringify(rec)); } catch (e) {}
+        apply(data, rec.t);
+      }).catch(function () {});
+  })();
 
   // ---------- save everything for offline
   var btn = document.getElementById('saveAll'), msg = document.getElementById('saveMsg');
