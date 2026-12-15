@@ -394,3 +394,5 @@ button.say.playing{background:var(--gold);box-shadow:0 0 12px rgba(212,175,55,.6
 .stay-note{font-size:13.5px;color:var(--ivory);margin:8px 0 0;padding-top:8px;border-top:1px solid var(--line2)}
 .stay-links{display:flex;gap:16px;margin:8px 0 0;font-size:14px}
 .stay-links a{color:var(--gold2);text-decoration:none}
+.cash-total.aow{background:linear-gradient(135deg,rgba(70,160,200,.22),rgba(70,160,200,.05));border-color:#5fb4d6}
+.cash-total.aow b{font-size:19px}
