@@ -376,3 +376,21 @@ button.say.playing{background:var(--gold);box-shadow:0 0 12px rgba(212,175,55,.6
 .cashcard b{font:900 18px/1.35 var(--serif);color:#fff3d6}
 .cashcard span{grid-column:1;font-size:13.5px;color:var(--mute)}
 .cashcard em{grid-row:1/3;grid-column:2;font-style:normal;font-size:24px;color:var(--gold)}
+
+/* day-page lodging */
+.staybox{margin:18px 0}
+.stay{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0}
+.stay-text{display:flex;gap:8px;align-items:center;color:var(--ivory);font-size:15px}
+.stay-text .ic{color:var(--gold);flex:none}
+.stay-h{display:flex;flex-direction:column;gap:1px;margin-bottom:6px}
+.stay-h em{font-style:normal;font-size:12.5px;color:var(--gold);letter-spacing:.04em}
+.stay-out .stay-h em{color:var(--mute)}
+.stay-h b{font:700 17px/1.35 var(--serif);color:#fff3d6}
+.stay-h span{font-size:13px;color:var(--mute)}
+.stay ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:4px 10px}
+.stay li{font-size:14px;line-height:1.5}
+.stay li b{display:block;font-size:11.5px;color:var(--gold);font-weight:600}
+.stay li a{color:var(--ivory)}
+.stay-note{font-size:13.5px;color:var(--ivory);margin:8px 0 0;padding-top:8px;border-top:1px solid var(--line2)}
+.stay-links{display:flex;gap:16px;margin:8px 0 0;font-size:14px}
+.stay-links a{color:var(--gold2);text-decoration:none}
