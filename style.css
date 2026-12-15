@@ -295,3 +295,10 @@ details.card::after{content:"";display:block;clear:both}
 .numerals.big{grid-template-columns:repeat(4,1fr)}
 .numerals i{font-style:normal;font:500 12px var(--sans);color:var(--mute);margin-top:2px}
 .numerals.big b{font-size:32px}
+a.tl-link{color:#fff3d6;text-decoration:none;border-bottom:1px dashed var(--gold);padding-bottom:1px}
+a.tl-link::after{content:" ↗";font-size:.75em;color:var(--gold)}
+.fl-sum li em{text-align:right;line-height:1.3}
+.fl-sum li em small{display:block;font:600 13px var(--display);color:#7fe0d4}
+.bagnote{background:rgba(217,119,74,.08);border:1px solid rgba(217,119,74,.45);border-radius:14px;padding:2px 14px 10px;margin-top:18px}
+.bagnote .sec{margin-top:14px}
+.bagnote b{color:#ffd9a8}
