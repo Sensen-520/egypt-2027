@@ -197,11 +197,12 @@ domeWire.scale.copy(dome.scale); domeWire.position.copy(dome.position); domeG.ad
 // ---------- small temple of Hathor and Nefertari (about 100 m north-east), simplified
 const small = new THREE.Group(); scene.add(small);
 small.position.set(-2, 0, 100);
-box(30, 20, 40, rockM, 15, 10, 0, small);
-box(6, 20, 32, rockDark, -3, 10, 0, small);
+const sRock = M(0xc9a172), sDark = M(0xa47c52), sStat = M(0xd8b585);
+box(30, 20, 40, sRock, 15, 10, 0, small);
+box(6, 20, 32, sDark, -3, 10, 0, small);
 for (let i = 0; i < 6; i++) { // 4 Ramesses + 2 Nefertari standing figures ~10 m
   const z = -12.5 + i * 5; const nef = (i === 1 || i === 4);
-  box(2, 10.2, 2.2, nef ? M(0xe0c49a) : statueM, -6.6, 5.6, z, small);
+  box(2, 10.2, 2.2, nef ? M(0xeccb9c) : sStat, -6.6, 5.6, z, small);
 }
 
 // ---------- the 22 February / 22 October sunbeam
@@ -253,10 +254,10 @@ function placeLabels() {
 // ---------- views & buttons
 function view(p, t) { camera.position.set(...p); controls.target.set(...t); controls.update(); }
 const views = {
-  persp: [[-55, 42, -70], [18, 9, 0]],
+  persp: [[-40, 38, 78], [20, 9, 0]],
   front: [[-95, 16, 0], [0, 14, 0]],
-  side: [[20, 14, -95], [20, 10, 0]],
-  top: [[20, 150, -10], [20, 0, 0]],
+  side: [[22, 13, 90], [22, 10, 0]],
+  top: [[20, 150, 10], [20, 0, 0]],
 };
 const fit = () => { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); };
 addEventListener('resize', fit); fit();
@@ -264,7 +265,7 @@ view(...views.persp);
 const tg = (id, fn) => { const b = document.getElementById(id); b.onclick = () => { b.classList.toggle('on'); fn(b.classList.contains('on')); }; };
 tg('bCut', on => { cutOn = on; setClip(); });
 tg('bDome', on => { domeG.visible = on; });
-tg('bSun', on => { sunG.visible = on; if (on) view([-20, 30, -60], [25, 6, 0]); });
+tg('bSun', on => { sunG.visible = on; if (on) view([-10, 24, 62], [22, 6, 0]); });
 tg('bSmall', on => { small.visible = on; });
 document.getElementById('bFront').onclick = () => view(...views.front);
 document.getElementById('bSide').onclick = () => view(...views.side);
