@@ -2,7 +2,7 @@
   'use strict';
   // ---------- offline (service worker)
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('sw.js').catch(function () {});
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(function () {});
   }
 
   // ---------- lightbox
