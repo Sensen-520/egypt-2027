@@ -221,10 +221,13 @@
     var p = el.parentElement;
     while (p) { if (p.tagName === 'DETAILS') p.open = true; p = p.parentElement; }
     setTimeout(function () {
-      var y = el.getBoundingClientRect().top + window.scrollY - 70;
+      var off = 70, card = el.closest && el.closest('details.card[open]');
+      if (card && card !== el) { var sm = card.querySelector(':scope>summary'); if (sm) off = 54 + sm.offsetHeight + 16; }
+      var tgt = (el.tagName === 'SPAN' && !el.textContent.trim() && el.parentElement) ? el.parentElement : el;
+      var y = tgt.getBoundingClientRect().top + window.scrollY - off;
       window.scrollTo({ top: y, behavior: 'smooth' });
-      el.classList.add('flash');
-      setTimeout(function () { el.classList.remove('flash'); }, 2200);
+      tgt.classList.add('flash');
+      setTimeout(function () { tgt.classList.remove('flash'); }, 2200);
     }, 60);
   }
   window.addEventListener('hashchange', reveal);
