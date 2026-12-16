@@ -429,5 +429,5 @@ figure.ph img{max-height:70vh;object-fit:cover}
 a[href="#asmap"]{color:var(--gold2);text-decoration:none}
 span[id^="as"]{scroll-margin-top:120px}
 
-[id^="as"]:not(#asmap),[id^="sm"]:not(#smmap){display:block;scroll-margin-top:var(--asoff,120px)}
-#asmap,#smmap{scroll-margin-top:var(--asoff,120px)}
+[id^="as"]:not(#asmap),[id^="sm"]:not(#smmap),[id^="pl"]:not(#plmap){display:block;scroll-margin-top:var(--asoff,120px)}
+#asmap,#smmap,#plmap{scroll-margin-top:var(--asoff,120px)}
