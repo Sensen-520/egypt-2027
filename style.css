@@ -414,3 +414,11 @@ figure.ph figcaption{display:flex;flex-direction:column;gap:2px}
 figure.ph .cr{font-size:11px;opacity:.7}
 figure.ph .cr a{color:inherit}
 figure.ph img{max-height:70vh;object-fit:cover}
+
+/* Abu Simbel overview map */
+.asmap{margin:12px -4px 4px;border-radius:14px;overflow-x:auto;overflow-y:hidden;border:1px solid var(--line);-webkit-overflow-scrolling:touch}
+.asmap svg{display:block;width:100%;min-width:760px;height:auto}
+.asmap a.mk{cursor:pointer}
+.asmap a.mk:hover circle{fill:#fff3d6}
+a[href="#asmap"]{color:var(--gold2);text-decoration:none}
+span[id^="as"]{scroll-margin-top:120px}
