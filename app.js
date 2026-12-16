@@ -320,3 +320,18 @@
     if (!voice) toast('如果沒有聲音：iPhone 到「設定 → 輔助使用 → 朗讀內容 → 聲音」下載阿拉伯語；Android 到文字轉語音設定安裝阿拉伯語');
   });
 })();
+
+// ---------- "收起" button at the bottom of every open card, so long cards can be closed without scrolling back up
+(function () {
+  document.querySelectorAll('details.card').forEach(function (d) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'card-close'; b.textContent = '收起 ▲';
+    b.addEventListener('click', function () {
+      d.open = false;
+      var s = d.querySelector('summary');
+      var y = (s || d).getBoundingClientRect().top + window.scrollY - 70;
+      if (y < window.scrollY) window.scrollTo({ top: y, behavior: 'smooth' });
+    });
+    d.appendChild(b);
+  });
+})();

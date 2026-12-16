@@ -404,3 +404,9 @@ table.budget td{padding:8px;border-bottom:1px solid var(--line2);line-height:1.5
 table.budget .n{text-align:right;white-space:nowrap}
 table.budget .d{white-space:nowrap;color:var(--gold);width:1%}
 table.budget tr.sum td{font-weight:700;color:#fff3d6;background:rgba(212,175,55,.1)}
+
+/* close button at bottom of open cards */
+.card-close{display:block;margin:14px auto 2px;padding:8px 22px;border-radius:20px;border:1px solid var(--line);background:rgba(212,175,55,.1);color:var(--gold2);font:600 14px var(--sans);cursor:pointer}
+.card-close:active{background:rgba(212,175,55,.25)}
+details.card[open]>summary{position:sticky;top:54px;z-index:5;background:#171c38;box-shadow:0 6px 12px rgba(0,0,0,.35);border-radius:var(--r) var(--r) 0 0}
+details.card>.card-close{margin:14px auto 14px}
