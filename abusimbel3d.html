@@ -92,10 +92,8 @@ function box(w, h, d, mat, x, y, z, parent = scene) {
 // ---------- ground, lake
 const ground = new THREE.Mesh(new THREE.PlaneGeometry(240, 400), sandM);
 ground.rotation.x = -Math.PI / 2; ground.position.set(95, 0, 0); ground.receiveShadow = true; scene.add(ground);
-const shore = new THREE.Mesh(new THREE.PlaneGeometry(30, 400), sandM);
-shore.rotation.x = -Math.PI / 2 + 0.06; shore.position.set(-40, -0.8, 0); scene.add(shore);
 const lake = new THREE.Mesh(new THREE.PlaneGeometry(300, 400), lakeM);
-lake.rotation.x = -Math.PI / 2; lake.position.set(-205, -1.6, 0); scene.add(lake);
+lake.rotation.x = -Math.PI / 2; lake.position.set(-175, -0.15, 0); scene.add(lake);
 
 // ---------- the mountain block with the temple carved out
 // Built from solid slabs around the hollow rooms so that the cut shows real voids.
@@ -223,10 +221,9 @@ const labels = [
   { t: '倒下的頭像', s: '', p: [-15, 3.5, -6.5], d: '左邊數來第二尊坐像掉下來的頭和上半身。' },
   { t: '狒狒雕帶', s: '', p: [-9.6, 32, 10], d: '正面最上方一整排舉手迎接日出的狒狒，面朝東方。' },
   { t: '拉–哈拉胡提', s: '入口上方', p: [-1, 15.5, 0], d: '入口正上方壁龕裡的鷹頭太陽神。旁邊的權杖和真理女神瑪特，合起來拼出拉美西斯二世的王名。' },
-  { t: '大柱廳', s: '18×16.7 m・8 根奧西里斯柱', p: [14, 11.5, 0], d: '長 18 公尺、寬 16.7 公尺。兩排共八根柱子，前面都是扮成冥王奧西里斯的拉美西斯二世立像。北牆（進門右手邊）是卡迭石戰役浮雕。' },
-  { t: '第二柱廳', s: '4 根方柱', p: [29, 9.5, 0], d: '四根方柱的小廳，牆上是法老和王后向神明獻祭的場面。' },
-  { t: '前室', s: '', p: [35.7, 7.5, 0], d: '通往聖殿前的橫向小室。' },
-  { t: '聖殿', s: '最深處・四尊神像', p: [44, 8, 0], d: '由南到北：普塔赫、阿蒙–拉、神化的拉美西斯二世、拉–哈拉胡提。每年 2/22、10/22 前後清晨，陽光直射進來照亮其中三尊，只有冥界之神普塔赫留在黑暗中。' },
+  { t: '大柱廳', s: '18×16.7 m', p: [14, 12, 0], d: '長 18 公尺、寬 16.7 公尺。兩排共八根柱子，前面都是扮成冥王奧西里斯的拉美西斯二世立像。北牆（進門右手邊）是卡迭石戰役浮雕。' },
+  { t: '第二柱廳', s: '', p: [29, 6, 0], d: '四根方柱的小廳，牆上是法老和王后向神明獻祭的場面。' },
+  { t: '聖殿', s: '四尊神像', p: [44, 9.5, 0], d: '由南到北：普塔赫、阿蒙–拉、神化的拉美西斯二世、拉–哈拉胡提。每年 2/22、10/22 前後清晨，陽光直射進來照亮其中三尊，只有冥界之神普塔赫留在黑暗中。' },
   { t: '人造圓頂', s: '跨距 55 m・高 19 m', p: [30, 40, 0], dome: true, d: '1960 年代搬遷後，神殿上方蓋了一座混凝土圓頂，再鋪上岩石做成假山。神殿整體往上移 65 公尺、往後移 208 公尺。' },
   { t: '小神殿', s: '約 100 m 外', p: [-8, 13, 100], small: true, d: '獻給哈托爾女神和王后奈菲爾塔利。正面六尊約 10 公尺的立像中，兩尊是王后，和國王一樣高。' },
   { t: '納瑟湖', s: '', p: [-60, 2, -30], d: '亞斯文高壩蓄水後形成的人工湖，神殿原址就淹在湖下面。' },
