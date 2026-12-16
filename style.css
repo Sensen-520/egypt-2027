@@ -410,3 +410,7 @@ table.budget tr.sum td{font-weight:700;color:#fff3d6;background:rgba(212,175,55,
 .card-close:active{background:rgba(212,175,55,.25)}
 details.card[open]>summary{position:sticky;top:54px;z-index:5;background:#171c38;box-shadow:0 6px 12px rgba(0,0,0,.35);border-radius:var(--r) var(--r) 0 0}
 details.card>.card-close{margin:14px auto 14px}
+figure.ph figcaption{display:flex;flex-direction:column;gap:2px}
+figure.ph .cr{font-size:11px;opacity:.7}
+figure.ph .cr a{color:inherit}
+figure.ph img{max-height:70vh;object-fit:cover}
