@@ -1,0 +1,537 @@
+{
+ "facade": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/The_great_temple_of_Abu_simbel..JPG/1280px-The_great_temple_of_Abu_simbel..JPG",
+  "credit": "Abumalek ahmed mohamed／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_great_temple_of_Abu_simbel..JPG"
+ },
+ "baboon": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Abu_Simbel_1999_14.jpg",
+  "credit": "LBM1948／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_1999_14.jpg"
+ },
+ "capt": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Abu_Simbel_African_Captives_%289794491275%29.jpg/1280px-Abu_Simbel_African_Captives_%289794491275%29.jpg",
+  "credit": "Gary Todd／CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_African_Captives_%289794491275%29.jpg"
+ },
+ "osir": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Temple_of_Rameses_II%2C_eight_Osiris_pillars.jpg/1280px-Temple_of_Rameses_II%2C_eight_Osiris_pillars.jpg",
+  "credit": "Dennis G. Jarvis／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Rameses_II%2C_eight_Osiris_pillars.jpg"
+ },
+ "kad": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_74-76_HDR.jpg/1280px-Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_74-76_HDR.jpg",
+  "credit": "Diego Delso／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_74-76_HDR.jpg"
+ },
+ "sanct": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Abu_Simbel_temple%2C_four_statues_of_divinities_in_sanctuary.jpg",
+  "credit": "UNESCO／CC BY-SA 3.0 IGO",
+  "page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_temple%2C_four_statues_of_divinities_in_sanctuary.jpg"
+ },
+ "small": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Templo_de_Nefertari%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_153.jpg/1280px-Templo_de_Nefertari%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_153.jpg",
+  "credit": "Diego Delso／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Templo_de_Nefertari%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_153.jpg"
+ },
+ "hpil": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Flickr_-_archer10_%28Dennis%29_-_Egypt-10C-057.jpg/1280px-Flickr_-_archer10_%28Dennis%29_-_Egypt-10C-057.jpg",
+  "credit": "Dennis G. Jarvis／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_%28Dennis%29_-_Egypt-10C-057.jpg"
+ },
+ "cow": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Egypt-10C-043_%282216685467%29.jpg/1280px-Egypt-10C-043_%282216685467%29.jpg",
+  "credit": "Dennis G. Jarvis／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Egypt-10C-043_%282216685467%29.jpg"
+ },
+ "move": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Work_in_progress_in_front_of_the_Great_Temple.jpg",
+  "credit": "UNESCO／CC BY-SA 3.0 IGO",
+  "page": "https://commons.wikimedia.org/wiki/File:Work_in_progress_in_front_of_the_Great_Temple.jpg"
+ },
+ "dome": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Abu_Simbel_-_Ramses_II_temple_dome.jpg/1280px-Abu_Simbel_-_Ramses_II_temple_dome.jpg",
+  "credit": "E. Bonetti Rimatroko／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_-_Ramses_II_temple_dome.jpg"
+ },
+ "niche": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Re-Harachte_04.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Re-Harachte_04.jpg",
+  "credit": "Olaf Tausch／CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Re-Harachte_04.jpg"
+ },
+ "sema": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/H%C3%A2py_Sema-Taouy_Abou_Simbel.JPG/1280px-H%C3%A2py_Sema-Taouy_Abou_Simbel.JPG",
+  "credit": "Rémih／CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:H%C3%A2py_Sema-Taouy_Abou_Simbel.JPG"
+ },
+ "lake": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Abu_Simbel_Egypt_16.jpg/1280px-Abu_Simbel_Egypt_16.jpg",
+  "credit": "Karelj／Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_Egypt_16.jpg"
+ },
+ "p_view": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/The-Temple-of-Philae-on-Agilika-Island.jpg",
+  "credit": "Ivan Marcialis／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The-Temple-of-Philae-on-Agilika-Island.jpg"
+ },
+ "p_nect": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/The_Kiosk_of_Nectanebo_I%2C_Philae%2C_Egypt_%2849820951481%29.jpg/1280px-The_Kiosk_of_Nectanebo_I%2C_Philae%2C_Egypt_%2849820951481%29.jpg",
+  "credit": "Carole Raddato／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Kiosk_of_Nectanebo_I%2C_Philae%2C_Egypt_%2849820951481%29.jpg"
+ },
+ "p_colon": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Forecourt_of_the_Temple_of_Isis_with_western_colonnade%2C_Philae%2C_Egypt_%2849812285203%29.jpg/1280px-Forecourt_of_the_Temple_of_Isis_with_western_colonnade%2C_Philae%2C_Egypt_%2849812285203%29.jpg",
+  "credit": "Carole Raddato／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Forecourt_of_the_Temple_of_Isis_with_western_colonnade%2C_Philae%2C_Egypt_%2849812285203%29.jpg"
+ },
+ "p_pylon": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/First_pylon_decorated_with_reliefs_by_Nectanebo_holding_enemies_by_their_hair-_Temple_of_Isis_%2814284187560%29.jpg/1280px-First_pylon_decorated_with_reliefs_by_Nectanebo_holding_enemies_by_their_hair-_Temple_of_Isis_%2814284187560%29.jpg",
+  "credit": "Jorge Láscar／CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:First_pylon_decorated_with_reliefs_by_Nectanebo_holding_enemies_by_their_hair-_Temple_of_Isis_%2814284187560%29.jpg"
+ },
+ "p_mammisi": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/The_Hathor-headed_columns_of_the_Mammisi_%28birth_house%29%2C_Philae%2C_Egypt_%2849812289983%29.jpg/1280px-The_Hathor-headed_columns_of_the_Mammisi_%28birth_house%29%2C_Philae%2C_Egypt_%2849812289983%29.jpg",
+  "credit": "Carole Raddato／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Hathor-headed_columns_of_the_Mammisi_%28birth_house%29%2C_Philae%2C_Egypt_%2849812289983%29.jpg"
+ },
+ "p_cap": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/A_floral_column_capital_from_the_western_colonnade_of_the_forecourt_of_the_Temple_of_Isis%2C_Philae%2C_Egypt_%2849812834781%29.jpg/1280px-A_floral_column_capital_from_the_western_colonnade_of_the_forecourt_of_the_Temple_of_Isis%2C_Philae%2C_Egypt_%2849812834781%29.jpg",
+  "credit": "Carole Raddato／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_floral_column_capital_from_the_western_colonnade_of_the_forecourt_of_the_Temple_of_Isis%2C_Philae%2C_Egypt_%2849812834781%29.jpg"
+ },
+ "p_cross": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Flickr_-_schmuela_-_Coptic_cross_inside_a_wreath.jpg",
+  "credit": "Karen Green／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_schmuela_-_Coptic_cross_inside_a_wreath.jpg"
+ },
+ "p_trajan": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Philae_Temple_R01.jpg/1280px-Philae_Temple_R01.jpg",
+  "credit": "Marc Ryckaert／CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Philae_Temple_R01.jpg"
+ },
+ "p_flood": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/S10.08_Philae%2C_image_9946.jpg/1280px-S10.08_Philae%2C_image_9946.jpg",
+  "credit": "William Henry Goodyear／Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:S10.08_Philae%2C_image_9946.jpg"
+ },
+ "fam": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Abu_Simbel_1999_12.jpg",
+  "credit": "LBM1948／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_1999_12.jpg"
+ },
+ "graf": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Abu_Simbel_1999_12.jpg",
+  "credit": "LBM1948／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_1999_12.jpg"
+ },
+ "south": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_20.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_20.jpg",
+  "credit": "Olaf Tausch／CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_20.jpg"
+ },
+ "sun": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Sonnenwunder_10.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Sonnenwunder_10.jpg",
+  "credit": "Olaf Tausch／CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Sonnenwunder_10.jpg"
+ },
+ "crown": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Kleiner_Tempel_%28Abu_Simbel%29_Vorraum_17.jpg/1280px-Kleiner_Tempel_%28Abu_Simbel%29_Vorraum_17.jpg",
+  "credit": "Olaf Tausch／CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kleiner_Tempel_%28Abu_Simbel%29_Vorraum_17.jpg"
+ },
+ "hathor": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Kleiner_Tempel_%28Abu_Simbel%29_Vorraum_13.jpg/1280px-Kleiner_Tempel_%28Abu_Simbel%29_Vorraum_13.jpg",
+  "credit": "Olaf Tausch／CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kleiner_Tempel_%28Abu_Simbel%29_Vorraum_13.jpg"
+ },
+ "p_sanct": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Pedestal_placed_by_Ptolemy_III_for_the_image_of_Isis_and_her_sacred_barque_%2814284127429%29.jpg/1280px-Pedestal_placed_by_Ptolemy_III_for_the_image_of_Isis_and_her_sacred_barque_%2814284127429%29.jpg",
+  "credit": "Jorge Láscar／CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pedestal_placed_by_Ptolemy_III_for_the_image_of_Isis_and_her_sacred_barque_%2814284127429%29.jpg"
+ },
+ "s_sanct": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Kleiner_Tempel_%28Abu_Simbel%29_Heiligtum_05.jpg/1280px-Kleiner_Tempel_%28Abu_Simbel%29_Heiligtum_05.jpg",
+  "credit": "Olaf Tausch／CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kleiner_Tempel_%28Abu_Simbel%29_Heiligtum_05.jpg"
+ },
+ "p_hapi": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/North_wall_of_the_Gate_of_Hadrian_with_a_representation_of_the_Nile_god_Hapi_crouched_in_his_cave_and_surrounded_by_a_serpent%2C_Philae%2C_Egypt_%2849812288128%29.jpg/1280px-North_wall_of_the_Gate_of_Hadrian_with_a_representation_of_the_Nile_god_Hapi_crouched_in_his_cave_and_surrounded_by_a_serpent%2C_Philae%2C_Egypt_%2849812288128%29.jpg",
+  "credit": "Carole Raddato／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:North_wall_of_the_Gate_of_Hadrian_with_a_representation_of_the_Nile_god_Hapi_crouched_in_his_cave_and_surrounded_by_a_serpent%2C_Philae%2C_Egypt_%2849812288128%29.jpg"
+ },
+ "p_esmet": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/The_Graffito_of_Esmet-Akhom%2C_the_last_known_inscription_written_in_Egyptian_hieroglyphs%2C_inscribed_on_Hadrian%27s_Gate_in_AD_394%2C_Philae%2C_Egypt_%2849833569016%29.jpg/1280px-The_Graffito_of_Esmet-Akhom%2C_the_last_known_inscription_written_in_Egyptian_hieroglyphs%2C_inscribed_on_Hadrian%27s_Gate_in_AD_394%2C_Philae%2C_Egypt_%2849833569016%29.jpg",
+  "credit": "Carole Raddato／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Graffito_of_Esmet-Akhom%2C_the_last_known_inscription_written_in_Egyptian_hieroglyphs%2C_inscribed_on_Hadrian%27s_Gate_in_AD_394%2C_Philae%2C_Egypt_%2849833569016%29.jpg"
+ },
+ "p_bes": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Bes_lyra_Philae.JPG/1280px-Bes_lyra_Philae.JPG",
+  "credit": "Rémih／CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bes_lyra_Philae.JPG"
+ },
+ "p_hathT": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/The_Temple_of_Hathor%2C_decorated_under_Ptolemy_VI%2C_Ptolemy_VIII%2C_and_Augustus%2C_Philae%2C_Egypt_%2849813133397%29.jpg/1280px-The_Temple_of_Hathor%2C_decorated_under_Ptolemy_VI%2C_Ptolemy_VIII%2C_and_Augustus%2C_Philae%2C_Egypt_%2849813133397%29.jpg",
+  "credit": "Carole Raddato／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Temple_of_Hathor%2C_decorated_under_Ptolemy_VI%2C_Ptolemy_VIII%2C_and_Augustus%2C_Philae%2C_Egypt_%2849813133397%29.jpg"
+ },
+ "p_hypo": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Hypostyl_hall_Philae.JPG/1280px-Hypostyl_hall_Philae.JPG",
+  "credit": "Rémih／CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hypostyl_hall_Philae.JPG"
+ },
+ "g_all": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Egypt-17-all_the_pyramids_%286493733919%29.jpg/1280px-Egypt-17-all_the_pyramids_%286493733919%29.jpg",
+  "credit": "Weldon Kennedy／CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Egypt-17-all_the_pyramids_(6493733919).jpg"
+ },
+ "g_khufu": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg/1280px-Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+  "credit": "Douwe C. van der Zee／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg"
+ },
+ "g_khafre": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Pyramid_of_Khafre_%2850283854781%29.jpg/1280px-Pyramid_of_Khafre_%2850283854781%29.jpg",
+  "credit": "Vincent Brown／CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Khafre_(50283854781).jpg"
+ },
+ "g_menk": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Giza_Plateau_-_Pyramid_of_Menkaure.JPG/1280px-Giza_Plateau_-_Pyramid_of_Menkaure.JPG",
+  "credit": "Daniel Mayer／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Giza_Plateau_-_Pyramid_of_Menkaure.JPG"
+ },
+ "g_g1a": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%D0%9F%D0%B8%D1%80%D0%B0%D0%BC%D0%B8%D0%B4%D0%B0_%D1%86%D0%B0%D1%80%D0%B8%D1%86%D1%8B_%D0%A5%D0%B5%D1%82%D0%B5%D0%BF%D1%85%D0%B5%D1%80%D0%B5%D1%81_%28G1a%29.jpg/1280px-%D0%9F%D0%B8%D1%80%D0%B0%D0%BC%D0%B8%D0%B4%D0%B0_%D1%86%D0%B0%D1%80%D0%B8%D1%86%D1%8B_%D0%A5%D0%B5%D1%82%D0%B5%D0%BF%D1%85%D0%B5%D1%80%D0%B5%D1%81_%28G1a%29.jpg",
+  "credit": "Наумов Андрей／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B8%D1%80%D0%B0%D0%BC%D0%B8%D0%B4%D0%B0_%D1%86%D0%B0%D1%80%D0%B8%D1%86%D1%8B_%D0%A5%D0%B5%D1%82%D0%B5%D0%BF%D1%85%D0%B5%D1%80%D0%B5%D1%81_(G1a).jpg"
+ },
+ "g_bed": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Bedchamber_or_Baldachin_of_Queen_Hetepheres_I.jpg/1280px-Bedchamber_or_Baldachin_of_Queen_Hetepheres_I.jpg",
+  "credit": "Aidan McRae Thomson／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bedchamber_or_Baldachin_of_Queen_Hetepheres_I.jpg"
+ },
+ "g_g1b": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Pyramid_GIb_2010.jpg/1280px-Pyramid_GIb_2010.jpg",
+  "credit": "Wknight94／CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pyramid_GIb_2010.jpg"
+ },
+ "g_g1c": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/The_Pyramid_of_Queen_Henutsen_and_behind_it_Cheops_%28right%29%2C_Chephren_%28left%29_and_Mykerinus_%28far_left%29_%2814613684137%29.jpg/1280px-The_Pyramid_of_Queen_Henutsen_and_behind_it_Cheops_%28right%29%2C_Chephren_%28left%29_and_Mykerinus_%28far_left%29_%2814613684137%29.jpg",
+  "credit": "Jorge Láscar／CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Pyramid_of_Queen_Henutsen_and_behind_it_Cheops_(right),_Chephren_(left)_and_Mykerinus_(far_left)_(14613684137).jpg"
+ },
+ "g_g3a": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Flickr_-_Gaspa_-_Giza%2C_piramide_di_Kamerernebti.jpg/1280px-Flickr_-_Gaspa_-_Giza%2C_piramide_di_Kamerernebti.jpg",
+  "credit": "Francesco Gasparetti／CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Giza,_piramide_di_Kamerernebti.jpg"
+ },
+ "g_g3": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Queens_Pyramids%2C_Giza%2C_Egypt.jpg/1280px-Queens_Pyramids%2C_Giza%2C_Egypt.jpg",
+  "credit": "Diego Delso／CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Queens_Pyramids,_Giza,_Egypt.jpg"
+ },
+ "g_g3c": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Pyramid_G3-c.jpg/1280px-Pyramid_G3-c.jpg",
+  "credit": "Quintin Soloviev／CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pyramid_G3-c.jpg"
+ },
+ "g_sphinx": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Great_Sphinx_of_Giza_-_20080716a.jpg/1280px-Great_Sphinx_of_Giza_-_20080716a.jpg",
+  "credit": "Barcex／CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_-_20080716a.jpg"
+ },
+ "g_camel": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Camellos_y_jinete_frente_a_las_pir%C3%A1mides_de_Giza%2C_2024.jpg/1280px-Camellos_y_jinete_frente_a_las_pir%C3%A1mides_de_Giza%2C_2024.jpg",
+  "credit": "Melissamarzo／CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camellos_y_jinete_frente_a_las_pir%C3%A1mides_de_Giza,_2024.jpg"
+ },
+ "k_avenue": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Corridor_of_Sphinxes_leading_to_the_first_pylon_Karnak_Temple_Complex_%2814230699633%29.jpg/1280px-Corridor_of_Sphinxes_leading_to_the_first_pylon_Karnak_Temple_Complex_%2814230699633%29.jpg",
+  "credit": "Jorge Láscar／CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Corridor_of_Sphinxes_leading_to_the_first_pylon_Karnak_Temple_Complex_(14230699633).jpg"
+ },
+ "k_pylon1": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/First_pylon_of_the_Amun-Re_temple_entrance_-_Karnak_Temple_%2814187552886%29.jpg/1280px-First_pylon_of_the_Amun-Re_temple_entrance_-_Karnak_Temple_%2814187552886%29.jpg",
+  "credit": "Jorge Láscar／CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:First_pylon_of_the_Amun-Re_temple_entrance_-_Karnak_Temple_(14187552886).jpg"
+ },
+ "k_taharqa": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Taharqa%27s_kiosk._Karnak_Temple.jpg/1280px-Taharqa%27s_kiosk._Karnak_Temple.jpg",
+  "credit": "EditorfromMars／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Taharqa%27s_kiosk._Karnak_Temple.jpg"
+ },
+ "k_seti2": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Bark_shrines_of_Seti_II_at_the_left_of_the_entrance_of_the_first_pylon_-_Karnak_Complex_%2814187549286%29.jpg/1280px-Bark_shrines_of_Seti_II_at_the_left_of_the_entrance_of_the_first_pylon_-_Karnak_Complex_%2814187549286%29.jpg",
+  "credit": "Jorge Láscar／CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bark_shrines_of_Seti_II_at_the_left_of_the_entrance_of_the_first_pylon_-_Karnak_Complex_(14187549286).jpg"
+ },
+ "k_ram3": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ramesses_III_Karnak_Temple_%28April_2011%29.jpg/1280px-Ramesses_III_Karnak_Temple_%28April_2011%29.jpg",
+  "credit": "Hannah Pethen／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ramesses_III_Karnak_Temple_(April_2011).jpg"
+ },
+ "k_colos": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Statue_wearing_a_Pschent_%28Double_Crown_of_Ancient_Egypt%29_%2814230714023%29.jpg/1280px-Statue_wearing_a_Pschent_%28Double_Crown_of_Ancient_Egypt%29_%2814230714023%29.jpg",
+  "credit": "Jorge Láscar／CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_wearing_a_Pschent_(Double_Crown_of_Ancient_Egypt)_(14230714023).jpg"
+ },
+ "k_hypo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Karnak_Temple_Great_Hypostyle_Hall_2014.jpg/1280px-Karnak_Temple_Great_Hypostyle_Hall_2014.jpg",
+  "credit": "Tsyganov Sergey／CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Karnak_Temple_Great_Hypostyle_Hall_2014.jpg"
+ },
+ "k_hypo2": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Central_columns_of_the_Great_Hypostyle_Hall_of_Karnak_-_panoramio_%281618%29.jpg/1280px-Central_columns_of_the_Great_Hypostyle_Hall_of_Karnak_-_panoramio_%281618%29.jpg",
+  "credit": "turizm-art／CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Central_columns_of_the_Great_Hypostyle_Hall_of_Karnak_-_panoramio_(1618).jpg"
+ },
+ "k_shosh": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Karnak_Sheshonq_I.jpg",
+  "credit": "Neithsabes／CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Karnak_Sheshonq_I.jpg"
+ },
+ "k_obel": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Obelisk_of_Hatshepsutt%2C_the_tallest_standing_on_Karnak_today_and_the_Obelisk_of_Thutmose_I_behind_%2814210631215%29.jpg/1280px-Obelisk_of_Hatshepsutt%2C_the_tallest_standing_on_Karnak_today_and_the_Obelisk_of_Thutmose_I_behind_%2814210631215%29.jpg",
+  "credit": "Jorge Láscar／CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Obelisk_of_Hatshepsutt,_the_tallest_standing_on_Karnak_today_and_the_Obelisk_of_Thutmose_I_behind_(14210631215).jpg"
+ },
+ "k_philip": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Central_Bark_Shrine_in_Karnak_-_exterior_01.jpg/1280px-Central_Bark_Shrine_in_Karnak_-_exterior_01.jpg",
+  "credit": "Marsupium／CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Central_Bark_Shrine_in_Karnak_-_exterior_01.jpg"
+ },
+ "k_mk": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Karnak_R11.jpg/1280px-Karnak_R11.jpg",
+  "credit": "Marc Ryckaert／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Karnak_R11.jpg"
+ },
+ "k_akh": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Akh-menu_in_Karnak_01.jpg/1280px-Akh-menu_in_Karnak_01.jpg",
+  "credit": "Marsupium／CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Akh-menu_in_Karnak_01.jpg"
+ },
+ "k_botan": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Karnak_Ajmenu_Tutmosis_III_Sala_Jard%C3%ADn_Bot%C3%A1nico_1.JPG/1280px-Karnak_Ajmenu_Tutmosis_III_Sala_Jard%C3%ADn_Bot%C3%A1nico_1.JPG",
+  "credit": "Solbaken／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Karnak_Ajmenu_Tutmosis_III_Sala_Jard%C3%ADn_Bot%C3%A1nico_1.JPG"
+ },
+ "k_lake": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Templo_de_Karnak%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_156.jpg/1280px-Templo_de_Karnak%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_156.jpg",
+  "credit": "Diego Delso／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Templo_de_Karnak,_Luxor,_Egipto,_2022-04-03,_DD_156.jpg"
+ },
+ "k_scarab": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Templo_de_Karnak%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_157.jpg/1280px-Templo_de_Karnak%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_157.jpg",
+  "credit": "Diego Delso／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Templo_de_Karnak,_Luxor,_Egipto,_2022-04-03,_DD_157.jpg"
+ },
+ "k_pyr": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Hatshepsut_pyramidion_%28fallen_obelisk_2011%29.jpg/1280px-Hatshepsut_pyramidion_%28fallen_obelisk_2011%29.jpg",
+  "credit": "Hannah Pethen／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hatshepsut_pyramidion_(fallen_obelisk_2011).jpg"
+ },
+ "k_cache": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/The_Courtyard_of_the_Cachette_where_the_French_archaeologist_G._Legrain_discovered_20%2C000_statues_%2814024008440%29.jpg/1280px-The_Courtyard_of_the_Cachette_where_the_French_archaeologist_G._Legrain_discovered_20%2C000_statues_%2814024008440%29.jpg",
+  "credit": "Jorge Láscar／CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Courtyard_of_the_Cachette_where_the_French_archaeologist_G._Legrain_discovered_20,000_statues_(14024008440).jpg"
+ },
+ "k_khonsu": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Karnak_Khonsu_Temple_R01.jpg/1280px-Karnak_Khonsu_Temple_R01.jpg",
+  "credit": "Marc Ryckaert (MJJR)／CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Karnak_Khonsu_Temple_R01.jpg"
+ },
+ "k_white": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/White_Chapel_of_Senusret_I_in_Karnak_Open_Air_Museum_07.jpg/1280px-White_Chapel_of_Senusret_I_in_Karnak_Open_Air_Museum_07.jpg",
+  "credit": "Marsupium／CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:White_Chapel_of_Senusret_I_in_Karnak_Open_Air_Museum_07.jpg"
+ },
+ "k_red": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Red_Chapel_of_Hatshepsut_in_Karnak_Open_Air_Museum_01.jpg/1280px-Red_Chapel_of_Hatshepsut_in_Karnak_Open_Air_Museum_01.jpg",
+  "credit": "Marsupium／CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_Chapel_of_Hatshepsut_in_Karnak_Open_Air_Museum_01.jpg"
+ },
+ "l_avenue": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Avenue_of_Sphinxes_leading_up_to_Luxor_Temple.JPG/1280px-Avenue_of_Sphinxes_leading_up_to_Luxor_Temple.JPG",
+  "credit": "MusikAnimal／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Avenue_of_Sphinxes_leading_up_to_Luxor_Temple.JPG"
+ },
+ "l_pylon": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Templo_de_Luxor%2C_Luxor%2C_Egipto%2C_2022-04-01%2C_DD_02.jpg/1280px-Templo_de_Luxor%2C_Luxor%2C_Egipto%2C_2022-04-01%2C_DD_02.jpg",
+  "credit": "Diego Delso／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Templo_de_Luxor%2C_Luxor%2C_Egipto%2C_2022-04-01%2C_DD_02.jpg"
+ },
+ "l_colos": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Closeup_Ramesses_II_Colossus.jpg/1280px-Closeup_Ramesses_II_Colossus.jpg",
+  "credit": "Than217／Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Closeup_Ramesses_II_Colossus.jpg"
+ },
+ "l_mosque": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Abu_el-Haggag_R03.jpg/1280px-Abu_el-Haggag_R03.jpg",
+  "credit": "Marc Ryckaert／CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Abu_el-Haggag_R03.jpg"
+ },
+ "l_court": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Luxor_Temple%2C_Statues%2C_Luxor%2C_Egypt.jpg/1280px-Luxor_Temple%2C_Statues%2C_Luxor%2C_Egypt.jpg",
+  "credit": "Vyacheslav Argenberg／CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Luxor_Temple%2C_Statues%2C_Luxor%2C_Egypt.jpg"
+ },
+ "l_colon": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/The_Colonnade_of_Amenophis_III_-Luxor_Temple_%2814075069539%29.jpg/1280px-The_Colonnade_of_Amenophis_III_-Luxor_Temple_%2814075069539%29.jpg",
+  "credit": "Jorge Láscar／CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Colonnade_of_Amenophis_III_-Luxor_Temple_%2814075069539%29.jpg"
+ },
+ "l_sun": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/The_Court_of_Amonhotep_III_-_Luxor_Temple_%2814238639716%29.jpg/1280px-The_Court_of_Amonhotep_III_-_Luxor_Temple_%2814238639716%29.jpg",
+  "credit": "Jorge Láscar／CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Court_of_Amonhotep_III_-_Luxor_Temple_%2814238639716%29.jpg"
+ },
+ "l_roman": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Roman_fresco_on_the_southern_wall_of_the_cult_chamber_in_Luxor_temple_depicting_dignitaries_revering_the_emperor%2C_4th_century_AD%2C_Egypt.jpg/1280px-Roman_fresco_on_the_southern_wall_of_the_cult_chamber_in_Luxor_temple_depicting_dignitaries_revering_the_emperor%2C_4th_century_AD%2C_Egypt.jpg",
+  "credit": "Carole Raddato／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Roman_fresco_on_the_southern_wall_of_the_cult_chamber_in_Luxor_temple_depicting_dignitaries_revering_the_emperor%2C_4th_century_AD%2C_Egypt.jpg"
+ },
+ "h_all": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Temple_of_Hatshepsut_2%2C_Deir_el-Bahari%2C_Luxor%2C_Egypt.jpg/1280px-Temple_of_Hatshepsut_2%2C_Deir_el-Bahari%2C_Luxor%2C_Egypt.jpg",
+  "credit": "Vyacheslav Argenberg／CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Hatshepsut_2%2C_Deir_el-Bahari%2C_Luxor%2C_Egypt.jpg"
+ },
+ "h_cliff": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Templo_funerario_de_Hatshepsut%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_13.jpg/1280px-Templo_funerario_de_Hatshepsut%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_13.jpg",
+  "credit": "Diego Delso／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_13.jpg"
+ },
+ "h_punt": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Incense_trees_transport._Punt_relief._Mortuary_Temple_of_Hatshepsut%2C_Deir_el-Bahari.jpg",
+  "credit": "Ismoon／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Incense_trees_transport._Punt_relief._Mortuary_Temple_of_Hatshepsut%2C_Deir_el-Bahari.jpg"
+ },
+ "h_hathor": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Temple_of_Hathor_at_Deir_el-Bahri_%28I%29_%288030673444%29.jpg/1280px-Temple_of_Hathor_at_Deir_el-Bahri_%28I%29_%288030673444%29.jpg",
+  "credit": "ISAW／CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Hathor_at_Deir_el-Bahri_%28I%29_%288030673444%29.jpg"
+ },
+ "h_anubis": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Anubis_Chapel%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010624456%29.jpg/1280px-Anubis_Chapel%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010624456%29.jpg",
+  "credit": "Warren LeMay／CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Anubis_Chapel%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010624456%29.jpg"
+ },
+ "h_osir": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Statue_Mortuary_Temple_of_Hatshepsut_01.jpg/1280px-Statue_Mortuary_Temple_of_Hatshepsut_01.jpg",
+  "credit": "Ad Meskens／CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_Mortuary_Temple_of_Hatshepsut_01.jpg"
+ },
+ "m_col": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Colosos_de_Memn%C3%B3n%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_131.jpg/1280px-Colosos_de_Memn%C3%B3n%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_131.jpg",
+  "credit": "Diego Delso／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Colosos_de_Memn%C3%B3n%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_131.jpg"
+ },
+ "v_kv9": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_48.jpg/1280px-Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_48.jpg",
+  "credit": "Diego Delso／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_48.jpg"
+ },
+ "v_kv11": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/KV11_Tomb_of_Ramses_III_DSCF2984.jpg/1280px-KV11_Tomb_of_Ramses_III_DSCF2984.jpg",
+  "credit": "R Prazeres／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:KV11_Tomb_of_Ramses_III_DSCF2984.jpg"
+ },
+ "v_kv62": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Tutankhamun_KV62_burial_chamber_procession_%28skewed%29.jpg/1280px-Tutankhamun_KV62_burial_chamber_procession_%28skewed%29.jpg",
+  "credit": "Romagy／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tutankhamun_KV62_burial_chamber_procession_%28skewed%29.jpg"
+ },
+ "v_kv17": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/KV17%2C_the_tomb_of_Pharaoh_Seti_I_of_the_Nineteenth_Dynasty%2C_Burial_chamber_J%2C_the_King_before_Thot%2C_Valley_of_the_Kings%2C_Egypt_%2849845802023%29.jpg/1280px-KV17%2C_the_tomb_of_Pharaoh_Seti_I_of_the_Nineteenth_Dynasty%2C_Burial_chamber_J%2C_the_King_before_Thot%2C_Valley_of_the_Kings%2C_Egypt_%2849845802023%29.jpg",
+  "credit": "Carole Raddato／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:KV17%2C_the_tomb_of_Pharaoh_Seti_I_of_the_Nineteenth_Dynasty%2C_Burial_chamber_J%2C_the_King_before_Thot%2C_Valley_of_the_Kings%2C_Egypt_%2849845802023%29.jpg"
+ },
+ "v_kv2": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/View_of_Ramesses_IV%E2%80%99s_Tomb_KV2_burial_chamber.jpg/1280px-View_of_Ramesses_IV%E2%80%99s_Tomb_KV2_burial_chamber.jpg",
+  "credit": "Kristi DeCourcy／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_Ramesses_IV%E2%80%99s_Tomb_KV2_burial_chamber.jpg"
+ },
+ "v_valley": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/KV2_Tomb_of_Rameses_IV_%289794935956%29.jpg/1280px-KV2_Tomb_of_Rameses_IV_%289794935956%29.jpg",
+  "credit": "Gary Todd／CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:KV2_Tomb_of_Rameses_IV_%289794935956%29.jpg"
+ },
+ "d_gate": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Dendera_Tempel_Nordtor_09.jpg/1280px-Dendera_Tempel_Nordtor_09.jpg",
+  "credit": "Olaf Tausch／CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dendera_Tempel_Nordtor_09.jpg"
+ },
+ "d_facade": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Temple_of_Hathor_at_Dendera_%282%29.jpg/1280px-Temple_of_Hathor_at_Dendera_%282%29.jpg",
+  "credit": "Hamerani／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Hathor_at_Dendera_%282%29.jpg"
+ },
+ "d_ceil": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/26903-_Dendera_ceiling_reliefs%2C_freshly_cleaned.jpg/1280px-26903-_Dendera_ceiling_reliefs%2C_freshly_cleaned.jpg",
+  "credit": "Panegyrics of Granovetter／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:26903-_Dendera_ceiling_reliefs%2C_freshly_cleaned.jpg"
+ },
+ "d_hathor": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/26935-_Towering_Hathor_columns_in_the_hypostyle_hall_at_Dendera.jpg/1280px-26935-_Towering_Hathor_columns_in_the_hypostyle_hall_at_Dendera.jpg",
+  "credit": "Panegyrics of Granovetter／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:26935-_Towering_Hathor_columns_in_the_hypostyle_hall_at_Dendera.jpg"
+ },
+ "d_crypt": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/DendaraCrypt-203.jpg",
+  "credit": "Roland Unger／CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:DendaraCrypt-203.jpg"
+ },
+ "d_kiosk": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/26931-_Roof_kiosk%2C_Dendera.jpg/1280px-26931-_Roof_kiosk%2C_Dendera.jpg",
+  "credit": "Panegyrics of Granovetter／CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:26931-_Roof_kiosk%2C_Dendera.jpg"
+ },
+ "d_zod": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Dendera_zodiac_louvre.JPG/1280px-Dendera_zodiac_louvre.JPG",
+  "credit": "Chatsam／CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dendera_zodiac_louvre.JPG"
+ },
+ "d_lake": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Dendera_Heiliger_See_02.JPG/1280px-Dendera_Heiliger_See_02.JPG",
+  "credit": "Olaf Tausch／CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dendera_Heiliger_See_02.JPG"
+ },
+ "d_mammisi": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Roman_Mammisi_at_Dendera_%28II%29.jpg/1280px-Roman_Mammisi_at_Dendera_%28II%29.jpg",
+  "credit": "ISAW／CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Roman_Mammisi_at_Dendera_%28II%29.jpg"
+ },
+ "d_church": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Dendera_Basilika_06.JPG/1280px-Dendera_Basilika_06.JPG",
+  "credit": "Olaf Tausch／CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dendera_Basilika_06.JPG"
+ },
+ "d_cleo": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Dendera_Cesarion.jpg/1280px-Dendera_Cesarion.jpg",
+  "credit": "Rowan／Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Dendera_Cesarion.jpg"
+ },
+ "k_cor": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/KV11_Tomb_of_Ramses_III_DSCF2941.jpg/1280px-KV11_Tomb_of_Ramses_III_DSCF2941.jpg",
+  "credit": "R Prazeres／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:KV11_Tomb_of_Ramses_III_DSCF2941.jpg"
+ },
+ "k_weap": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Weapons_%28KV11%29.jpg",
+  "credit": "Wikimedia Commons／Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Weapons_%28KV11%29.jpg"
+ },
+ "k_races": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Four_Races_of_Humans_from_the_tomb_of_Ramses_III_%28KV11%29_in_the_Valley_of_the_Kings_August_14%2C_2022.jpg",
+  "credit": "Erwin Müller Schneider／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Four_Races_of_Humans_from_the_tomb_of_Ramses_III_%28KV11%29_in_the_Valley_of_the_Kings_August_14%2C_2022.jpg"
+ },
+ "k_pil": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/KV11_Tomb_of_Ramses_III_DSCF2945.jpg/1280px-KV11_Tomb_of_Ramses_III_DSCF2945.jpg",
+  "credit": "R Prazeres／CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:KV11_Tomb_of_Ramses_III_DSCF2945.jpg"
+ },
+ "k_sarc": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Sarcophagus_of_Ramses_III%2C_Louvre%2C_egyptologie_22.jpg",
+  "credit": "Wikimedia Commons／Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Sarcophagus_of_Ramses_III%2C_Louvre%2C_egyptologie_22.jpg"
+ }
+}
