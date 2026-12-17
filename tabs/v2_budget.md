@@ -8,7 +8,7 @@
 
 <table class="budget"><thead><tr><th>項目</th><th class="n">每人</th></tr></thead><tbody><tr><td>台灣－埃及來回機票</td><td class="n">28,000</td></tr><tr><td>埃及國內線機票</td><td class="n">13,000</td></tr><tr><td>高鐵來回</td><td class="n">2,600</td></tr><tr><td>旅平險</td><td class="n">2,500</td></tr><tr><td>當地 SIM 卡</td><td class="n">1,000</td></tr><tr><td>住宿（Booking 實際金額）</td><td class="n">17,108</td></tr><tr><td>門票與活動（12,780 埃鎊）</td><td class="n">7,700</td></tr><tr><td>開羅導遊 350 美金</td><td class="n">11,200</td></tr><tr><td>南部包車 137.5 美金</td><td class="n">4,400</td></tr><tr><td>動力飛行傘 250 美金</td><td class="n">8,000</td></tr><tr><td>吃飯（每天 500 × 17 天）</td><td class="n">8,500</td></tr><tr><td>小費（公費，約 50 美金）</td><td class="n">1,600</td></tr><tr><td>盧克索熱氣球 73 美金（已付）</td><td class="n">2,336</td></tr><tr><td>西奈山行程 1,500 埃鎊</td><td class="n">900</td></tr><tr><td>西奈山騎駱駝 800 埃鎊</td><td class="n">480</td></tr><tr><td>西奈半島交通 1,500 埃鎊（粗估）</td><td class="n">900</td></tr><tr><td>落地簽 33 美金</td><td class="n">1,056</td></tr><tr class="sum"><td>合計（不考 AOW）</td><td class="n">113,840</td></tr><tr><td>AOW 潛水 400 美金（考的人才算）</td><td class="n">12,800</td></tr><tr class="sum"><td>合計（考 AOW）</td><td class="n">126,640</td></tr><tr><td>紀念品 80 美金（先抓）</td><td class="n">2,560</td></tr></tbody></table>
 
-<p class="hint">要帶多少現金另外看「實用提醒」：每人帶 1,350 美金，分成 5 個信封（含公費、紀念品）；熱氣球已付。</p>
+<p class="hint">要帶多少現金另外看「實用提醒」：每人帶 1,300 美金，分成 5 個信封（含公費、紀念品）；熱氣球已付。</p>
 
 ## 景點門票與活動（每人，埃鎊）
 
