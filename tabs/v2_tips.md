@@ -10,6 +10,14 @@
 
 <p class="cash-total"><b>落地開羅：每人至少換 250 美金的埃鎊</b><span>在機場換好，馬上分成四份：公費 120（約 6,000 埃鎊，<u>當場交給管公費的人</u>）、西奈 70（約 3,500）、零用錢 30（約 1,500）、紀念品 30（約 1,500）。紀念品想多換自己加。</span></p>
 
+### 1,300 美金裡，多少要交出去、多少是自己的
+
+<table class="budget"><thead><tr><th>分類</th><th class="n">每人</th></tr></thead><tbody>
+<tr><td><b>要交出去的</b>：<br>・導遊、南部包車、飛行傘 700<br>・西奈半島（爬西奈山、騎駱駝、包車）70<br>・公費 300（吃飯、小費；含預留 150，沒用到會退回）</td><td class="n"><b>1,070</b></td></tr>
+<tr><td><b>剩下自己的</b>：<br>・落地簽 33<br>・自己的零用錢 70<br>・紀念品 80<br>・預備金約 47</td><td class="n"><b>約 230</b></td></tr>
+<tr><td><b>合計</b></td><td class="n"><b>1,300</b></td></tr>
+</tbody></table>
+
 ### 1,300 美金怎麼分（先看這張）
 
 <table class="budget"><thead><tr><th>這筆錢做什麼</th><th class="n">每人</th></tr></thead><tbody>
