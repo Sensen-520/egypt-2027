@@ -437,3 +437,6 @@ span[id^="as"]{scroll-margin-top:120px}
 .bible>p:first-child{margin-top:2px;color:var(--gold2)}
 blockquote{margin:8px 0;padding:6px 12px;border-left:2px solid rgba(212,175,55,.6);color:#e9dfc6;font-size:.95em;background:rgba(0,0,0,.15);border-radius:0 6px 6px 0}
 .bible ul{margin:6px 0}
+
+/* 回目錄時，剛剛看的那一天閃一下 */
+.back-hl{outline:2px solid #d4af37;outline-offset:2px;border-radius:12px;transition:outline-color 1.2s}

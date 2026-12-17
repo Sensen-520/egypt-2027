@@ -411,7 +411,7 @@ def shell(pid, title, body, extra_head=''):
 <link rel="stylesheet" href="style.css">
 {extra_head}</head><body data-page="{pid}">
 {ICONS}
-<header class="bar"><a class="home" href="index.html" aria-label="回目錄">{ic("pyr")}<span>目錄</span></a><span class="bar-t">{html.escape(title)}</span>
+<header class="bar"><a class="home" href="{"index.html" if pid == "index" else "index.html#from-" + pid}" aria-label="回目錄">{ic("pyr")}<span>目錄</span></a><span class="bar-t">{html.escape(title)}</span>
 <button class="search-btn" aria-label="搜尋" onclick="openSearch()"><svg class="ic" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
 <button class="menu-btn" aria-label="所有頁面" onclick="document.body.classList.toggle('drawer-open')"><i></i><i></i><i></i></button></header>
 <nav class="drawer" onclick="if(event.target.closest('a')||event.target===this)document.body.classList.remove('drawer-open')"><div class="drawer-in"><p class="drawer-h">{ic("eye")} 跳到…</p>{items}</div></nav>
@@ -554,12 +554,12 @@ for d, wd, t, sleep, page in DAYS:
              + ''.join('<span class="dc-fl">' + ic('plane') + html.escape(f['no'] + '　' + f['fr'][0] + ' ' + f['fr'][3] + ' → ' + f['to'][0] + ' ' + f['to'][3]) + '</span>' for f in FL_BY_DATE.get(d, []))
              + '</div>')
     if page:
-        rows += f'<a class="dc has" href="{page}.html" data-date="{d}">{inner}<em>›</em></a>'
+        rows += f'<a class="dc has" href="{page}.html" data-pid="{page}" data-date="{d}">{inner}<em>›</em></a>'
     else:
         rows += f'<div class="dc" data-date="{d}">{inner}<em class="soon">整理中</em></div>'
 gicons = {'hotels': 'moon', 'budget': 'scarab', 'tips': 'scarab', 'souvenirs': 'lotus', 'arabic': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'bible': 'cross'}
 guides = f'<a class="guide" href="flights.html">{ic("plane")}<span>機票與航班</span></a><a class="guide" href="weather.html">{ic("sun")}<span>天氣與穿著</span></a>' + ''.join(
-    f'<a class="guide" href="{p[0]}.html">{ic(gicons[p[0]])}<span>{html.escape(p[2])}</span></a>' for p in PAGES if not p[0].startswith('d'))
+    f'<a class="guide" href="{p[0]}.html" data-pid="{p[0]}">{ic(gicons[p[0]])}<span>{html.escape(p[2])}</span></a>' for p in PAGES if not p[0].startswith('d'))
 days_js = json.dumps([{'d': d, 'wd': wd, 't': t, 'p': page} for d, wd, t, sleep, page in DAYS], ensure_ascii=False)
 hero = W['giza'][0]
 index_body = f'''<div class="hero tall" style="background-image:url('{hero["src"]}')"><div class="hero-in">

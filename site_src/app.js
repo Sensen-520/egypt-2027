@@ -338,3 +338,38 @@
     d.appendChild(b);
   });
 })();
+
+// ---------- 回目錄時回到剛才滑到的位置：從目錄點進某一頁前記住位置，按左上「目錄」回來時捲回原處
+(function () {
+  if (document.body.dataset.page !== 'index') return;
+  var KEY = 'idxPos';
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.getAttribute('href');
+    if (!/^[\w-]+\.html/.test(href)) return;
+    try { sessionStorage.setItem(KEY, JSON.stringify({ pid: href.split('.')[0], y: window.scrollY })); } catch (err) {}
+  }, true);
+  var m = location.hash.match(/^#from-([\w-]+)$/);
+  if (!m) return;
+  var pid = m[1];
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  history.replaceState(null, '', location.pathname + location.search);
+  function go() {
+    var saved = null;
+    try { saved = JSON.parse(sessionStorage.getItem(KEY) || 'null'); } catch (err) {}
+    var el = document.querySelector('[data-pid="' + pid + '"]');
+    if (saved && saved.pid === pid) {
+      window.scrollTo(0, saved.y);
+    } else if (el) {
+      var y = el.getBoundingClientRect().top + window.scrollY - window.innerHeight / 3;
+      window.scrollTo(0, Math.max(0, y));
+    }
+    if (el) {
+      el.classList.add('back-hl');
+      setTimeout(function () { el.classList.remove('back-hl'); }, 1600);
+    }
+  }
+  go();
+  window.addEventListener('load', function () { setTimeout(go, 60); });
+})();
