@@ -53,7 +53,6 @@
 
 </details>
 
-<p class="more-h">想知道怎麼算的，點開看 ↓</p>
 
 <details><summary>▸ 落地開羅換錢步驟</summary>
 
