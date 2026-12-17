@@ -571,7 +571,7 @@ index_body = f'''<div class="hero tall" style="background-image:url('{hero["src"
 {sec("每天行程", "pyr")}
 <div class="days">{rows}</div>
 {sec("出發前看", "scarab")}
-<a class="cashcard" href="tips.html#cash"><b>每人帶 1,350 美金現金</b><span>分成 5 個信封：付給別人、西奈半島 3,500 埃鎊、公費、零用錢、紀念品。點這裡看怎麼分</span><em>›</em></a>
+<a class="cashcard" href="tips.html#cash"><b>每人帶 1,350 美金現金</b><span>落地開羅每人至少換 250 美金的埃鎊（公費 120 當場交出）；其餘分成 5 個信封。點這裡看怎麼分</span><em>›</em></a>
 <a class="cashcard" href="tips.html#clothes"><b>建議攜帶的衣物</b><span>從 20°C 到西奈山頂零下，要帶哪些衣服</span><em>›</em></a>
 <div class="guides">{guides}</div>
 {divider()}
