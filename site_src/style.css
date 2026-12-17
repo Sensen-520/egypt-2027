@@ -440,3 +440,10 @@ blockquote{margin:8px 0;padding:6px 12px;border-left:2px solid rgba(212,175,55,.
 
 /* 回目錄時，剛剛看的那一天閃一下 */
 .back-hl{outline:2px solid #d4af37;outline-offset:2px;border-radius:12px;transition:outline-color 1.2s}
+
+/* 收合區塊裡的表格不要超出卡片 */
+.content table.budget{display:table;overflow:visible}
+details.card>table.budget{width:calc(100% - 32px);max-width:calc(100% - 32px)}
+details.card table.budget{font-size:14px}
+details.card table.budget td,details.card table.budget th{padding:7px 6px}
+table.budget td.n{white-space:nowrap}
