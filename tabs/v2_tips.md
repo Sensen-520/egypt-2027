@@ -18,16 +18,18 @@
 
 <div class="xchg">
 <p class="xchg-h">落地開羅，每人先拿 <b>250 美金</b> 換成埃鎊<span>在機場 Elourouba Exchange 櫃台換，約 12,500 埃鎊，換完馬上分四份；其餘美金先不換</span></p>
-<div class="xr hot"><span class="xn">公費</span><span class="xa">120 美金<em>→ 約 6,000 埃鎊</em></span><span class="xt">當場交給管公費的人</span></div>
+<div class="xr hot"><span class="xn">公費</span><span class="xa">120 美金<em>→ 約 6,000 埃鎊</em></span><span class="xt">公費 300 美金的第 1 次，當場交給管公費的人</span></div>
 <div class="xr"><span class="xn">西奈</span><span class="xa">70 美金<em>→ 約 3,500 埃鎊</em></span><span class="xt">到西奈才用</span></div>
 <div class="xr"><span class="xn">零用錢</span><span class="xa">30 美金<em>→ 約 1,500 埃鎊</em></span><span class="xt">自己用</span></div>
 <div class="xr"><span class="xn">紀念品</span><span class="xa">30 美金<em>→ 約 1,500 埃鎊</em></span><span class="xt">想多換自己加</span></div>
 </div>
 
 
-## 公費 300 美金裝什麼
+<p class="hint"><b>公費每人 300 美金 ＝ 落地換的 120 美金（上面那份，換成約 6,000 埃鎊交出去）＋ 180 美金預留（先保持美金，不夠才交）。</b>120 美金不是另外再交，是包含在 300 美金裡面。</p>
 
-每人交 **300 美金** 公費，由一個人統一管，大家一起的開銷都從這裡出。
+<details><summary>▸ 公費 300 美金裝什麼、怎麼交</summary>
+
+公費由一個人統一管，大家一起的開銷都從這裡出。
 
 <table class="budget"><thead><tr><th>內容</th><th class="n">每人</th></tr></thead><tbody>
 <tr><td><b>吃飯</b>：大家一起吃的早午晚餐、一起買的水和零食。每人每天約 500 台幣（約 15 美金、750 埃鎊）× 17 天</td><td class="n">約 250 美金</td></tr>
@@ -46,7 +48,10 @@
 <tr><td class="d">第 1 次</td><td>1/5 落地開羅：從換好的埃鎊裡拿約 6,000 埃鎊（120 美金換的，請櫃台多給 10、20、50 埃鎊小鈔），當場交給管公費的人</td><td class="n">120 美金</td></tr>
 <tr><td class="d">第 2 次（預留）</td><td>公費錢包剩不到 2,000 埃鎊時才交（大概 1/10–1/12 在亞斯文、盧克索）</td><td class="n">100 美金</td></tr>
 <tr><td class="d">第 3 次（預留）</td><td>再剩不到 2,000 埃鎊時才交（大概 1/19 之後在沙姆、開羅），可能用不到</td><td class="n">80 美金</td></tr>
+<tr class="sum"><td></td><td><b>合計</b></td><td class="n"><b>300 美金</b></td></tr>
 </tbody></table>
+
+</details>
 
 <p class="more-h">想知道怎麼算的，點開看 ↓</p>
 
@@ -76,7 +81,7 @@
 <tr class="sum"><td><b>合計</b></td><td class="n"><b>1,300 美金</b></td></tr>
 </tbody></table>
 
-<p class="hint">公費整趟每人共 300 美金（吃飯約 250 美金＋小費 50 美金）：落地先換 120 美金成埃鎊，另外 180 美金預留，不夠才交（詳見上面「公費 300 美金裝什麼」）。自己的零用錢共約 103 美金（落地簽 33 美金＋換成埃鎊的 70 美金）。下面依信封說明細節。</p>
+<p class="hint">公費整趟每人共 300 美金（吃飯約 250 美金＋小費 50 美金）：落地先換 120 美金成埃鎊，另外 180 美金預留，不夠才交（詳見上面「公費 300 美金裝什麼、怎麼交」）。自己的零用錢共約 103 美金（落地簽 33 美金＋換成埃鎊的 70 美金）。下面依信封說明細節。</p>
 
 </details>
 
@@ -178,7 +183,7 @@
 
 ## 落地開羅：入境卡、落地簽、換錢
 
-**飛機上：填入境卡**
+<details><summary>▸ 飛機上：填入境卡</summary>
 
 落地前空服員會發入境卡，**隨身準備一支筆**。照下面填，英文大寫：
 
@@ -192,6 +197,8 @@
 - **ADDRESS IN EGYPT**：第一晚飯店英文名和地址：Narmer Pyramids View, Gereir, Giza（先截圖存手機）
 - **PURPOSE OF ARRIVAL**：勾 **TOURISM**
 
+</details>
+
 **下飛機：先買落地簽，再過海關**
 
 1. 跟著人群走，入境審查前的大廳有一排銀行櫃台。
@@ -201,7 +208,7 @@
 5. 領行李。
 6. **買電話卡（SIM 卡）**：行李轉盤旁、出關前就有 Orange、Vodafone 櫃台。
 
-**電話卡怎麼買**
+<details><summary>▸ 電話卡怎麼買</summary>
 
 - **價格（網友參考）**：Orange 42GB 約 495 埃鎊／30 天；Vodafone 39GB 約 870 埃鎊。整趟 17 天，30 天方案就夠。
 - **要帶護照**：辦卡要登記護照，店員會幫忙裝好、開通。
@@ -209,6 +216,7 @@
 - **離開櫃台前先測試**：打開網路、Google 地圖、LINE 都能用再走，台灣的 SIM 卡收好別弄丟。
 - **一人一張，或至少兩人一張開熱點**：分開行動時才聯絡得到；薩卡拉、沙漠部分區域訊號比較弱。
 
+</details>
 
 <div id="clothes"></div>
 
@@ -216,13 +224,17 @@
 
 整趟從開羅 20°C 的白天，到白沙漠夜晚 0–5°C、西奈山頂日出零下，溫差很大。**用洋蔥式穿法**，一件件加減；國內段託運只有 23 kg，保暖衣選輕的。
 
-**各地溫度**
+<details><summary>▸ 各地溫度</summary>
 
 - **開羅・吉薩**：白天約 20°C，早晚 9–13°C，風大沙多
 - **白沙漠過夜**：白天 18°C，晚上到日出前 0–5°C
 - **亞斯文・盧克索**：中午 22°C 可穿短袖；阿布辛貝凌晨出發、熱氣球清晨約 8–10°C
 - **達哈布**：白天約 20°C、海邊風大；海水約 22–23°C
 - **西奈山頂**：看日出時約 -1°C 上下，加上風更冷，**整趟最冷**
+
+</details>
+
+<details><summary>▸ 衣物清單（勾選用）</summary>
 
 **上身**
 
@@ -259,6 +271,8 @@
 - [ ] 睡衣
 
 衣服不用帶太多件，中途可以在飯店送洗。
+
+</details>
 
 <details><summary>▸ 必帶物品清單</summary>
 
