@@ -4,11 +4,28 @@
 
 ## 每人要帶多少現金
 
-整趟旅費（機票、住宿、門票全部）見[旅費預估](budget.html)。
+<div class="cash-hero">
+<p class="ch-k">每人帶</p>
+<p class="ch-n">1,300<small>美金現鈔</small></p>
+<div class="ch-bar"><i class="c1" style="width:53.8%"></i><i class="c2" style="width:23.1%"></i><i class="c3" style="width:5.4%"></i><i class="c4" style="width:17.7%"></i></div>
+<ul class="ch-leg">
+<li><i class="c1"></i><span>交給業者<small>開羅導遊、南部包車、飛行傘</small></span><b>700 美金</b></li>
+<li><i class="c2"></i><span>公費<small>吃飯、小費；含預留 150 美金</small></span><b>300 美金</b></li>
+<li><i class="c3"></i><span>西奈<small>爬西奈山、騎駱駝、包車</small></span><b>70 美金</b></li>
+<li><i class="c4"></i><span>自己的<small>落地簽、零用錢、紀念品、預備金</small></span><b>約 230 美金</b></li>
+</ul>
+<p class="ch-note">門票和大餐廳刷卡，不用現金。整趟旅費見<a href="budget.html">旅費預估</a>。</p>
+</div>
 
-<p class="cash-total"><b>每人帶 1,300 美金現鈔</b><span>分成 5 個信封各管各的；門票和大餐廳刷卡。詳細怎麼算，點下面各項打開看。</span></p>
+<div class="xchg">
+<p class="xchg-h">落地開羅，先換 <b>250 美金</b><span>約 12,500 埃鎊，換完馬上分四份</span></p>
+<div class="xr hot"><span class="xn">公費</span><span class="xa">120 美金<em>→ 約 6,000 埃鎊</em></span><span class="xt">當場交給管公費的人</span></div>
+<div class="xr"><span class="xn">西奈</span><span class="xa">70 美金<em>→ 約 3,500 埃鎊</em></span><span class="xt">到西奈才用</span></div>
+<div class="xr"><span class="xn">零用錢</span><span class="xa">30 美金<em>→ 約 1,500 埃鎊</em></span><span class="xt">自己用</span></div>
+<div class="xr"><span class="xn">紀念品</span><span class="xa">30 美金<em>→ 約 1,500 埃鎊</em></span><span class="xt">想多換自己加</span></div>
+</div>
 
-<p class="cash-total"><b>落地開羅：每人至少拿 250 美金換成埃鎊</b><span>在機場換好，馬上分成四份：公費 120 美金 → 約 6,000 埃鎊（<u>當場交給管公費的人</u>）、西奈 70 美金 → 約 3,500 埃鎊、零用錢 30 美金 → 約 1,500 埃鎊、紀念品 30 美金 → 約 1,500 埃鎊。紀念品想多換自己加。</span></p>
+<p class="more-h">想知道怎麼算的，點開看 ↓</p>
 
 <details><summary>▸ 落地開羅換錢步驟</summary>
 
@@ -22,14 +39,6 @@
 公費預留的 150 美金、零用錢第 2 份的 40 美金，先保持美金，要用時再換。
 
 </details>
-
-### 大方向：1,300 美金裡，多少要交出去、多少是自己的
-
-<table class="budget"><thead><tr><th>分類</th><th class="n">每人</th></tr></thead><tbody>
-<tr><td><b>要交出去的</b>：<br>・導遊、南部包車、飛行傘 700 美金<br>・西奈半島（爬西奈山、騎駱駝、包車）70 美金<br>・公費 300 美金（吃飯、小費；含預留 150 美金，沒用到會退回）</td><td class="n"><b>1,070 美金</b></td></tr>
-<tr><td><b>剩下自己的</b>：<br>・落地簽 33 美金<br>・自己的零用錢 70 美金<br>・紀念品 80 美金<br>・預備金約 47 美金</td><td class="n"><b>約 230 美金</b></td></tr>
-<tr class="sum"><td><b>合計</b></td><td class="n"><b>1,300 美金</b></td></tr>
-</tbody></table>
 
 <details><summary>▸ 1,300 美金每一筆怎麼分（詳細）</summary>
 
