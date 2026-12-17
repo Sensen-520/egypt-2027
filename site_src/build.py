@@ -571,7 +571,7 @@ index_body = f'''<div class="hero tall" style="background-image:url('{hero["src"
 {sec("每天行程", "pyr")}
 <div class="days">{rows}</div>
 {sec("出發前看", "scarab")}
-<a class="cashcard" href="tips.html#cash"><b>每人帶約 1,150 美金現金</b><span>考 AOW 的人再加 400 美金；點這裡看怎麼算</span><em>›</em></a>
+<a class="cashcard" href="tips.html#cash"><b>每人帶 1,100 美金現金</b><span>分成 4 個信封：付給別人、西奈山 2,000 埃鎊、公費、零用錢；AOW 刷卡。點這裡看怎麼分</span><em>›</em></a>
 <a class="cashcard" href="tips.html#clothes"><b>建議攜帶的衣物</b><span>從 20°C 到西奈山頂零下，要帶哪些衣服</span><em>›</em></a>
 <div class="guides">{guides}</div>
 {divider()}
