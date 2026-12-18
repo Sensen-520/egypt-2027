@@ -587,6 +587,7 @@ open(f'{OUT}/index.html', 'w', encoding='utf-8').write(shell('index', '目錄・
 shutil.copy(f'{HERE}/style.css', f'{OUT}/style.css')
 shutil.copy(f'{HERE}/app.js', f'{OUT}/app.js')
 shutil.copy(f'{HERE}/asmap.jpg', f'{OUT}/asmap.jpg')
+for _f in ('souv_price.png','food_price.png'): shutil.copy(f'{HERE}/{_f}', f'{OUT}/{_f}')
 shutil.copy(f'{HERE}/smmap.jpg', f'{OUT}/smmap.jpg')
 shutil.copy(f'{HERE}/phmap.jpg', f'{OUT}/phmap.jpg')
 shutil.copy(f'{HERE}/gzmap.jpg', f'{OUT}/gzmap.jpg')
