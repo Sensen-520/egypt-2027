@@ -207,6 +207,7 @@ PAGES = [  # page id, file, nav label, source md, hero
     ('arabic', 'v2_arab', '阿拉伯語', None),
     ('symbols', 'v2_sym', '古埃及符號', None),
     ('gods', 'v2_gods', '埃及眾神', None),
+    ('timeline', 'v2_timeline', '古埃及年表', None),
 ]
 EXTRA_WALL = {'d0110': ph('felucca'), 'd0120': ph('copticchurch'), 'd0106': [], 'd0105': [LOCAL_PH['red'], LOCAL_PH['bent']]}
 
@@ -391,7 +392,7 @@ def divider():
 
 # ---------------------------------------------------------------- page shell
 NAV = [('index', '目錄・今日行程'), ('flights', '機票與航班'), ('weather', '天氣')] + [(p[0], p[2]) for p in PAGES]
-NAV_IC = {'index': 'pyr', 'flights': 'plane', 'weather': 'sun', 'tips': 'scarab', 'souvenirs': 'lotus', 'arabic': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'bible': 'cross'}
+NAV_IC = {'index': 'pyr', 'flights': 'plane', 'weather': 'sun', 'tips': 'scarab', 'souvenirs': 'lotus', 'arabic': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'pyr'}
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Sans+Egyptian+Hieroglyphs&family=Noto+Serif+TC:wght@600;900&display=swap">')
 
@@ -556,7 +557,7 @@ for d, wd, t, sleep, page in DAYS:
         rows += f'<a class="dc has" href="{page}.html" data-pid="{page}" data-date="{d}">{inner}<em>›</em></a>'
     else:
         rows += f'<div class="dc" data-date="{d}">{inner}<em class="soon">整理中</em></div>'
-gicons = {'hotels': 'moon', 'budget': 'scarab', 'tips': 'scarab', 'souvenirs': 'lotus', 'arabic': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'bible': 'cross'}
+gicons = {'hotels': 'moon', 'budget': 'scarab', 'tips': 'scarab', 'souvenirs': 'lotus', 'arabic': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'pyr'}
 guides = f'<a class="guide" href="flights.html">{ic("plane")}<span>機票與航班</span></a><a class="guide" href="weather.html">{ic("sun")}<span>天氣與穿著</span></a>' + ''.join(
     f'<a class="guide" href="{p[0]}.html" data-pid="{p[0]}">{ic(gicons[p[0]])}<span>{html.escape(p[2])}</span></a>' for p in PAGES if not p[0].startswith('d'))
 days_js = json.dumps([{'d': d, 'wd': wd, 't': t, 'p': page} for d, wd, t, sleep, page in DAYS], ensure_ascii=False)
@@ -587,7 +588,7 @@ open(f'{OUT}/index.html', 'w', encoding='utf-8').write(shell('index', '目錄・
 shutil.copy(f'{HERE}/style.css', f'{OUT}/style.css')
 shutil.copy(f'{HERE}/app.js', f'{OUT}/app.js')
 shutil.copy(f'{HERE}/asmap.jpg', f'{OUT}/asmap.jpg')
-for _f in ('souv_price.png','food_price.png'): shutil.copy(f'{HERE}/{_f}', f'{OUT}/{_f}')
+for _f in ('souv_price.png','food_price.png','timeline.png'): shutil.copy(f'{HERE}/{_f}', f'{OUT}/{_f}')
 shutil.copy(f'{HERE}/smmap.jpg', f'{OUT}/smmap.jpg')
 shutil.copy(f'{HERE}/phmap.jpg', f'{OUT}/phmap.jpg')
 shutil.copy(f'{HERE}/gzmap.jpg', f'{OUT}/gzmap.jpg')
