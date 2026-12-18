@@ -482,3 +482,6 @@ table.budget td.n{white-space:nowrap}
 .content .cash-hero ul.ch-leg{padding-left:0;margin-left:0}
 .content .cash-hero ul.ch-leg li{margin-left:0;padding-left:0}
 .content .cash-hero ul.ch-leg li::before{display:none}
+.numtab td,.numtab th{text-align:center;vertical-align:middle}
+.numtab td:not(.ard){font-size:20px}
+.numtab td.ard{font:700 30px/1.2 "Noto Naskh Arabic","Geeza Pro","Arial",sans-serif;color:var(--gold2)}

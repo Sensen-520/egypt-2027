@@ -2,7 +2,7 @@
 
 全部用 Booking.com 訂，每晚都是 **2 間房、4 個人**，都可以免費取消（期限見下面）。
 
-<p class="cash-total"><b>住宿總共 68,430 台幣</b><span>4 個人平分，每人約 17,108 台幣。Booking.com 會自動向信用卡收費。</span></p>
+<p class="cash-total"><b>住宿總共約 7 萬台幣</b><span>4 個人平分，每人約 1.75 萬台幣。Booking.com 會自動向信用卡收費，加上刷卡手續費，實際金額以帳單為準。</span></p>
 
 **⚠️ 免費取消快到期：** Skyrock Dahab 到 2026/12/23、Redcon Suites 到 2026/12/29，之後取消要付費。
 
@@ -28,7 +28,6 @@
 - **地址**：Gereir, Giza（吉薩金字塔區）　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Narmer%20Pyramids%20View&query_place_id=ChIJtyMzgeNPWBQRByESZROikb0)
 - **電話**：+20 15 54077706
 - **早餐**：免費早餐
-- **價格**：6,893 台幣（2 間房），每人約 1,723 台幣
 - **免費取消到**：2027/1/1 23:59
 
 **提醒**
@@ -48,7 +47,6 @@
 - **地址**：21 Youssef El-Gendy St, Abdeen（開羅市中心）　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Eileen%20Hotel%20Cairo&query_place_id=ChIJBQhtTINBWBQRnnP9ArHdP6c)
 - **電話**：+20 15 56434043
 - **早餐**：含早餐
-- **價格**：3,889 台幣（2 間房），每人約 972 台幣
 - **免費取消到**：2027/1/5 23:59
 
 **提醒**
@@ -67,7 +65,6 @@
 - **地址**：3VHM+WH, Sheyakhah Oula, Aswan（尼羅河西岸）　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Go%20Inn%20Backpackers&query_place_id=ChIJ4wDjDadkNhQRQpzly5KwqzI)
 - **電話**：+20 12 27952197
 - **早餐**：訂單上沒寫含早餐，網友說早餐清晨就有
-- **價格**：4,151 台幣（2 間房），每人約 1,038 台幣
 - **免費取消到**：2027/1/6 23:59
 
 **提醒**
@@ -88,7 +85,6 @@
 - **地址**：Al-Sahaby St, 盧克索神廟對面（東岸）　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Hotel&query_place_id=ChIJJQHbPXkVSRQRNVDyPUB9V-Y)
 - **電話**：+20 15 50189551
 - **早餐**：免費早餐
-- **價格**：6,068 台幣（2 間房），每人約 1,517 台幣
 - **免費取消到**：2027/1/7 23:59
 
 **提醒**
@@ -108,7 +104,6 @@
 - **地址**：Sheraton Road, Hurghada　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Redcon%20Suites&query_place_id=ChIJ4QLl3gGHUhQRX7fmAa2_5Cc)
 - **電話**：+20 10 00099133
 - **早餐**：訂單上沒寫含早餐
-- **價格**：4,607 台幣（2 間房），每人約 1,152 台幣
 - **免費取消到**：2026/12/29 23:59
 
 **提醒**
@@ -127,7 +122,6 @@
 - **地址**：Asalah, Dahab Corniche（文化中心後面）　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Skyrock%20Dahab&query_place_id=ChIJ4-TdGCpLqxURDSukszZv0xA)
 - **電話**：+20 15 52056900
 - **早餐**：含早餐
-- **價格**：25,722 台幣（2 間房），每人約 6,430 台幣
 - **免費取消到**：2026/12/23 23:59
 
 **提醒**
@@ -146,7 +140,6 @@
 - **地址**：Om El Sid Hill, Sharm El Sheikh　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Pickalbatros%20Royal%20Grand%20Sharm&query_place_id=ChIJVRn5Cxs6UxQRv2y1SQpGPZc)
 - **電話**：+20 11 03777667
 - **早餐**：訂單上沒寫含早餐
-- **價格**：13,747 台幣（2 間房），每人約 3,437 台幣
 - **免費取消到**：2027/1/11 23:59
 
 **提醒**
@@ -165,7 +158,6 @@
 - **地址**：41 Noubar St, Abdeen（開羅市中心）　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Heaven%20Hostel&query_place_id=ChIJ71AvFxJBWBQRu1JKdjX9uGY)
 - **電話**：+20 2 27931700
 - **早餐**：免費早餐
-- **價格**：3,353 台幣（2 間房），每人約 838 台幣
 - **免費取消到**：2027/1/20 18:00
 
 **提醒**
