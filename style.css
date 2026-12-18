@@ -487,3 +487,11 @@ table.budget td.n{white-space:nowrap}
 .numtab td.ard{font:700 30px/1.2 "Noto Naskh Arabic","Geeza Pro","Arial",sans-serif;color:var(--gold2)}
 .dl-row{display:flex;flex-direction:column;gap:10px;margin:10px 0}
 .dl-btn{display:block;text-align:center;padding:14px 12px;border:1px solid var(--gold);border-radius:12px;background:rgba(212,175,55,.12);color:var(--gold2);font:700 16px var(--serif);text-decoration:none}
+.tl-bar{display:flex;gap:2px;margin:16px 0 4px;border-radius:10px;overflow:hidden}
+.tl-seg{padding:8px 3px;text-align:center;min-width:0}
+.tl-seg b{display:block;font:700 12.5px/1.3 var(--serif);color:#0b0d18;white-space:nowrap}
+.tl-seg span{display:block;font-size:10px;line-height:1.3;color:rgba(11,13,24,.75);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl-seg.s1{background:#f1d27a}.tl-seg.s2{background:#d4af37}.tl-seg.s3{background:#c9a0dc}.tl-seg.s4{background:#8fb8de}
+.tl-seg.s0{background:rgba(255,248,230,.18)}.tl-seg.s0 b,.tl-seg.s0 span{color:#c9b98f}
+.tl-yr{display:flex;justify-content:space-between;font-size:11px;color:#a99c7b;margin-bottom:12px}
+.ftab td{vertical-align:top}
