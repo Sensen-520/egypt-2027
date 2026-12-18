@@ -485,3 +485,5 @@ table.budget td.n{white-space:nowrap}
 .numtab td,.numtab th{text-align:center;vertical-align:middle}
 .numtab td:not(.ard){font-size:20px}
 .numtab td.ard{font:700 30px/1.2 "Noto Naskh Arabic","Geeza Pro","Arial",sans-serif;color:var(--gold2)}
+.dl-row{display:flex;flex-direction:column;gap:10px;margin:10px 0}
+.dl-btn{display:block;text-align:center;padding:14px 12px;border:1px solid var(--gold);border-radius:12px;background:rgba(212,175,55,.12);color:var(--gold2);font:700 16px var(--serif);text-decoration:none}
