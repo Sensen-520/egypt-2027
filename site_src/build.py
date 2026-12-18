@@ -207,7 +207,6 @@ PAGES = [  # page id, file, nav label, source md, hero
     ('arabic', 'v2_arab', '阿拉伯語', None),
     ('symbols', 'v2_sym', '古埃及符號', None),
     ('gods', 'v2_gods', '埃及眾神', None),
-    ('bible', 'v2_bible', '聖經與基督教', None),
 ]
 EXTRA_WALL = {'d0110': ph('felucca'), 'd0120': ph('copticchurch'), 'd0106': [], 'd0105': [LOCAL_PH['red'], LOCAL_PH['bent']]}
 
