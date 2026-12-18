@@ -1,0 +1,108 @@
+# 餐廳推薦
+
+依我們住的地方和中午會經過的景點，每區挑 3–5 家。⭐ 是 Google 評分，括號是評論數（2026/12/18 查的，出發前可能會變）。價位是 Google 標示的：便宜、中等、偏貴、貴。
+
+**小提醒**：埃及很多餐廳菜單上的價錢還沒含服務費和稅，結帳時會另外加；點菜前看清楚，結帳時對一下明細。達哈布的店家在 [1/14 頁的「達哈布吃喝逛」](d0114.html)。
+
+<details><summary>▸ 吉薩：飯店附近、金字塔周邊（1/5–1/6）</summary>
+
+1/5 晚餐、1/6 午餐都可以從這裡挑。前三家是看得到金字塔的頂樓餐廳，後兩家在金字塔園區裡面，適合 1/6 中午。
+
+- **139 Pyramids Lounge**｜⭐ 4.8（4,470 則評論）｜中等價位：頂樓看打燈的金字塔，網友很推；點主餐會附一桌免費的沾醬、沙拉、湯。07:00–01:00。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=139%20Pyramids%20Lounge&query_place_id=ChIJ1dJt_-ZFWBQRkOyqgVRS8g0)
+- **Rooftop 7000**｜⭐ 4.4（5,634 則評論）：獅身人面像入口那條街上的頂樓，看人面獅身和金字塔。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Rooftop%207000%20Giza&query_place_id=ChIJe41qK8xPWBQRlOcpTPWLdTg)
+- **Pyramids Cave Lounge**｜⭐ 4.7（872 則評論）｜中等價位：同一區的頂樓景觀餐廳，人比較少。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Pyramids%20Cave%20lounge&query_place_id=ChIJQbjlaABFWBQRL8LLzhjBoqo)
+- **Mazmazza**｜⭐ 4.9（1,914 則評論）：在吉薩園區裡面，現代版埃及菜，評分很高，1/6 逛完金字塔吃午餐最方便。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Mazmazza%20Giza&query_place_id=ChIJnZ418pVPWBQRjZpBpuVj7y4)
+- **Khufu's Restaurant**｜⭐ 4.3（4,196 則評論）｜貴：也在園區裡，面對金字塔吃飯，景色最好但價錢偏高。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Khufu%27s%20Restaurant&query_place_id=ChIJES6Cx_hPWBQR0pU4NDzaCDg)
+
+</details>
+
+<details><summary>▸ 哈利利市集（1/6 晚上）</summary>
+
+市集裡好餐廳不多，這三家評價比較穩。
+
+- **Mamai**｜⭐ 4.6（4,325 則評論）：在穆伊茲大街上，埃及家常菜，市集一帶評價最好的一家。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Mamai%20Restaurant%20Cairo&query_place_id=ChIJSaUkMABBWBQRDvCFkZjlMMs)
+- **Khan El Khalili Restaurant & Naguib Mahfouz Cafe**｜⭐ 4.2（5,111 則評論）：市集裡面的老字號，安靜、有冷氣，逛累可以進來休息；有網友說服務生很貼心。10:00–24:00。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Khan%20El%20Khalili%20Restaurant%20Naguib%20Mahfouz%20Cafe&query_place_id=ChIJd_AS459AWBQRgz8bhEbXjgM)
+- **Zeeyara**｜⭐ 4.4（942 則評論）｜偏貴：Le Riad 飯店頂樓，可以俯看伊斯蘭老城的清真寺。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Zeeyara%20Restaurant%20Cairo&query_place_id=ChIJu7w5ZCxBWBQRu1qGUsu_cb8)
+
+</details>
+
+<details><summary>▸ 大埃及博物館（1/9 午餐）</summary>
+
+館內就有餐廳，不用出去找。
+
+- **Zooba**｜⭐ 4.7（2,314 則評論）｜偏貴：埃及街頭小吃的現代版：koshary、ta'ameya（埃及炸豆餅）、烤餅，很適合第一次吃埃及菜。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Zooba%20Grand%20Egyptian%20Museum&query_place_id=ChIJcSXbEiJFWBQR3ai65L6NfJM)
+- **Bittersweet GEM**｜⭐ 4.7（3,187 則評論）｜偏貴：咖啡、甜點、輕食。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Bittersweet%20GEM&query_place_id=ChIJFcEY_3RFWBQROhbtAhZXOFM)
+- **30 North**｜⭐ 4.5（326 則評論）｜中等價位：咖啡館，喝咖啡休息。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=30%20NORTH%20Grand%20Egyptian%20Museum&query_place_id=ChIJaZkF6xNFWBQRzGsIB1O0qcI)
+
+</details>
+
+<details><summary>▸ 開羅市中心（1/8、1/20 住宿附近）</summary>
+
+Eileen Hotel、Heaven Hostel 都在 Abdeen，這幾家走路或短程計程車就到。
+
+- **Koshary Abou Tarek**｜⭐ 4.3（45,438 則評論）｜便宜：開羅最有名的 koshary（米、麵、扁豆加番茄醬和炸洋蔥），便宜、份量大，一定要吃一次。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Koshary%20Abou%20Tarek&query_place_id=ChIJPRFR2cBAWBQRVzGtipOF0Dw)
+- **Kosh（الكوخ）**｜⭐ 4.3（3,471 則評論）｜中等價位：市中心的平價埃及菜。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=الكوخ%20وسط%20البلد&query_place_id=ChIJIzJLnh1BWBQR4P73bj96IkU)
+- **Wust El Balad**｜⭐ 4.3（2,407 則評論）｜中等價位：市中心的埃及菜，當地人也常去。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Wust%20El%20Balad%20Restaurant&query_place_id=ChIJjYMu-GBBWBQRyuenguLFzw4)
+- **Egypt Restaurant（مطعم إيجيبت）**｜⭐ 4.9（1,081 則評論）｜偏貴：在扎馬雷克的尼羅河邊步道，評分很高，想吃好一點的一餐可以去。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=مطعم%20إيجيبت%20Egypt%20Restaurant%20Zamalek&query_place_id=ChIJwVWc4qFBWBQRJWahn0zN1Cg)
+- **Zitouni**｜⭐ 4.6（1,362 則評論）｜貴：四季飯店裡的埃及菜餐廳，尼羅河景，價錢高但環境最好。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Zitouni%20Four%20Seasons%20Cairo&query_place_id=ChIJU9kcR81AWBQRCJeG2a-LVOk)
+
+</details>
+
+<details><summary>▸ 亞斯文（1/9–1/10）</summary>
+
+Go Inn 在尼羅河西岸，前四家在西岸和象島的努比亞村一帶，第五家要搭餐廳的免費小船。
+
+- **King Jamaica**｜⭐ 4.7（1,746 則評論）：象島上的努比亞風格餐廳，網友常推。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=King%20Jamaica%20Restaurant%20Aswan&query_place_id=ChIJLWv3iAVlNhQRl0_wt3gFDLg)
+- **Bob Marley Moonlight**｜⭐ 4.7（1,706 則評論）：象島上的露台餐廳，看尼羅河。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Bob%20Marley%20Moonlight%20terrace%20restaurant%20Aswan&query_place_id=ChIJwRsNt7FkNhQR4c9Ktt7KysQ)
+- **Nubian Dreams**｜⭐ 4.6（623 則評論）｜中等價位：努比亞家常菜，在象島。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Nubian%20Dreams%20Restaurant%20Aswan&query_place_id=ChIJz5YTGyllNhQRMsYKqFXZrdo)
+- **Nuba Waidi**｜⭐ 5.0（276 則評論）｜中等價位：努比亞小餐廳，評分滿分。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Nuba%20Waidi%20Resturant%20Aswan&query_place_id=ChIJ5Sbz90ZlNhQRGU1CUqqKkqg)
+- **El Dokka**｜⭐ 4.2（1,083 則評論）｜中等價位：在尼羅河中的小島上，搭餐廳的免費船過去；網友推塔吉鍋、烤魚，景色很好。12:00–24:00。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=El%20Dokka%20Resturant%20Aswan&query_place_id=ChIJD76bLMtkNhQRlExyqbGjpCA)
+
+</details>
+
+<details><summary>▸ 盧克索東岸（1/11–1/12）</summary>
+
+娜芙蒂蒂酒店就在 Al-Sahaby 街上，第一家走路幾十秒就到。
+
+- **Al Sahaby Lane**｜⭐ 4.6（4,843 則評論）｜中等價位：跟酒店同一條街，有頂樓，埃及菜、塔吉鍋都有，評論數最多。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Al%20Sahaby%20Lane%20Restaurant&query_place_id=ChIJXb_I7s0VSRQRikAKkB46_ZY)
+- **Sofra**｜⭐ 4.5（3,075 則評論）｜中等價位：老房子改的埃及菜餐廳，氣氛好，盧克索的名店。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Sofra%20Restaurant%20Luxor&query_place_id=ChIJWWnJ58wVSRQRCeDEsneqVas)
+- **El-Kababgy**｜⭐ 4.6（2,813 則評論）｜中等價位：尼羅河岸邊的烤肉、kofta。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Restaurant%20El-Kababgy%20Luxor&query_place_id=ChIJz1IrNPMVSRQRlRzzd7-5FQs)
+- **Aisha**｜⭐ 4.6（876 則評論）｜中等價位：在地的埃及菜小館。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Aisha%20restaurant%20Luxor&query_place_id=ChIJVVUl0CgUSRQRnRxpGccpc00)
+- **Qasr el Neel**｜⭐ 4.8（1,073 則評論）｜中等價位：在卡納克附近，適合 1/11 中午看卡納克前吃。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Qasr%20el%20neel%20restaurant%20Luxor&query_place_id=ChIJU7g8cCkVSRQRv0vo8ZVLTsI)
+
+</details>
+
+<details><summary>▸ 洪加達（1/13）</summary>
+
+Redcon Suites 在 Sheraton Road，這幾家都在附近。
+
+- **Granada Restaurant & Pub**｜⭐ 4.6（5,497 則評論）：評論數最多，什麼都有，適合一群人。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Granada%20Restaurant%20Hurghada&query_place_id=ChIJ4XgCg_uGUhQRA7H0j1O9lwc)
+- **Moby Dick**｜⭐ 4.7（3,491 則評論）｜偏貴：海鮮餐廳，點今天的漁獲。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Moby%20Dick%20Restaurant%20Hurghada&query_place_id=ChIJQ4FCLrGHUhQRN9xXOAZyB40)
+- **Charly's Hot Stone Steak**｜⭐ 4.7（1,028 則評論）｜偏貴：石板牛排，自己在熱石板上煎。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Charly%27s%20Hot%20Stone%20Steak%20Hurghada&query_place_id=ChIJva7IAamHUhQR8HUwuURYN0U)
+- **Villa 95 Lounge**｜⭐ 4.5（293 則評論）｜中等價位：安靜的花園餐廳。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Villa%2095%20Lounge%20Hurghada&query_place_id=ChIJ0SxLYoeHUhQR-21e80hgFWE)
+- **Shawa's Bro**｜⭐ 4.8（171 則評論）｜中等價位：沙威瑪小店，便宜快速。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Shawa%27s%20Bro%20Hurghada&query_place_id=ChIJU8XJTqCHUhQRDswlVfQhgLk)
+
+</details>
+
+<details><summary>▸ 沙姆：老市集一帶（1/19）</summary>
+
+1/19 傍晚去沙哈巴清真寺、老市集，晚餐就在這一區。
+
+- **Fish Mart Seafood**｜⭐ 4.6（2,077 則評論）｜中等價位：在沙哈巴清真寺那條街，挑海鮮秤重現做。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Fish%20Mart%20Seafood%20Sharm&query_place_id=ChIJq7y6Pis7UxQRDus0NlrzrqM)
+- **Taksim**｜⭐ 4.7（442 則評論）｜中等價位：土耳其菜，烤肉、土耳其披薩。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Taksim%20Turkish%20Restaurant%20Sharm&query_place_id=ChIJB8H8MQA7UxQRVM5bE-xWx3o)
+- **El Masrien**｜⭐ 4.0（2,835 則評論）｜中等價位：道地埃及菜，份量大、素食選擇多；有網友說帳單多算了沒上的菜，**結帳前對一下**。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=El%20Masrien%20Restaurant%20Sharm&query_place_id=ChIJqXKqIi46UxQRrvNXLVRlzoU)
+- **Fares Seafood**｜⭐ 4.2（5,502 則評論）｜貴：老市集最有名的海鮮餐廳，價錢偏高。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Fares%20Seafood%20Restaurant%20Old%20Market&query_place_id=ChIJsU9SFCM6UxQR9Qk1gDPwKwU)
+- **Old Market restaurant Gaselle**｜⭐ 4.4（89 則評論）：老市集裡的小餐廳，評論少，備用。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Old%20Market%20restaurant%20Gaselle%20Sharm&query_place_id=ChIJH2OLPy46UxQR5Hau7cr43cw)
+
+</details>
+
+## 很有名，但不在我們的路線上
+
+<details><summary>▸ 想特地去的話</summary>
+
+- **Sobhy Kaber**｜⭐ 4.3（80,755 則評論）｜偏貴：開羅最有名的傳統埃及餐廳之一，評論八萬多則。招牌是鑲飯烤鴿子、烤肉、tarb（包網油的 kofta）。在北邊的 Rod El Farag，離市中心約 20 分鐘車程，人多、偏吵，有網友覺得衛生普通。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Sobhy%20Kaber&query_place_id=ChIJVVVVlVhAWBQRO2sI0kqoBHw)
+- **Andrea El Mariouteya（New Giza）**｜⭐ 4.2（6,194 則評論）｜偏貴：有名的烤雞、現烤麵包，看得到開羅的夜景。在吉薩西邊的 New Giza，要叫車；有網友提到每人最低消費 750 埃鎊。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Andrea%20El%20Mariouteya%20New%20Giza&query_place_id=ChIJeTM5CutaWBQR0yDzM4TMHUY)
+- **Abou El Sid（扎馬雷克）**｜⭐ 3.8（7,605 則評論）｜偏貴：很多旅遊書會推的埃及菜餐廳，裝潢有氣氛，但近年評分偏低，常說太擠、服務慢；要去建議先訂位。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Abou%20El%20Sid%20Restaurant%20Zamalek&query_place_id=ChIJD1gOLOtAWBQRRXUYeJE0qiU)
+- **Farsha Mountain Lounge（沙姆）**｜⭐ 4.2（23,628 則評論）｜偏貴：蓋在懸崖上的燈光咖啡廳，沙姆最有名的打卡點。傍晚以後很容易排很久，飲料、水煙偏貴；1/19 想去要早點到。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Farsha%20mountain%20lounge&query_place_id=ChIJnSTrOz46UxQRUCvBd_dzKWU)
+
+</details>

@@ -204,6 +204,7 @@ PAGES = [  # page id, file, nav label, source md, hero
     ('budget', 'v2_budget', '旅費預估', None),
     ('tips', 'v2_tips', '實用提醒', None),
     ('souvenirs', 'v2_souv', '紀念品採購指南', None),
+    ('food', 'v2_food', '餐廳推薦', None),
     ('arabic', 'v2_arab', '阿拉伯語', None),
     ('symbols', 'v2_sym', '古埃及符號', None),
     ('gods', 'v2_gods', '埃及眾神', None),
@@ -392,7 +393,7 @@ def divider():
 
 # ---------------------------------------------------------------- page shell
 NAV = [('index', '目錄・今日行程'), ('flights', '機票與航班'), ('weather', '天氣')] + [(p[0], p[2]) for p in PAGES]
-NAV_IC = {'index': 'pyr', 'flights': 'plane', 'weather': 'sun', 'tips': 'scarab', 'souvenirs': 'lotus', 'arabic': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'pyr'}
+NAV_IC = {'index': 'pyr', 'flights': 'plane', 'weather': 'sun', 'tips': 'scarab', 'souvenirs': 'lotus', 'arabic': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'pyr', 'food': 'lotus'}
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Sans+Egyptian+Hieroglyphs&family=Noto+Serif+TC:wght@600;900&display=swap">')
 
@@ -557,7 +558,7 @@ for d, wd, t, sleep, page in DAYS:
         rows += f'<a class="dc has" href="{page}.html" data-pid="{page}" data-date="{d}">{inner}<em>›</em></a>'
     else:
         rows += f'<div class="dc" data-date="{d}">{inner}<em class="soon">整理中</em></div>'
-gicons = {'hotels': 'moon', 'budget': 'scarab', 'tips': 'scarab', 'souvenirs': 'lotus', 'arabic': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'pyr'}
+gicons = {'hotels': 'moon', 'budget': 'scarab', 'tips': 'scarab', 'souvenirs': 'lotus', 'arabic': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'pyr', 'food': 'lotus'}
 guides = f'<a class="guide" href="flights.html">{ic("plane")}<span>機票與航班</span></a><a class="guide" href="weather.html">{ic("sun")}<span>天氣與穿著</span></a>' + ''.join(
     f'<a class="guide" href="{p[0]}.html" data-pid="{p[0]}">{ic(gicons[p[0]])}<span>{html.escape(p[2])}</span></a>' for p in PAGES if not p[0].startswith('d'))
 days_js = json.dumps([{'d': d, 'wd': wd, 't': t, 'p': page} for d, wd, t, sleep, page in DAYS], ensure_ascii=False)
