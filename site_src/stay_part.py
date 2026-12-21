@@ -12,8 +12,8 @@ HOTEL = {
                ci='13:00–24:00', co='07:00–11:00', tel='+20 2 27931700', cn='5674583610', bf='免費早餐', room='城堡景豪華雙人房 × 2'),
  'redcon': dict(n='Redcon Suites', a='stay-5', area='洪加達 Sheraton Road', pid='ChIJ4QLl3gGHUhQRX7fmAa2_5Cc', q='Redcon Suites Hurghada',
                ci='14:00–23:30', co='10:00–11:30', tel='+20 10 00099133', cn='6580124407', bf='訂單沒寫含早餐', room='附陽台高級海景房 × 2'),
- 'skyrock': dict(n='Skyrock Dahab', a='stay-6', area='達哈布海邊', pid='ChIJ4-TdGCpLqxURDSukszZv0xA', q='Skyrock Dahab',
-               ci='15:00–23:30', co='11:00–11:30', tel='+20 15 52056900', cn='6294997073', bf='含早餐', room='海景單房公寓 × 2'),
+ 'skyrock': dict(n='Beit Reihana', a='stay-6', area='達哈布燈塔區', pid='ChIJDdYWHABLqxURvyUClJfX_LY', q='Beit Reihana Dahab',
+               ci='13:00–18:00（會晚到，先跟住宿說）', co='08:00–11:00', tel='+20 10 26862748', cn='5651908526', bf='不含早餐', room='豪華加大雙人床房、豪華雙人房（附陽台）'),
  'pick': dict(n='Pickalbatros Royal Grand Sharm', a='stay-7', area='沙姆沙伊赫', pid='ChIJVRn5Cxs6UxQRv2y1SQpGPZc', q='Pickalbatros Royal Grand Sharm',
                ci='14:00 起', co='12:00–12:30', tel='+20 11 03777667', cn='5128172708', bf='訂單沒寫含早餐', room='高級雙人或雙床房 × 2'),
 }

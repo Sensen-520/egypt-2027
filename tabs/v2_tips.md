@@ -111,14 +111,14 @@
 四個人加行李，包一台車，車資四人分：
 
 <table class="budget"><thead><tr><th>日期</th><th>怎麼走</th><th class="n">一台車</th></tr></thead><tbody>
-<tr><td class="d">1/14</td><td>沙姆機場 → 達哈布 Skyrock（約 90 公里、1 小時多）</td><td class="n">約 2,500 埃鎊</td></tr>
+<tr><td class="d">1/14</td><td>沙姆機場 → 達哈布 Beit Reihana（約 90 公里、1 小時多）</td><td class="n">約 2,500 埃鎊</td></tr>
 <tr><td class="d">1/19</td><td>達哈布 → 沙姆 Pickalbatros Royal Grand Sharm</td><td class="n">約 2,500 埃鎊</td></tr>
 <tr><td class="d">1/20</td><td>沙姆飯店 → 沙姆機場（約 15–20 分鐘）</td><td class="n">約 500 埃鎊</td></tr>
 <tr class="sum"><td></td><td><b>合計</b>（四人分，每人約 1,400 埃鎊，抓 1,500 埃鎊）</td><td class="n"><b>約 5,500 埃鎊</b></td></tr>
 </tbody></table>
 
 - **怎麼估的**：網路上機場到達哈布的計程車行情約 42 歐元，預約的私人接送約 55 歐元，四個人加大行李可能要叫大一點的車，所以抓每趟 2,500 埃鎊；機場到飯店的短程，當地人說要先談好，約 400–500 埃鎊。
-- **比價**：可以先問 Skyrock 和沙姆飯店代叫車的價錢，再跟路邊計程車比；一定要上車前講好是「整台車」的價錢，不是每人。
+- **比價**：可以先問達哈布住宿和沙姆飯店代叫車的價錢，再跟路邊計程車比；一定要上車前講好是「整台車」的價錢，不是每人。
 - 沒用完的，最後幾天回開羅再花掉。
 
 </details>

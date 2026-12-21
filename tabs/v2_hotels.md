@@ -2,9 +2,9 @@
 
 全部用 Booking.com 訂，每晚都是 **2 間房、4 個人**，都可以免費取消（期限見下面）。
 
-<p class="cash-total"><b>住宿總共約 7 萬台幣</b><span>4 個人平分，每人約 1.75 萬台幣。Booking.com 會自動向信用卡收費，加上刷卡手續費，實際金額以帳單為準。</span></p>
+<p class="cash-total"><b>住宿總共約 5.6 萬台幣</b><span>4 個人平分，每人約 1.4 萬台幣。Booking.com 會自動向信用卡收費，加上刷卡手續費，實際金額以帳單為準。</span></p>
 
-**⚠️ 免費取消快到期：** Skyrock Dahab 到 2026/12/23、Redcon Suites 到 2026/12/29，之後取消要付費。
+**⚠️ 免費取消快到期：** Redcon Suites 到 2026/12/29、Beit Reihana 到 2027/1/8，之後取消要付費。
 
 **一覽**
 
@@ -13,7 +13,7 @@
 - **1/9–1/11｜亞斯文**：Go Inn Backpackers（2 晚）
 - **1/11–1/13｜盧克索**：娜芙蒂蒂酒店 Nefertiti Hotel（2 晚）
 - **1/13｜洪加達**：Redcon Suites（1 晚）
-- **1/14–1/19｜達哈布**：Skyrock Dahab（5 晚）
+- **1/14–1/19｜達哈布**：Beit Reihana（5 晚）
 - **1/19｜沙姆沙伊赫**：Pickalbatros Royal Grand Sharm（1 晚）
 - **1/20｜開羅市區**：Heaven Hostel（1 晚）
 
@@ -115,19 +115,21 @@
 
 ## 1/14–1/19　達哈布
 
-### Skyrock Dahab
+### Beit Reihana
 
-- **入住**：1/14（四）15:00–23:30
-- **退房**：1/19（二）11:00–11:30
-- **地址**：Asalah, Dahab Corniche（文化中心後面）　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Skyrock%20Dahab&query_place_id=ChIJ4-TdGCpLqxURDSukszZv0xA)
-- **電話**：+20 15 52056900
-- **早餐**：含早餐
-- **免費取消到**：2026/12/23 23:59
+- **入住**：1/14（四）13:00–18:00　⚠️ 我們傍晚才到，**要先跟住宿說會晚到**（Booking.com App 裡可以直接傳訊息）
+- **退房**：1/19（二）08:00–11:00
+- **地址**：El Fanar Street, Dahab（Lighthouse 燈塔區）　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Beit%20Reihana%20Dahab&query_place_id=ChIJDdYWHABLqxURvyUClJfX_LY)
+- **電話**：+20 10 26862748
+- **訂單**：確認碼 5651908526；豪華加大雙人床房、豪華雙人房（附陽台）各 1 間
+- **早餐**：不含早餐
+- **免費取消到**：2027/1/8 23:59（之後取消要付全額）
 
 **提醒**
 
 - 住 5 晚，包含 1/15 夜爬西奈山那晚，房間會空著，大行李放房間就好。
-- 頂樓看得到海，網友說很適合潛完水休息。
+- Google 評分 4.8（114 則評論）。在燈塔區，走路幾分鐘就到海邊步道、餐廳和潛店；網友說走 3 分鐘就到 Ralph's German Bakery 吃早餐。
+- 有頂樓，看得到海和山；網友很推接待的 Ahmed。
 
 <div id="stay-7"></div>
 
