@@ -432,8 +432,38 @@
       + '<h3>' + esc(s.n) + '</h3><p class="tm-c-s">' + esc(s.s) + '</p><div class="tm-links">' + links + '</div>';
   }
   function intro() { showDay(view || first); }
+  var zl = map.querySelector('.tm-z'), sheet = document.getElementById('tmSheet'), zoomed = null;
+  function zoomTo(k) {
+    var st = T.stops[k], pin = map.querySelector('.tm-pin[data-k="' + k + '"]');
+    var W = map.clientWidth, H = map.clientHeight, sc = 2.2;
+    var x = parseFloat(pin.style.left) / 100 * W, y = (parseFloat(pin.style.top) + (st.zy || 0)) / 100 * H;
+    var r = map.getBoundingClientRect(); window.scrollTo({ top: window.scrollY + r.top - 62, behavior: 'smooth' });
+    var tx = Math.min(0, Math.max(W - W * sc, W / 2 - x * sc)), ty = Math.min(0, Math.max(H - H * sc, H * 0.36 - y * sc));
+    zl.style.setProperty('--inv', (1 / sc).toFixed(3));
+    zl.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + sc + ')';
+    map.classList.add('zoomed'); zoomed = k;
+    map.querySelectorAll('.tm-pin').forEach(function (x) { x.classList.toggle('focus', x === pin); });
+    sheet.innerHTML = '<button class="tm-x" type="button" aria-label="關閉">✕</button>'
+      + (st.ph ? '<div class="tm-ph" style="background-image:url(\'' + st.ph + '\')"></div>' : '')
+      + '<div class="tm-sh-in"><p class="tm-c-date">' + esc(st.dt || '') + '</p><h3>' + esc(st.n) + '</h3><p>' + esc(st.lt || st.s) + '</p>'
+      + (st.go ? '<a class="btn" href="' + st.go + '">看景點介紹 ›</a>' : '') + '</div>';
+    setTimeout(function () { sheet.classList.add('on'); sheet.setAttribute('aria-hidden', 'false'); }, 260);
+  }
+  function zoomOut() {
+    if (!zoomed) return;
+    zl.style.transform = ''; map.classList.remove('zoomed'); zoomed = null;
+    map.querySelectorAll('.tm-pin.focus').forEach(function (x) { x.classList.remove('focus'); });
+    sheet.classList.remove('on'); sheet.setAttribute('aria-hidden', 'true');
+  }
+  sheet.addEventListener('click', function (e) { if (e.target.closest('.tm-x')) zoomOut(); });
+  var sy = null;
+  sheet.addEventListener('touchstart', function (e) { sy = e.touches[0].clientY; }, { passive: true });
+  sheet.addEventListener('touchend', function (e) { if (sy !== null && e.changedTouches[0].clientY - sy > 60) zoomOut(); sy = null; });
   map.addEventListener('click', function (e) {
-    var b = e.target.closest('.tm-pin'); if (!b) return;
+    var b = e.target.closest('.tm-pin');
+    if (!b) { zoomOut(); return; }
+    var kk = b.getAttribute('data-k');
+    if (T.stops[kk].z) { zoomTo(kk); } else if (zoomed) { zoomOut(); }
     map.querySelectorAll('.tm-pin').forEach(function (x) { x.classList.remove('now'); });
     b.classList.add('now');
     strip.querySelectorAll('.tm-day').forEach(function (x) { x.classList.remove('on'); });
