@@ -508,8 +508,8 @@ table.budget td.n{white-space:nowrap}
 .tmap{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 10px 40px rgba(0,0,0,.45);background:#0d1a2e}
 .tmap img{display:block;width:100%;height:auto}
 .tmap svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.tm-leg{fill:none;stroke:rgba(241,210,122,.28);stroke-width:4;stroke-linecap:round}
-.tm-leg.plane{stroke-dasharray:3 12;stroke-width:4.5}
+.tm-leg{fill:none;stroke:rgba(241,210,122,.28);stroke-width:6;stroke-linecap:round}
+.tm-leg.plane{stroke-dasharray:4 18;stroke-width:6.5}
 .tm-leg.done{stroke:#f1d27a;filter:drop-shadow(0 0 6px rgba(241,210,122,.8))}
 .tm-pin{position:absolute;transform:translate(-50%,-50%);background:none;border:0;padding:10px;margin:0;cursor:pointer;color:var(--ivory);-webkit-tap-highlight-color:transparent}
 .tm-pin i{display:block;width:13px;height:13px;border-radius:50%;background:#2a3150;border:2px solid rgba(241,210,122,.6);box-shadow:0 0 0 3px rgba(11,13,24,.6)}
