@@ -9,7 +9,7 @@ OV_STOPS = {  # id: name, x%, y%, label side, short line, pages
  'hurg':  dict(n='洪加達', x=69, y=36, side='l', s='紅海度假城市，住一晚'),
  'sharm': dict(n='沙姆', x=79, y=29.5, side='b', s='沙哈巴清真寺、老市集'),
  'dahab': dict(n='達哈布', x=88, y=22, side='t', s='潛水、AOW 課程、海邊小鎮'),
- 'valley': dict(n='帝王谷・熱氣球', x=33, y=53, side='l', s='清晨坐熱氣球，再進帝王谷看法老的墓'),
+ 'valley': dict(n='帝王谷', x=33, y=53, side='l', s='清晨坐熱氣球，再進帝王谷看法老的墓'),
  'sinai': dict(n='西奈山', x=75, y=15, side='t', s='夜爬看日出、聖凱瑟琳修道院'),
 }
 # per day: where you are at the end of the day, and the legs travelled that day (from, to, mode)
