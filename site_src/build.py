@@ -406,7 +406,7 @@ def shell(pid, title, body, extra_head=''):
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0b0d18">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.png?v=2"><link rel="apple-touch-icon" href="icon.png?v=2">
+<link rel="icon" href="icon.png?v=3"><link rel="apple-touch-icon" href="icon.png?v=3">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 {FONTS}
 <link rel="stylesheet" href="style.css">
