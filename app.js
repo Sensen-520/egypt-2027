@@ -442,7 +442,10 @@
     var firstHit = null, lastHit = null;
     strip.querySelectorAll('.tm-day').forEach(function (b) { var h = !!hit[b.getAttribute('data-d')]; b.classList.toggle('hit', h); if (h) { if (!firstHit) firstHit = b; lastHit = b; } });
     if (firstHit) {
-      var mid = (firstHit.offsetLeft + lastHit.offsetLeft + lastHit.offsetWidth) / 2;
+      // center the first group of lit days that fits on screen (開羅 spans 1/5–1/20)
+      var end = firstHit;
+      strip.querySelectorAll('.tm-day.hit').forEach(function (b) { if (b.offsetLeft + b.offsetWidth - firstHit.offsetLeft <= strip.clientWidth - 24) end = b; });
+      var mid = (firstHit.offsetLeft + end.offsetLeft + end.offsetWidth) / 2;
       strip.scrollTo({ left: mid - strip.clientWidth / 2, behavior: 'smooth' });
     }
     card.innerHTML = '<h3>' + esc(s.n) + '</h3><p class="tm-c-s">' + esc(s.s) + '</p><div class="tm-links">' + links + '</div>'
