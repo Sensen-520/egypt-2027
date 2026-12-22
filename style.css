@@ -646,3 +646,5 @@ details.credits>summary{cursor:pointer;padding:12px 0;color:var(--mute)}
 .tm-strip.folded{gap:4px}
 .tm-strip.folded .tm-day{width:42px}
 .tm-strip.folded .tm-gap{padding:0}
+.tmap.pick .tm-leg{opacity:.25}
+.tmap.pick .tm-leg.sel{opacity:1;stroke:#f1d27a;filter:drop-shadow(0 0 6px rgba(241,210,122,.8))}
