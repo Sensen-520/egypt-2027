@@ -401,7 +401,7 @@
   function render() {
     var v = view, done = {}, focus = v ? dayOf(v).f : null;
     days.forEach(function (x) { if (v && x.d <= v) { done[x.f] = 1; if (x.at !== 'top') done[x.at] = 1; } });
-    map.querySelectorAll('.tm-leg').forEach(function (p) { var on = !!v && p.getAttribute('data-d') <= v; p.classList.toggle('done', on); if (on) { done[p.getAttribute('data-a')] = 1; done[p.getAttribute('data-b')] = 1; } });
+    map.querySelectorAll('.tm-leg').forEach(function (p) { var d = p.getAttribute('data-d'); if (v && d <= v) { done[p.getAttribute('data-a')] = 1; done[p.getAttribute('data-b')] = 1; } p.classList.toggle('done', !!v && d === v); });
     map.querySelectorAll('.tm-pin').forEach(function (b) {
       var k = b.getAttribute('data-k');
       b.classList.toggle('now', k === focus || (!v && k === 'giza'));
