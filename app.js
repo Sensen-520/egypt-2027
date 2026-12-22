@@ -453,7 +453,6 @@
       // a single day between lit days stays (dimmed); longer gaps and the ends fold away
       strip.classList.add('folded');
       var ds = Array.prototype.slice.call(strip.querySelectorAll('.tm-day')), i0 = ds.indexOf(firstHit), i1 = ds.indexOf(lastHit);
-      ds.forEach(function (b, i) { if (!b.classList.contains('hit') && (i < i0 || i > i1)) b.classList.add('fold'); });
       for (var i = i0, run = []; i <= i1; i++) {
         if (ds[i].classList.contains('hit')) {
           if (run.length >= 2) { run.forEach(function (b) { b.classList.add('fold'); }); ds[i].insertAdjacentHTML('beforebegin', '<span class="tm-gap">…</span>'); }
