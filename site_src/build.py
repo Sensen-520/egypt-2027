@@ -569,8 +569,8 @@ index_body = f'''<div class="hero tall" style="background-image:url('{hero["src"
 <p class="kicker">EGYPT · MMXXVII</p><h1>噗嚨共<br>勇闖埃及</h1>
 <p class="sub">2027 年 1 月 4 日 – 1 月 22 日</p></div></div>
 <main class="wrap">
-{OV_HTML}
 <section id="now" class="now"></section>
+{OV_HTML}
 {sec("每天行程", "pyr")}
 <div class="days">{rows}</div>
 {sec("出發前看", "scarab")}
