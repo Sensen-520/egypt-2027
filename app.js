@@ -432,71 +432,8 @@
       + '<h3>' + esc(s.n) + '</h3><p class="tm-c-s">' + esc(s.s) + '</p><div class="tm-links">' + links + '</div>';
   }
   function intro() { showDay(view || first); }
-  var zl = map.querySelector('.tm-z'), sheet = document.getElementById('tmSheet'), zoomed = null;
-  function sheetFor(st) {
-    sheet.innerHTML = '<button class="tm-x" type="button" aria-label="關閉">✕</button>'
-      + (st.ph ? '<div class="tm-ph" style="background-image:url(\'' + st.ph + '\')"></div>' : '')
-      + '<div class="tm-sh-in"><p class="tm-c-date">' + esc(st.dt || '') + '</p><h3>' + esc(st.n) + '</h3><p>' + esc(st.lt || st.s) + '</p>'
-      + (st.go ? '<a class="btn" href="' + st.go + '">看景點介紹 ›</a>' : '') + '</div>';
-  }
-  var flyT = [];
-  function zoomTo(k) {
-    var st = T.stops[k], pin = map.querySelector('.tm-pin[data-k="' + k + '"]');
-    flyT.forEach(clearTimeout); flyT = [];
-    var r = map.getBoundingClientRect(); window.scrollTo({ top: window.scrollY + r.top - 62, behavior: 'smooth' });
-    var W = map.clientWidth, H = map.clientHeight;
-    var x = parseFloat(pin.style.left) / 100 * W, y = parseFloat(pin.style.top) / 100 * H;
-    zoomed = k; map.classList.add('zoomed', 'tilt');
-    map.querySelectorAll('.tm-pin').forEach(function (p) { p.classList.toggle('focus', p === pin); });
-    zl.style.transformOrigin = x + 'px ' + y + 'px';
-    // 1) the map tips back like a sand table
-    zl.style.transition = 'transform .7s cubic-bezier(.4,0,.2,1)';
-    zl.style.transform = 'translate(' + (W / 2 - x) * 0.25 + 'px,' + (H * 0.5 - y) * 0.25 + 'px) rotateX(46deg) scale(1.05)';
-    // 2) fly in low over the land to the stop
-    flyT.push(setTimeout(function () {
-      zl.style.transition = 'transform 1.5s cubic-bezier(.45,0,.2,1)';
-      zl.style.transform = 'translate(' + (W / 2 - x) + 'px,' + (H * 0.45 - y) + 'px) rotateX(56deg) rotateZ(-6deg) scale(2.7)';
-    }, 650));
-    // 3) the photo stands up out of the map
-    flyT.push(setTimeout(function () {
-      var sd = document.createElement('div'); sd.className = 'tm-stand';
-      var pr = pin.querySelector('i').getBoundingClientRect(), mr = map.getBoundingClientRect();
-      sd.style.left = (pr.left + pr.width / 2 - mr.left) + 'px'; sd.style.top = (pr.top + pr.height / 2 - mr.top) + 'px';
-      sd.innerHTML = '<div class="tm-stand-in"' + (st.ph ? ' style="background-image:url(\'' + st.ph + '\')"' : '') + '><b>' + esc(st.n) + '</b></div>';
-      map.appendChild(sd);
-      requestAnimationFrame(function () { requestAnimationFrame(function () { sd.classList.add('up'); }); });
-    }, 1900));
-    flyT.push(setTimeout(function () { sheetFor(st); sheet.classList.add('on'); sheet.setAttribute('aria-hidden', 'false'); }, 2500));
-  }
-  function zoomOut() {
-    if (!zoomed) return;
-    flyT.forEach(clearTimeout); flyT = [];
-    var sd = map.querySelector('.tm-stand'); if (sd) { sd.classList.remove('up'); setTimeout(function () { sd.remove(); }, 500); }
-    zl.style.transition = 'transform 1s cubic-bezier(.4,0,.2,1)';
-    zl.style.transform = ''; map.classList.remove('zoomed'); zoomed = null;
-    setTimeout(function () { if (!zoomed) map.classList.remove('tilt'); }, 1000);
-    map.querySelectorAll('.tm-pin.focus').forEach(function (x) { x.classList.remove('focus'); });
-    sheet.classList.remove('on'); sheet.setAttribute('aria-hidden', 'true');
-  }
-  var v3dBusy = false;
-  function open3d(k, pin) {
-    if (v3dBusy) return; v3dBusy = true; pin.classList.add('loading');
-    var st = T.stops[k], others = [];
-    map.querySelectorAll('.tm-pin').forEach(function (p) { if (p !== pin) others.push({ x: parseFloat(p.style.left), y: parseFloat(p.style.top) }); });
-    import('./vendor/valley3d.js').then(function (m) {
-      return m.open({ x: parseFloat(pin.style.left), y: parseFloat(pin.style.top), name: st.n, dt: st.dt, lt: st.lt, go: st.go,
-        map: map.querySelector('img').currentSrc || map.querySelector('img').src, height: 'ovheight.png', stops: others });
-    }).catch(function () { showStop(k); }).then(function () { v3dBusy = false; pin.classList.remove('loading'); });
-  }
-  sheet.addEventListener('click', function (e) { if (e.target.closest('.tm-x')) zoomOut(); });
-  var sy = null;
-  sheet.addEventListener('touchstart', function (e) { sy = e.touches[0].clientY; }, { passive: true });
-  sheet.addEventListener('touchend', function (e) { if (sy !== null && e.changedTouches[0].clientY - sy > 60) zoomOut(); sy = null; });
   map.addEventListener('click', function (e) {
-    var b = e.target.closest('.tm-pin');
-    if (!b) { zoomOut(); return; }
-    var kk = b.getAttribute('data-k');
-    if (T.stops[kk].z === 'tilt') { zoomTo(kk); } else if (T.stops[kk].z === '3d') { if (zoomed) zoomOut(); open3d(kk, b); } else if (zoomed) { zoomOut(); }
+    var b = e.target.closest('.tm-pin'); if (!b) return;
     map.querySelectorAll('.tm-pin').forEach(function (x) { x.classList.remove('now'); });
     b.classList.add('now');
     strip.querySelectorAll('.tm-day').forEach(function (x) { x.classList.remove('on'); });
