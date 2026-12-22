@@ -62,7 +62,7 @@ def ov_build():
                    for k, v in OV_STOPS.items())
     strip = ''.join(f'<button class="tm-day" data-d="{d["d"]}"><b>{int(d["d"][5:7])}/{int(d["d"][8:])}</b><i>{d["wd"]}</i></button>' for d in days)
     html_ = f'''<section class="tmap-wrap" id="tripmap">
-<div class="tm-head"><p class="tm-kicker">TRIP MAP</p><h2>旅程地圖</h2><p id="tmStatus" class="tm-status"></p></div>
+<div class="tm-head"><p class="tm-kicker">TRIP MAP</p><h2>旅程地圖</h2><p class="tm-guide">點地圖上的地點或下面的日期，看路線和行程</p><p id="tmStatus" class="tm-status"></p></div>
 <div class="tmap"><img src="ovmap.jpg?v={OV_V}" alt="埃及旅程地圖" width="1122" height="1402">
 <svg viewBox="0 0 1122 1402" preserveAspectRatio="none" aria-hidden="true">{svg}</svg>{pins}</div>
 <div class="tm-strip" id="tmStrip">{strip}</div>
