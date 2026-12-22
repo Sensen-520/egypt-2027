@@ -348,7 +348,8 @@
     if (!a) return;
     var href = a.getAttribute('href');
     if (!/^[\w-]+\.html/.test(href)) return;
-    try { sessionStorage.setItem(KEY, JSON.stringify({ pid: href.split('.')[0], y: window.scrollY })); } catch (err) {}
+    var fold = document.querySelector('.days-fold');
+    try { sessionStorage.setItem(KEY, JSON.stringify({ pid: href.split('.')[0], y: window.scrollY, open: !!(fold && fold.open), inList: !!(fold && fold.contains(a)) })); } catch (err) {}
   }, true);
   var m = location.hash.match(/^#from-([\w-]+)$/);
   if (!m) return;
@@ -358,8 +359,13 @@
   function go() {
     var saved = null;
     try { saved = JSON.parse(sessionStorage.getItem(KEY) || 'null'); } catch (err) {}
-    var el = document.querySelector('[data-pid="' + pid + '"]');
-    if (saved && saved.pid === pid) {
+    var fold = document.querySelector('.days-fold');
+    var inFold = fold && fold.querySelector('[data-pid="' + pid + '"]');
+    var fromSaved = saved && saved.pid === pid;
+    // came from the daily list (or list was open), or no saved spot and it's a day page: open the list
+    if (fold && inFold && (fromSaved ? (saved.open || saved.inList) : true)) fold.open = true;
+    var el = (fold && fold.open && inFold) || document.querySelector('.guides [data-pid="' + pid + '"], main [data-pid="' + pid + '"]:not(.tm-src *):not(.tm-card *)');
+    if (fromSaved) {
       window.scrollTo(0, saved.y);
     } else if (el) {
       var y = el.getBoundingClientRect().top + window.scrollY - window.innerHeight / 3;
