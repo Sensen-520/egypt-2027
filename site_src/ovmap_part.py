@@ -39,7 +39,6 @@ OV_FOCUS = {'2027-01-04': 'giza', '2027-01-12': 'valley', '2027-01-10': 'abu', '
 
 import hashlib as _h
 OV_V = _h.md5(open(f'{HERE}/ovmap.jpg','rb').read()).hexdigest()[:8]
-_ABU_PH = W['abusimbel'][0]['src']
 def ov_build():
     W, H = 1122, 1402
     pt = lambda k: (W / 2, -20) if k == 'top' else (OV_STOPS[k]['x'] * W / 100, OV_STOPS[k]['y'] * H / 100)
@@ -58,20 +57,14 @@ def ov_build():
     days = [dict(d=d, wd=wd, t=t, p=page, at=OV_DAYS[d][0], f=OV_FOCUS.get(d, OV_DAYS[d][0] if OV_DAYS[d][0] != 'top' else 'giza'))
             for d, wd, t, sleep, page in DAYS]
     stops = {k: dict(n=v['n'], s=v['s']) for k, v in OV_STOPS.items()}
-    # zoom cards (demo: Abu Simbel)
-    stops['abu'].update(z='tilt', ph=_ABU_PH, go='d0110.html#s2', dt='1/10（日）凌晨出發，早上 07:30 到',
-        lt='拉美西斯二世在埃及南方國界刻出的大神殿，四尊 20 公尺坐像。1960 年代為了蓋亞斯文高壩，整座神殿被切成上千塊、往上搬了 65 公尺。')
-    stops['valley'].update(z='3d', go='d0112.html#s3', dt='1/12（二）清晨熱氣球，接著進帝王谷',
-        lt='底比斯西岸的山谷裡，藏著 60 多座法老的墓，圖坦卡門也在這裡。日出時坐熱氣球從空中看整片西岸，再下來進墓室看三千年前的彩繪。')
     svg = ''.join(f'<path class="tm-leg {l["m"]}" style="--i:{n}" {'pathLength="1" ' if l["m"]=="car" else ''}data-d="{l["d"]}" data-a="{l["a"]}" data-b="{l["b"]}" d="{l["p"]}"/>' for n, l in enumerate(legs))
     pins = ''.join(f'<button class="tm-pin s-{v["side"]}" data-k="{k}" style="left:{v["x"]}%;top:{v["y"]}%" aria-label="{v["n"]}"><i></i><span>{v["n"]}</span></button>'
                    for k, v in OV_STOPS.items())
     strip = ''.join(f'<button class="tm-day" data-d="{d["d"]}"><b>{int(d["d"][5:7])}/{int(d["d"][8:])}</b><i>{d["wd"]}</i></button>' for d in days)
     html_ = f'''<section class="tmap-wrap" id="tripmap">
 <div class="tm-head"><p class="tm-kicker">TRIP MAP</p><h2>旅程地圖</h2><p id="tmStatus" class="tm-status"></p></div>
-<div class="tmap"><div class="tm-z"><img src="ovmap.jpg?v={OV_V}" alt="埃及旅程地圖" width="1122" height="1402">
-<svg viewBox="0 0 1122 1402" preserveAspectRatio="none" aria-hidden="true">{svg}</svg>{pins}</div></div>
-<div class="tm-sheet" id="tmSheet" aria-hidden="true"></div>
+<div class="tmap"><img src="ovmap.jpg?v={OV_V}" alt="埃及旅程地圖" width="1122" height="1402">
+<svg viewBox="0 0 1122 1402" preserveAspectRatio="none" aria-hidden="true">{svg}</svg>{pins}</div>
 <div class="tm-strip" id="tmStrip">{strip}</div>
 <div class="tm-card" id="tmCard"></div>
 <div class="tm-src" hidden><div class="days">{{ROWS_PLACEHOLDER}}</div></div>

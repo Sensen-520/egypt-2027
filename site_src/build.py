@@ -647,12 +647,9 @@ for p_id, p_label in [('flights', '機票與航班'), ('weather', '天氣')] + [
 json.dump(SEARCH, open(f'{OUT}/search.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('search entries', len(SEARCH))
 pages = ['index.html', 'flights.html', 'weather.html'] + [f'{p[0]}.html' for p in PAGES]
-os.makedirs(f'{OUT}/vendor', exist_ok=True)
-for _f in os.listdir(f'{HERE}/vendor'): shutil.copy(f'{HERE}/vendor/{_f}', f'{OUT}/vendor/{_f}')
-shutil.copy(f'{HERE}/ovheight.png', f'{OUT}/ovheight.png')
 for _f in os.listdir(HERE):
     if _f.startswith('dh_') and _f.endswith('.jpg'): shutil.copy(f'{HERE}/{_f}', f'{OUT}/{_f}')
-local_assets = [_f for _f in os.listdir(HERE) if _f.startswith('dh_')] + ['vendor/' + _f for _f in os.listdir(f'{HERE}/vendor')] + ['ovheight.png', 'style.css', 'app.js', 'icon.png', 'hero.jpg', 'manifest.webmanifest', 'search.json', 'ovmap.jpg'] + [f'{v[1]}' for v in local.values()]
+local_assets = [_f for _f in os.listdir(HERE) if _f.startswith('dh_')] + ['style.css', 'app.js', 'icon.png', 'hero.jpg', 'manifest.webmanifest', 'search.json', 'ovmap.jpg'] + [f'{v[1]}' for v in local.values()]
 remote_imgs = sorted(set(s for s in all_photos + [W['giza'][0]['src'], W['gem'][0]['src'], W['cave'][0]['src']] if s.startswith('http')))
 ver = hashlib.md5(''.join(open(f'{OUT}/{p}', encoding='utf-8').read() for p in pages).encode()
                   + open(f'{HERE}/app.js', 'rb').read() + open(f'{HERE}/style.css', 'rb').read()).hexdigest()[:8]
