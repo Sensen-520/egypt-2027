@@ -599,7 +599,7 @@ index_body = f'''<div class="hero tall home" style="background-image:url('hero.j
 <main class="wrap">
 <section id="now" class="now"></section>
 {OV_HTML.replace('{ROWS_PLACEHOLDER}', rows)}
-<details class="days-fold"><summary>{sec("每天行程", "pyr")}<span class="fold-ic">展開 ▾</span></summary>
+<details class="days-fold"><summary>{sec("19 天完整行程", "pyr")}<span class="fold-ic">展開 ▾</span></summary>
 <div class="days">{rows}</div>
 </details>
 {sec("出發前看", "scarab")}
