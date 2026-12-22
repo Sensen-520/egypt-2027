@@ -656,3 +656,4 @@ details.credits>summary{cursor:pointer;padding:12px 0;color:var(--mute)}
 .tm-card:empty{display:none}
 .tm-status:empty{display:none}
 html,body,.tmap,.tm-pin,.tm-strip,.tm-day,a,button{touch-action:manipulation}
+.pv{filter:blur(6px);-webkit-user-select:none;user-select:none}
