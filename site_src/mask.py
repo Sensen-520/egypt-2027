@@ -46,7 +46,7 @@ for f in glob.glob(f'{OUT}/*.html'):
     s = open(f, encoding='utf-8').read()
     # headings with gradient text can't be blurred: replace their dates with dots
     s = re.sub(r'<h1>(.*?)</h1>', lambda m: '<h1>' + re.sub(DATE, '●●', m.group(1)) + '</h1>', s, flags=re.S)
-    t = mask_html(s).replace('</body>', JS + '</body>', 1)
+    t = mask_html(s).replace('</body>', JS + '</body>', 1).replace('</head>', '<style>.cd .count .cd-d b{filter:blur(9px)}</style></head>', 1)
     if t != s: n += 1; open(f, 'w', encoding='utf-8').write(t)
 sj = f'{OUT}/search.json'
 if os.path.exists(sj):
