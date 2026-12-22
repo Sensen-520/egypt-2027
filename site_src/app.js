@@ -373,3 +373,79 @@
   go();
   window.addEventListener('load', function () { setTimeout(go, 60); });
 })();
+
+/* ---------- trip overview map (home) ---------- */
+(function () {
+  var T = window.TM; if (!T) return;
+  var map = document.querySelector('.tmap'), card = document.getElementById('tmCard'),
+      status = document.getElementById('tmStatus'), strip = document.getElementById('tmStrip');
+  var days = T.days, first = days[0].d, last = days[days.length - 1].d;
+  function cairoToday() {
+    try { return new Date().toLocaleDateString('en-CA', { timeZone: 'Africa/Cairo' }); }
+    catch (e) { var t = new Date(Date.now() + 2 * 3600e3); return t.toISOString().slice(0, 10); }
+  }
+  var today = cairoToday();
+  var tq = /[?&]tmtest=([0-9-]{10})/.exec(location.search); if (tq) today = tq[1];
+  var phase = today < first ? 'before' : today > last ? 'after' : 'during';
+  var view = phase === 'during' ? today : phase === 'after' ? last : null;
+  function md(d) { return (+d.slice(5, 7)) + '/' + (+d.slice(8, 10)); }
+  function dayOf(d) { for (var i = 0; i < days.length; i++) if (days[i].d === d) return days[i]; }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function render() {
+    var v = view, done = {}, focus = v ? dayOf(v).f : null;
+    days.forEach(function (x) { if (v && x.d <= v) { done[x.f] = 1; if (x.at !== 'top') done[x.at] = 1; } });
+    map.querySelectorAll('.tm-leg').forEach(function (p) { var on = !!v && p.getAttribute('data-d') <= v; p.classList.toggle('done', on); if (on) { done[p.getAttribute('data-a')] = 1; done[p.getAttribute('data-b')] = 1; } });
+    map.querySelectorAll('.tm-pin').forEach(function (b) {
+      var k = b.getAttribute('data-k');
+      b.classList.toggle('now', k === focus || (!v && k === 'giza'));
+      b.classList.toggle('done', !!done[k] && k !== focus);
+    });
+    strip.querySelectorAll('.tm-day').forEach(function (b) {
+      var d = b.getAttribute('data-d');
+      b.classList.toggle('on', d === v); b.classList.toggle('past', !!v && d < v); b.classList.toggle('today', d === today);
+    });
+    if (phase === 'before') {
+      var n = Math.round((Date.parse(first) - Date.parse(today)) / 864e5);
+      status.innerHTML = '還有 <b>' + n + '</b> 天出發';
+    } else if (phase === 'during') {
+      var t = dayOf(today), idx = days.indexOf(t) + 1;
+      status.innerHTML = '今天 ' + md(today) + '（第 ' + idx + ' 天）：' + esc(t.t);
+    } else status.innerHTML = '旅程結束，歡迎回家！';
+  }
+  function showDay(d) {
+    var x = dayOf(d), s = T.stops[x.f];
+    var back = (phase === 'during' && d !== today) ? '<button class="tm-back" type="button">回到今天</button>' : '';
+    card.innerHTML = '<p class="tm-c-date">' + md(d) + '（週' + x.wd + '）' + (d === today ? '<em>今天</em>' : '') + '</p>'
+      + '<h3>' + esc(x.t) + '</h3>' + (s ? '<p class="tm-c-s">' + esc(s.n) + '：' + esc(s.s) + '</p>' : '')
+      + (x.p ? '<a class="tm-go" href="' + x.p + '.html">看當天行程 ›</a>' : '') + back;
+  }
+  function showStop(k) {
+    var s = T.stops[k], list = days.filter(function (x) { return x.f === k || (x.at === k && x.p); });
+    var seen = {}, links = '';
+    list.forEach(function (x) { links += '<a href="' + x.p + '.html"><b>' + md(x.d) + '</b>' + esc(x.t) + '<em>›</em></a>'; });
+    card.innerHTML = '<p class="tm-c-date">' + (list.length ? md(list[0].d) + (list.length > 1 ? ' – ' + md(list[list.length - 1].d) : '') : '') + '</p>'
+      + '<h3>' + esc(s.n) + '</h3><p class="tm-c-s">' + esc(s.s) + '</p><div class="tm-links">' + links + '</div>';
+  }
+  function intro() {
+    card.innerHTML = phase === 'before'
+      ? '<h3>第一站：開羅・吉薩</h3><p class="tm-c-s">點地圖上的地點看介紹，或點上面的日期，看那天走到哪裡。</p><a class="tm-go" href="d0104.html">從 1/4 出發日開始看 ›</a>'
+      : '';
+    if (phase !== 'before' && view) showDay(view);
+  }
+  map.addEventListener('click', function (e) {
+    var b = e.target.closest('.tm-pin'); if (!b) return;
+    showStop(b.getAttribute('data-k'));
+  });
+  strip.addEventListener('click', function (e) {
+    var b = e.target.closest('.tm-day'); if (!b) return;
+    view = b.getAttribute('data-d'); render(); showDay(view);
+  });
+  card.addEventListener('click', function (e) {
+    if (e.target.closest('.tm-back')) { view = today; render(); showDay(view); scrollStrip(); }
+  });
+  function scrollStrip() {
+    var on = strip.querySelector('.on') || strip.querySelector('.tm-day');
+    if (on) strip.scrollLeft = on.offsetLeft - strip.clientWidth / 2 + on.clientWidth / 2;
+  }
+  render(); intro(); scrollStrip();
+})();

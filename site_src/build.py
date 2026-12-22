@@ -542,6 +542,7 @@ open(f'{OUT}/weather.html', 'w', encoding='utf-8').write(shell('weather', '天�
 flights_page()
 
 # ---------------------------------------------------------------- index
+exec(open(f'{HERE}/ovmap_part.py', encoding='utf-8').read())
 rows = ''
 for d, wd, t, sleep, page in DAYS:
     mo, dd = int(d[5:7]), int(d[8:10])
@@ -568,6 +569,7 @@ index_body = f'''<div class="hero tall" style="background-image:url('{hero["src"
 <p class="kicker">EGYPT · MMXXVII</p><h1>噗嚨共<br>勇闖埃及</h1>
 <p class="sub">2027 年 1 月 4 日 – 1 月 22 日</p></div></div>
 <main class="wrap">
+{OV_HTML}
 <section id="now" class="now"></section>
 {sec("每天行程", "pyr")}
 <div class="days">{rows}</div>
@@ -589,6 +591,7 @@ open(f'{OUT}/index.html', 'w', encoding='utf-8').write(shell('index', '目錄・
 shutil.copy(f'{HERE}/style.css', f'{OUT}/style.css')
 shutil.copy(f'{HERE}/app.js', f'{OUT}/app.js')
 shutil.copy(f'{HERE}/asmap.jpg', f'{OUT}/asmap.jpg')
+shutil.copy(f'{HERE}/ovmap.jpg', f'{OUT}/ovmap.jpg')
 for _f in ('souv_price.png','food_price.png','timeline.png'): shutil.copy(f'{HERE}/{_f}', f'{OUT}/{_f}')
 shutil.copy(f'{HERE}/smmap.jpg', f'{OUT}/smmap.jpg')
 shutil.copy(f'{HERE}/phmap.jpg', f'{OUT}/phmap.jpg')
@@ -615,7 +618,7 @@ for p_id, p_label in [('flights', '機票與航班'), ('weather', '天氣')] + [
 json.dump(SEARCH, open(f'{OUT}/search.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('search entries', len(SEARCH))
 pages = ['index.html', 'flights.html', 'weather.html'] + [f'{p[0]}.html' for p in PAGES]
-local_assets = ['style.css', 'app.js', 'icon.png', 'manifest.webmanifest', 'search.json'] + [f'{v[1]}' for v in local.values()]
+local_assets = ['style.css', 'app.js', 'icon.png', 'manifest.webmanifest', 'search.json', 'ovmap.jpg'] + [f'{v[1]}' for v in local.values()]
 remote_imgs = sorted(set(s for s in all_photos + [W['giza'][0]['src'], W['gem'][0]['src'], W['cave'][0]['src']] if s.startswith('http')))
 ver = hashlib.md5(''.join(open(f'{OUT}/{p}', encoding='utf-8').read() for p in pages).encode()
                   + open(f'{HERE}/app.js', 'rb').read() + open(f'{HERE}/style.css', 'rb').read()).hexdigest()[:8]
