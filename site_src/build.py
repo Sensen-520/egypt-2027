@@ -402,7 +402,7 @@ def shell(pid, title, body, extra_head=''):
     return f'''<!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>{html.escape(title)}｜噗嚨共勇闖埃及</title>
+<title>{"噗嚨共勇闖埃及" if pid == "index" else html.escape(title) + "｜噗嚨共勇闖埃及"}</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0b0d18">
 <link rel="manifest" href="manifest.webmanifest">
