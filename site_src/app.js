@@ -426,9 +426,11 @@
     card.innerHTML = (d === today ? '<p class="tm-c-date"><em>今天</em></p>' : '') + (row ? '<div class="days tm-row">' + row.outerHTML + '</div>' : '') + back;
   }
   function showStop(k) {
-    var EXTRA = { '2027-01-08': 'wd', '2027-01-09': 'giza', '2027-01-16': 'sinai' }, NOSLEEP = {}, SLEEP = { '2027-01-10': 'aswan', '2027-01-15': 'dahab' };
+    var EXTRA = { '2027-01-08': 'wd', '2027-01-09': 'giza', '2027-01-16': 'sinai', '2027-01-21': 'giza' }, NOSLEEP = {}, SLEEP = { '2027-01-10': 'aswan', '2027-01-15': 'dahab' };
     var s = T.stops[k], list = days.filter(function (x) {
-      if (x.at === 'top' || !x.p) return false;
+      if (!x.p) return false;
+      if (EXTRA[x.d] === k) return true;
+      if (x.at === 'top') return false;
       return (SLEEP[x.d] || x.at) === k || x.f === k || EXTRA[x.d] === k;
     });
     var I = function (n) { return '<svg class="ic tm-ri" aria-hidden="true"><use href="#i-' + n + '"/></svg>'; };
@@ -439,27 +441,23 @@
     });
     var hit = {}; list.forEach(function (x) { hit[x.d] = 1; });
     strip.classList.add('filter');
-    // collapse each run of other days into one "…"
+    // hide other days; mark a long gap (2+ days) with "…"
     strip.querySelectorAll('.tm-gap').forEach(function (g) { g.remove(); });
-    var prevHit = null, firstHit = null, lastHit = null;
+    var run = 0, seenHit = false, firstHit = null, lastHit = null;
     strip.querySelectorAll('.tm-day').forEach(function (b) {
       var h = !!hit[b.getAttribute('data-d')];
       b.classList.toggle('hit', h); b.classList.toggle('fold', !h);
       if (h) {
-        if (prevHit === false) b.insertAdjacentHTML('beforebegin', '<span class="tm-gap">…</span>');
-        if (!firstHit) firstHit = b; lastHit = b;
-      }
-      prevHit = h;
+        if (seenHit && run >= 2) b.insertAdjacentHTML('beforebegin', '<span class="tm-gap">…</span>');
+        seenHit = true; run = 0; if (!firstHit) firstHit = b; lastHit = b;
+      } else run++;
     });
-    if (firstHit && firstHit.previousElementSibling && !firstHit.previousElementSibling.classList.contains('tm-gap'))
-      firstHit.insertAdjacentHTML('beforebegin', '<span class="tm-gap">…</span>');
-    if (lastHit && lastHit.nextElementSibling) lastHit.insertAdjacentHTML('afterend', '<span class="tm-gap">…</span>');
     if (firstHit) {
       var mid = (firstHit.offsetLeft + lastHit.offsetLeft + lastHit.offsetWidth) / 2;
       strip.scrollTo({ left: mid - strip.clientWidth / 2, behavior: 'smooth' });
     }
     card.innerHTML = '<h3>' + esc(s.n) + '</h3><p class="tm-c-s">' + esc(s.s) + '</p><div class="tm-links">' + links + '</div>'
-      + '<p class="tm-lg">' + I('bed') + '住這裡　' + I('star') + '當天去玩</p>';
+      + '<p class="tm-lg">' + I('bed') + '住這裡　' + I('star') + '白天在這裡</p>';
   }
   function intro() { showDay(view || first); }
   map.addEventListener('click', function (e) {
