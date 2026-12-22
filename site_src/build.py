@@ -220,11 +220,17 @@ def timelines(md):
     lines, out, buf = md.split('\n'), [], []
     def flush():
         if len(buf) >= 3:
+            t0 = TL_TIME.match(buf[0][0]); t1 = re.findall(r'\d{1,2}:\d{2}', buf[-1][0])
+            span = (t0.group(3) if t0 else buf[0][0]) + ('–' + t1[-1] if t1 else '')
+            out.append(f'<details><summary>▸ {span}，共 {len(buf)} 項</summary>')
+            out.append('')
             out.append('<div class="timeline">')
             for t, title, note in buf:
                 out.append(f'<div class="tl"><div class="tl-t">{esc_inline(t)}</div><div class="tl-b"><b>{tl_link(esc_inline(title))}</b>'
                            + (f'<span>{tl_link(esc_inline(note))}</span>' if note else '') + '</div></div>')
             out.append('</div>')
+            out.append('')
+            out.append('</details>')
         else:
             for t, title, note in buf:
                 out.append(f'- **{t}｜{title}**' + (f'：{note}' if note else ''))

@@ -542,4 +542,5 @@
   });
   rows.forEach(function (r) { if (!cur) return; if (r === cur) r.classList.add('is-now'); else if (r.compareDocumentPosition(cur) & 4) r.classList.add('past'); });
   if (cur) cur.querySelector('.tl-b').insertAdjacentHTML('afterbegin', '<em class="tl-now">現在</em>');
+  if (cur) { var dt = tl.closest('details'); if (dt) dt.open = true; }
 })();
