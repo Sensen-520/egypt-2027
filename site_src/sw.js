@@ -45,7 +45,7 @@ self.addEventListener('fetch', function (e) {
     return;
   }
   if (url.hostname.indexOf('open-meteo.com') >= 0) return;
-  if (url.hostname.indexOf('wikimedia.org') >= 0 || url.hostname === 'cdnjs.cloudflare.com' || url.hostname.indexOf('fonts.') === 0 || req.destination === 'image') {
+  if (url.hostname.indexOf('wikimedia.org') >= 0 || url.hostname === 'cdnjs.cloudflare.com' || url.hostname.indexOf('fonts.') === 0 || (req.destination === 'image' && url.origin !== self.location.origin)) {
     e.respondWith(cacheFirst(req, MEDIA));
     return;
   }

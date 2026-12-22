@@ -37,6 +37,8 @@ OV_DAYS = {
 # the "today" stop shown for each day (1/10 shows Abu Simbel even though you sleep in Aswan)
 OV_FOCUS = {'2027-01-04': 'giza', '2027-01-12': 'valley', '2027-01-10': 'abu', '2027-01-13': 'dendera', '2027-01-21': 'giza', '2027-01-22': 'giza'}
 
+import hashlib as _h
+OV_V = _h.md5(open(f'{HERE}/ovmap.jpg','rb').read()).hexdigest()[:8]
 def ov_build():
     W, H = 1080, 1316
     pt = lambda k: (W / 2, -20) if k == 'top' else (OV_STOPS[k]['x'] * W / 100, OV_STOPS[k]['y'] * H / 100)
@@ -61,7 +63,7 @@ def ov_build():
     strip = ''.join(f'<button class="tm-day" data-d="{d["d"]}"><b>{int(d["d"][5:7])}/{int(d["d"][8:])}</b><i>{d["wd"]}</i></button>' for d in days)
     html_ = f'''<section class="tmap-wrap" id="tripmap">
 <div class="tm-head"><p class="tm-kicker">TRIP MAP</p><h2>旅程地圖</h2><p id="tmStatus" class="tm-status"></p></div>
-<div class="tmap"><img src="ovmap.jpg" alt="埃及旅程地圖" width="1080" height="1316">
+<div class="tmap"><img src="ovmap.jpg?v={OV_V}" alt="埃及旅程地圖" width="1080" height="1316">
 <svg viewBox="0 0 1080 1316" preserveAspectRatio="none" aria-hidden="true">{svg}</svg>{pins}</div>
 <div class="tm-strip" id="tmStrip">{strip}</div>
 <div class="tm-card" id="tmCard"></div>
