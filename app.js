@@ -420,6 +420,7 @@
     } else status.innerHTML = '旅程結束，歡迎回家！';
   }
   function showDay(d) {
+    strip.classList.remove('filter'); strip.querySelectorAll('.tm-day.hit').forEach(function (b) { b.classList.remove('hit'); });
     var back = (phase === 'during' && d !== today) ? '<button class="tm-back" type="button">回到今天</button>' : '';
     var row = document.querySelector('.tm-src .dc[data-date="' + d + '"]');
     card.innerHTML = (d === today ? '<p class="tm-c-date"><em>今天</em></p>' : '') + (row ? '<div class="days tm-row">' + row.outerHTML + '</div>' : '') + back;
@@ -436,6 +437,11 @@
       var sleep = (SLEEP[x.d] || x.at) === k && !NOSLEEP[x.d];
       links += '<a href="' + x.p + '.html">' + I(sleep ? 'bed' : 'star') + '<b>' + md(x.d) + '<small>週' + x.wd + '</small></b>' + esc(x.t) + '<em>›</em></a>';
     });
+    var hit = {}; list.forEach(function (x) { hit[x.d] = 1; });
+    strip.classList.add('filter');
+    var firstHit = null;
+    strip.querySelectorAll('.tm-day').forEach(function (b) { var h = !!hit[b.getAttribute('data-d')]; b.classList.toggle('hit', h); if (h && !firstHit) firstHit = b; });
+    if (firstHit) strip.scrollTo({ left: firstHit.offsetLeft - 12, behavior: 'smooth' });
     card.innerHTML = '<h3>' + esc(s.n) + '</h3><p class="tm-c-s">' + esc(s.s) + '</p><div class="tm-links">' + links + '</div>'
       + '<p class="tm-lg">' + I('bed') + '住這裡　' + I('star') + '當天去玩</p>';
   }
