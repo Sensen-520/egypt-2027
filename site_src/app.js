@@ -425,7 +425,7 @@
     card.innerHTML = (d === today ? '<p class="tm-c-date"><em>今天</em></p>' : '') + (row ? '<div class="days tm-row">' + row.outerHTML + '</div>' : '') + back;
   }
   function showStop(k) {
-    var EXTRA = { '2027-01-08': 'wd', '2027-01-09': 'giza', '2027-01-16': 'sinai' }, NOSLEEP = { '2027-01-15': 1 }, SLEEP = { '2027-01-10': 'aswan' };
+    var EXTRA = { '2027-01-08': 'wd', '2027-01-09': 'giza', '2027-01-16': 'sinai' }, NOSLEEP = {}, SLEEP = { '2027-01-10': 'aswan', '2027-01-15': 'dahab' };
     var s = T.stops[k], list = days.filter(function (x) {
       if (x.at === 'top' || !x.p) return false;
       return (SLEEP[x.d] || x.at) === k || x.f === k || EXTRA[x.d] === k;
