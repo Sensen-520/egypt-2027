@@ -655,3 +655,4 @@ details.credits>summary{cursor:pointer;padding:12px 0;color:var(--mute)}
 .tm-guide{margin:2px 0 0;font-size:13px;color:var(--mute);text-align:center}
 .tm-card:empty{display:none}
 .tm-status:empty{display:none}
+html,body,.tmap,.tm-pin,.tm-strip,.tm-day,a,button{touch-action:manipulation}
