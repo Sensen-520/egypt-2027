@@ -474,8 +474,21 @@
       + '<p class="tm-lg">' + I('bed') + '住這裡　' + I('star') + '白天在這裡</p>';
   }
   function intro() { showDay(view || first); }
+  var picked = null, pickedDay = null;
+  function clearAll() {
+    picked = null; pickedDay = null;
+    map.classList.remove('pick');
+    map.querySelectorAll('.tm-leg').forEach(function (p) { p.classList.remove('sel', 'done'); });
+    map.querySelectorAll('.tm-pin').forEach(function (p) { p.classList.remove('now', 'done'); });
+    strip.classList.remove('filter', 'folded');
+    strip.querySelectorAll('.tm-day').forEach(function (d) { d.classList.remove('hit', 'fold', 'on'); });
+    strip.querySelectorAll('.tm-gap').forEach(function (g) { g.remove(); });
+    card.innerHTML = '<p class="tm-c-s">點地圖上的地點，或下面的日期，看路線和行程。</p>';
+  }
   map.addEventListener('click', function (e) {
     var b = e.target.closest('.tm-pin'); if (!b) return;
+    if (picked === b.getAttribute('data-k')) { clearAll(); return; }
+    picked = b.getAttribute('data-k'); pickedDay = null;
     map.querySelectorAll('.tm-pin').forEach(function (x) { x.classList.remove('now'); });
     b.classList.add('now');
     strip.querySelectorAll('.tm-day').forEach(function (x) { x.classList.remove('on'); });
@@ -483,7 +496,9 @@
   });
   strip.addEventListener('click', function (e) {
     var b = e.target.closest('.tm-day'); if (!b) return;
-    view = b.getAttribute('data-d'); render(); showDay(view);
+    if (pickedDay === b.getAttribute('data-d')) { clearAll(); return; }
+    picked = null; pickedDay = b.getAttribute('data-d');
+    view = pickedDay; render(); showDay(view);
   });
   card.addEventListener('click', function (e) {
     if (e.target.closest('.tm-back')) { view = today; render(); showDay(view); scrollStrip(); }
