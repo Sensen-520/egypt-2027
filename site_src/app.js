@@ -425,11 +425,19 @@
     card.innerHTML = (d === today ? '<p class="tm-c-date"><em>今天</em></p>' : '') + (row ? '<div class="days tm-row">' + row.outerHTML + '</div>' : '') + back;
   }
   function showStop(k) {
-    var s = T.stops[k], list = days.filter(function (x) { return x.f === k || (x.at === k && x.p); });
-    var seen = {}, links = '';
-    list.forEach(function (x) { links += '<a href="' + x.p + '.html"><b>' + md(x.d) + '</b>' + esc(x.t) + '<em>›</em></a>'; });
-    card.innerHTML = '<p class="tm-c-date">' + (list.length ? md(list[0].d) + (list.length > 1 ? ' – ' + md(list[list.length - 1].d) : '') : '') + '</p>'
-      + '<h3>' + esc(s.n) + '</h3><p class="tm-c-s">' + esc(s.s) + '</p><div class="tm-links">' + links + '</div>';
+    var EXTRA = { '2027-01-08': 'wd', '2027-01-09': 'giza', '2027-01-16': 'sinai' }, NOSLEEP = { '2027-01-15': 1 }, SLEEP = { '2027-01-10': 'aswan' };
+    var s = T.stops[k], list = days.filter(function (x) {
+      if (x.at === 'top' || !x.p) return false;
+      return (SLEEP[x.d] || x.at) === k || x.f === k || EXTRA[x.d] === k;
+    });
+    var I = function (n) { return '<svg class="ic tm-ri" aria-hidden="true"><use href="#i-' + n + '"/></svg>'; };
+    var links = '';
+    list.forEach(function (x) {
+      var sleep = (SLEEP[x.d] || x.at) === k && !NOSLEEP[x.d];
+      links += '<a href="' + x.p + '.html">' + I(sleep ? 'bed' : 'star') + '<b>' + md(x.d) + '<small>週' + x.wd + '</small></b>' + esc(x.t) + '<em>›</em></a>';
+    });
+    card.innerHTML = '<h3>' + esc(s.n) + '</h3><p class="tm-c-s">' + esc(s.s) + '</p><div class="tm-links">' + links + '</div>'
+      + '<p class="tm-lg">' + I('bed') + '住這裡　' + I('star') + '當天去玩</p>';
   }
   function intro() { showDay(view || first); }
   map.addEventListener('click', function (e) {
