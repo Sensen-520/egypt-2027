@@ -420,7 +420,7 @@
     } else status.innerHTML = '旅程結束，歡迎回家！';
   }
   function showDay(d) {
-    strip.classList.remove('filter'); strip.querySelectorAll('.tm-day.hit').forEach(function (b) { b.classList.remove('hit'); });
+    strip.classList.remove('filter'); strip.querySelectorAll('.tm-day').forEach(function (b) { b.classList.remove('hit', 'fold'); }); strip.querySelectorAll('.tm-gap').forEach(function (g) { g.remove(); });
     var back = (phase === 'during' && d !== today) ? '<button class="tm-back" type="button">回到今天</button>' : '';
     var row = document.querySelector('.tm-src .dc[data-date="' + d + '"]');
     card.innerHTML = (d === today ? '<p class="tm-c-date"><em>今天</em></p>' : '') + (row ? '<div class="days tm-row">' + row.outerHTML + '</div>' : '') + back;
@@ -439,13 +439,23 @@
     });
     var hit = {}; list.forEach(function (x) { hit[x.d] = 1; });
     strip.classList.add('filter');
-    var firstHit = null, lastHit = null;
-    strip.querySelectorAll('.tm-day').forEach(function (b) { var h = !!hit[b.getAttribute('data-d')]; b.classList.toggle('hit', h); if (h) { if (!firstHit) firstHit = b; lastHit = b; } });
+    // collapse each run of other days into one "…"
+    strip.querySelectorAll('.tm-gap').forEach(function (g) { g.remove(); });
+    var prevHit = null, firstHit = null, lastHit = null;
+    strip.querySelectorAll('.tm-day').forEach(function (b) {
+      var h = !!hit[b.getAttribute('data-d')];
+      b.classList.toggle('hit', h); b.classList.toggle('fold', !h);
+      if (h) {
+        if (prevHit === false) b.insertAdjacentHTML('beforebegin', '<span class="tm-gap">…</span>');
+        if (!firstHit) firstHit = b; lastHit = b;
+      }
+      prevHit = h;
+    });
+    if (firstHit && firstHit.previousElementSibling && !firstHit.previousElementSibling.classList.contains('tm-gap'))
+      firstHit.insertAdjacentHTML('beforebegin', '<span class="tm-gap">…</span>');
+    if (lastHit && lastHit.nextElementSibling) lastHit.insertAdjacentHTML('afterend', '<span class="tm-gap">…</span>');
     if (firstHit) {
-      // center the first group of lit days that fits on screen (開羅 spans 1/5–1/20)
-      var end = firstHit;
-      strip.querySelectorAll('.tm-day.hit').forEach(function (b) { if (b.offsetLeft + b.offsetWidth - firstHit.offsetLeft <= strip.clientWidth - 24) end = b; });
-      var mid = (firstHit.offsetLeft + end.offsetLeft + end.offsetWidth) / 2;
+      var mid = (firstHit.offsetLeft + lastHit.offsetLeft + lastHit.offsetWidth) / 2;
       strip.scrollTo({ left: mid - strip.clientWidth / 2, behavior: 'smooth' });
     }
     card.innerHTML = '<h3>' + esc(s.n) + '</h3><p class="tm-c-s">' + esc(s.s) + '</p><div class="tm-links">' + links + '</div>'
