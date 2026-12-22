@@ -483,7 +483,7 @@
     strip.classList.remove('filter', 'folded');
     strip.querySelectorAll('.tm-day').forEach(function (d) { d.classList.remove('hit', 'fold', 'on'); });
     strip.querySelectorAll('.tm-gap').forEach(function (g) { g.remove(); });
-    card.innerHTML = '<p class="tm-c-s">點地圖上的地點，或下面的日期，看路線和行程。</p>';
+    card.innerHTML = '';
   }
   map.addEventListener('click', function (e) {
     var b = e.target.closest('.tm-pin'); if (!b) return;
