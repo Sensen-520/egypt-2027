@@ -439,9 +439,12 @@
     });
     var hit = {}; list.forEach(function (x) { hit[x.d] = 1; });
     strip.classList.add('filter');
-    var firstHit = null;
-    strip.querySelectorAll('.tm-day').forEach(function (b) { var h = !!hit[b.getAttribute('data-d')]; b.classList.toggle('hit', h); if (h && !firstHit) firstHit = b; });
-    if (firstHit) strip.scrollTo({ left: firstHit.offsetLeft - 12, behavior: 'smooth' });
+    var firstHit = null, lastHit = null;
+    strip.querySelectorAll('.tm-day').forEach(function (b) { var h = !!hit[b.getAttribute('data-d')]; b.classList.toggle('hit', h); if (h) { if (!firstHit) firstHit = b; lastHit = b; } });
+    if (firstHit) {
+      var mid = (firstHit.offsetLeft + lastHit.offsetLeft + lastHit.offsetWidth) / 2;
+      strip.scrollTo({ left: mid - strip.clientWidth / 2, behavior: 'smooth' });
+    }
     card.innerHTML = '<h3>' + esc(s.n) + '</h3><p class="tm-c-s">' + esc(s.s) + '</p><div class="tm-links">' + links + '</div>'
       + '<p class="tm-lg">' + I('bed') + '住這裡　' + I('star') + '當天去玩</p>';
   }
