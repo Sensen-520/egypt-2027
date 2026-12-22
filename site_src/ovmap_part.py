@@ -59,8 +59,10 @@ def ov_build():
             for d, wd, t, sleep, page in DAYS]
     stops = {k: dict(n=v['n'], s=v['s']) for k, v in OV_STOPS.items()}
     # zoom cards (demo: Abu Simbel)
-    stops['abu'].update(z=1, zy=6, ph=_ABU_PH, go='d0110.html#s2', dt='1/10（日）凌晨出發，早上 07:30 到',
+    stops['abu'].update(z='tilt', ph=_ABU_PH, go='d0110.html#s2', dt='1/10（日）凌晨出發，早上 07:30 到',
         lt='拉美西斯二世在埃及南方國界刻出的大神殿，四尊 20 公尺坐像。1960 年代為了蓋亞斯文高壩，整座神殿被切成上千塊、往上搬了 65 公尺。')
+    stops['valley'].update(z='3d', go='d0112.html#s3', dt='1/12（二）清晨熱氣球，接著進帝王谷',
+        lt='底比斯西岸的山谷裡，藏著 60 多座法老的墓，圖坦卡門也在這裡。日出時坐熱氣球從空中看整片西岸，再下來進墓室看三千年前的彩繪。')
     svg = ''.join(f'<path class="tm-leg {l["m"]}" style="--i:{n}" {'pathLength="1" ' if l["m"]=="car" else ''}data-d="{l["d"]}" data-a="{l["a"]}" data-b="{l["b"]}" d="{l["p"]}"/>' for n, l in enumerate(legs))
     pins = ''.join(f'<button class="tm-pin s-{v["side"]}" data-k="{k}" style="left:{v["x"]}%;top:{v["y"]}%" aria-label="{v["n"]}"><i></i><span>{v["n"]}</span></button>'
                    for k, v in OV_STOPS.items())
