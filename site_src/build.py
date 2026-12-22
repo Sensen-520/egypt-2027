@@ -419,6 +419,7 @@ def shell(pid, title, body, extra_head=''):
 {body}
 <div id="srch" class="srch" hidden><div class="srch-in"><div class="srch-bar"><svg class="ic" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="srch-q" type="search" placeholder="搜尋：例如 小費、聖甲蟲、廁所、駱駝" autocomplete="off" enterkeyhint="search"><button class="srch-x" onclick="closeSearch()" aria-label="關閉">取消</button></div><div id="srch-r" class="srch-r"></div></div></div>
 <div id="lb" class="lb" hidden><button class="lb-x" aria-label="關閉">✕</button><button class="lb-p" aria-label="上一張">‹</button><button class="lb-n" aria-label="下一張">›</button><figure><img alt=""><figcaption></figcaption></figure></div>
+{'' if pid == 'index' else '<button class="backbtn" type="button" aria-label="回上一頁" onclick="if(history.length>1&&document.referrer.indexOf(location.host)>-1)history.back();else location.href=\'index.html\'"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span>上一頁</span></button>'}
 <script>{WX_JS}</script>
 <script src="app.js"></script>
 </body></html>'''
