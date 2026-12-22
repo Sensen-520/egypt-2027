@@ -392,7 +392,7 @@ def divider():
     return f'<div class="div">{ic("eye")}</div>'
 
 # ---------------------------------------------------------------- page shell
-NAV = [('index', '目錄・今日行程'), ('flights', '機票與航班'), ('weather', '天氣')] + [(p[0], p[2]) for p in PAGES]
+NAV = [('index', '首頁'), ('flights', '機票與航班'), ('weather', '天氣')] + [(p[0], p[2]) for p in PAGES]
 NAV_IC = {'index': 'pyr', 'flights': 'plane', 'weather': 'sun', 'tips': 'scarab', 'souvenirs': 'lotus', 'arabic': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'pyr', 'food': 'lotus'}
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Sans+Egyptian+Hieroglyphs&family=Noto+Serif+TC:wght@600;900&display=swap">')
@@ -412,7 +412,7 @@ def shell(pid, title, body, extra_head=''):
 <link rel="stylesheet" href="style.css">
 {extra_head}</head><body data-page="{pid}">
 {ICONS}
-<header class="bar"><a class="home" href="{"index.html" if pid == "index" else "index.html#from-" + pid}" aria-label="回目錄">{ic("pyr")}<span>目錄</span></a><span class="bar-t">{html.escape(title)}</span>
+<header class="bar"><a class="home" href="{"index.html" if pid == "index" else "index.html#from-" + pid}" aria-label="回首頁">{ic("pyr")}<span>首頁</span></a><span class="bar-t">{"" if pid == "index" else html.escape(title)}</span>
 <button class="search-btn" aria-label="搜尋" onclick="openSearch()"><svg class="ic" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
 <button class="menu-btn" aria-label="所有頁面" onclick="document.body.classList.toggle('drawer-open')"><i></i><i></i><i></i></button></header>
 <nav class="drawer" onclick="if(event.target.closest('a')||event.target===this)document.body.classList.remove('drawer-open')"><div class="drawer-in"><p class="drawer-h">{ic("eye")} 跳到…</p>{items}</div></nav>
@@ -493,8 +493,8 @@ for i, (pid, src, label, hero) in enumerate(PAGES):
     prev_ = PAGES[i - 1] if i > 0 else None
     next_ = PAGES[i + 1] if i + 1 < len(PAGES) else None
     pager = '<nav class="pager">'
-    pager += (f'<a href="{prev_[0]}.html" class="prev"><small>上一頁</small>{html.escape(prev_[2])}</a>' if prev_ else '<a href="index.html" class="prev"><small>上一頁</small>目錄</a>')
-    pager += (f'<a href="{next_[0]}.html" class="next"><small>下一頁</small>{html.escape(next_[2])}</a>' if next_ else '<a href="index.html" class="next"><small>回到</small>目錄</a>')
+    pager += (f'<a href="{prev_[0]}.html" class="prev"><small>上一頁</small>{html.escape(prev_[2])}</a>' if prev_ else '<a href="index.html" class="prev"><small>上一頁</small>首頁</a>')
+    pager += (f'<a href="{next_[0]}.html" class="next"><small>下一頁</small>{html.escape(next_[2])}</a>' if next_ else '<a href="index.html" class="next"><small>回到</small>首頁</a>')
     pager += '</nav>'
     credits = [p for p in wall2 if p.get('credit')]
     cred_html = ''
@@ -536,7 +536,7 @@ weather_body = f'''<div class="hero plain sunbg"><div class="hero-in"><p class="
 {wcards}
 <p class="hint">資料來源：Open-Meteo（ERA5 歷史資料與預報）。平均值是大範圍網格算出來的，沙漠、山頂的實際溫度常常更冷，尤其是日出前。</p>
 {divider()}
-<nav class="pager"><a href="index.html" class="prev"><small>回到</small>目錄</a><a href="d0104.html" class="next"><small>下一頁</small>1/4 出發</a></nav>
+<nav class="pager"><a href="index.html" class="prev"><small>回到</small>首頁</a><a href="d0104.html" class="next"><small>下一頁</small>1/4 出發</a></nav>
 </main>'''
 open(f'{OUT}/weather.html', 'w', encoding='utf-8').write(shell('weather', '天氣', weather_body))
 
@@ -590,7 +590,7 @@ index_body = f'''<div class="hero tall home" style="background-image:url('hero.j
 <p class="foot">照片：自己的資料夾、Wikimedia Commons（各頁最下面有來源）。地圖：© OpenStreetMap © CARTO。天氣：Open-Meteo。</p>
 </main>
 <script>window.TRIP_DAYS={days_js};</script>'''
-open(f'{OUT}/index.html', 'w', encoding='utf-8').write(shell('index', '目錄・今日行程', index_body))
+open(f'{OUT}/index.html', 'w', encoding='utf-8').write(shell('index', '噗嚨共勇闖埃及', index_body))
 
 # ---------------------------------------------------------------- assets
 shutil.copy(f'{HERE}/style.css', f'{OUT}/style.css')
