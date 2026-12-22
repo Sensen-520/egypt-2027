@@ -18,9 +18,25 @@ def mask_html(h):
         else:
             out.append(part if skip else pat.sub(lambda m: '<span class="pv">' + m.group(0) + '</span>', part))
     return ''.join(out)
+FLY = re.compile(r'(?:EY|MS|SM)\s?\d{2,4}|起飛|落地|降落|轉機|航班|抵達|機場')
+CSS = ('<style>.fl-route,.fl-date,.fl-facts dd,.fl-note,.fl-sum li>*:not(b),.dc-fl,.flight,.fl-mid'
+       '{filter:blur(6px);-webkit-user-select:none;user-select:none}</style>')
+def blur_blocks(h):
+    # whole list items / timeline rows that talk about a flight get blurred (times included)
+    def li(m):
+        inner = re.sub(r'<[^>]+>', '', m.group(0))
+        if FLY.search(inner):
+            return re.sub(r'^<li(\s|>)', lambda x: '<li class="pv"' + (x.group(1) if x.group(1) != '>' else '>'), m.group(0), count=1)
+        return m.group(0)
+    h = re.sub(r'<li(?:\s[^>]*)?>(?:(?!</?li[\s>]).)*?</li>', li, h, flags=re.S)
+    def tl(m):
+        inner = re.sub(r'<[^>]+>', '', m.group(0))
+        return m.group(0).replace('<div class="tl">', '<div class="tl pv">', 1) if FLY.search(inner) else m.group(0)
+    h = re.sub(r'<div class="tl">.*?</div></div>', tl, h, flags=re.S)
+    return h.replace('</head>', CSS + '</head>', 1)
 n = 0
 for f in glob.glob(f'{OUT}/*.html'):
-    s = open(f, encoding='utf-8').read(); t = mask_html(s)
+    s = open(f, encoding='utf-8').read(); t = blur_blocks(mask_html(s))
     if t != s: n += 1; open(f, 'w', encoding='utf-8').write(t)
 sj = f'{OUT}/search.json'
 if os.path.exists(sj):
