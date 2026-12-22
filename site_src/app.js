@@ -420,7 +420,7 @@
     } else status.innerHTML = '旅程結束，歡迎回家！';
   }
   function showDay(d) {
-    strip.classList.remove('filter'); strip.querySelectorAll('.tm-day').forEach(function (b) { b.classList.remove('hit', 'fold'); }); strip.querySelectorAll('.tm-gap').forEach(function (g) { g.remove(); });
+    strip.classList.remove('filter', 'folded'); strip.querySelectorAll('.tm-day').forEach(function (b) { b.classList.remove('hit', 'fold'); }); strip.querySelectorAll('.tm-gap').forEach(function (g) { g.remove(); });
     var back = (phase === 'during' && d !== today) ? '<button class="tm-back" type="button">回到今天</button>' : '';
     var row = document.querySelector('.tm-src .dc[data-date="' + d + '"]');
     card.innerHTML = (d === today ? '<p class="tm-c-date"><em>今天</em></p>' : '') + (row ? '<div class="days tm-row">' + row.outerHTML + '</div>' : '') + back;
@@ -441,7 +441,7 @@
     });
     var hit = {}; list.forEach(function (x) { hit[x.d] = 1; });
     strip.classList.add('filter');
-    strip.querySelectorAll('.tm-gap').forEach(function (g) { g.remove(); });
+    strip.querySelectorAll('.tm-gap').forEach(function (g) { g.remove(); }); strip.classList.remove('folded');
     var firstHit = null, lastHit = null;
     strip.querySelectorAll('.tm-day').forEach(function (b) {
       var h = !!hit[b.getAttribute('data-d')];
@@ -450,13 +450,16 @@
     });
     // only when the lit days don't fit on screen (開羅): hide the others, "…" for gaps of 2+ days
     if (firstHit && lastHit.offsetLeft + lastHit.offsetWidth - firstHit.offsetLeft > strip.clientWidth - 24) {
-      var run = 0, seenHit = false;
-      strip.querySelectorAll('.tm-day').forEach(function (b) {
-        if (b.classList.contains('hit')) {
-          if (seenHit && run >= 2) b.insertAdjacentHTML('beforebegin', '<span class="tm-gap">…</span>');
-          seenHit = true; run = 0;
-        } else { b.classList.add('fold'); run++; }
-      });
+      // a single day between lit days stays (dimmed); longer gaps and the ends fold away
+      strip.classList.add('folded');
+      var ds = Array.prototype.slice.call(strip.querySelectorAll('.tm-day')), i0 = ds.indexOf(firstHit), i1 = ds.indexOf(lastHit);
+      ds.forEach(function (b, i) { if (!b.classList.contains('hit') && (i < i0 || i > i1)) b.classList.add('fold'); });
+      for (var i = i0, run = []; i <= i1; i++) {
+        if (ds[i].classList.contains('hit')) {
+          if (run.length >= 2) { run.forEach(function (b) { b.classList.add('fold'); }); ds[i].insertAdjacentHTML('beforebegin', '<span class="tm-gap">…</span>'); }
+          run = [];
+        } else run.push(ds[i]);
+      }
     }
     if (firstHit) {
       var mid = (firstHit.offsetLeft + lastHit.offsetLeft + lastHit.offsetWidth) / 2;
