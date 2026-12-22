@@ -643,3 +643,6 @@ details.credits>summary{cursor:pointer;padding:12px 0;color:var(--mute)}
 .tm-strip.filter .tm-day.fold{display:none}
 .tm-gap{flex:0 0 auto;align-self:center;padding:0 2px;color:var(--mute);font:700 18px var(--display);letter-spacing:.05em;opacity:.7}
 .tm-strip.filter{justify-content:safe center}
+.tm-strip.folded{gap:4px}
+.tm-strip.folded .tm-day{width:42px}
+.tm-strip.folded .tm-gap{padding:0}
