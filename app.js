@@ -406,7 +406,7 @@
     });
     if (phase === 'before') {
       var n = Math.round((Date.parse(first) - Date.parse(today)) / 864e5);
-      status.innerHTML = '還有 <b>' + n + '</b> 天出發';
+      status.innerHTML = '';
     } else if (phase === 'during') {
       var t = dayOf(today), idx = days.indexOf(t) + 1;
       status.innerHTML = '今天 ' + md(today) + '（第 ' + idx + ' 天）：' + esc(t.t);
