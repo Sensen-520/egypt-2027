@@ -1,6 +1,6 @@
 # Trip overview map on the home page (exec'd from build.py)
 OV_STOPS = {  # id: name, x%, y%, label side, short line, pages
- 'giza':  dict(n='開羅・吉薩', x=38, y=16, side='r', s='金字塔、獅身人面像、大埃及博物館、科普特開羅'),
+ 'giza':  dict(n='開羅', x=38, y=16, side='r', s='金字塔、獅身人面像、大埃及博物館、科普特開羅'),
  'wd':    dict(n='黑白沙漠', x=14, y=39, side='b', s='黑沙漠、水晶山、白沙漠，睡在沙漠營地'),
  'aswan': dict(n='亞斯文', x=60, y=64, side='r', s='菲萊神廟、努比亞村、尼羅河風帆船'),
  'abu':   dict(n='阿布辛貝', x=31, y=72, side='t', s='拉美西斯二世的四尊巨像'),
