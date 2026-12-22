@@ -630,3 +630,9 @@ details.credits{background:var(--panel);border:1px solid var(--line2);border-rad
 details.credits>summary{cursor:pointer;padding:12px 0;color:var(--mute)}
 .days-fold .fold-ic{display:inline-flex;align-items:center;gap:4px}
 
+
+.tm-links a .tm-ri{flex:none;width:18px;height:18px;color:var(--gold);margin-right:2px}
+.tm-links a b small{display:block;font-size:11px;color:var(--mute);font-weight:400;line-height:1.2}
+.tm-lg{margin:10px 0 0;font-size:12px;color:var(--mute);display:flex;align-items:center;gap:4px}
+.tm-lg .tm-ri{width:14px;height:14px;color:var(--gold)}
+.tm-links a{align-items:center}
