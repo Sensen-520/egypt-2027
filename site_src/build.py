@@ -186,7 +186,7 @@ DAYS = [  # date, weekday, title, sleep, page
 ]
 
 PAGES = [  # page id, file, nav label, source md, hero
-    ('d0104', 'v2_d4', '1/4 出發', None),
+    ('d0104', 'v2_d4', '1/4 出發', {'src': 'dh_d0104.jpg'}),
     ('d0105', 'v2_d5', '1/5 薩卡拉・達舒爾', LOCAL_PH['djoser']),
     ('d0106', 'v2_d6', '1/6 吉薩', W['giza'][0]),
     ('d0107', 'v2_d7', '1/7–1/8 黑白沙漠', LOCAL_PH['white']),
@@ -194,12 +194,12 @@ PAGES = [  # page id, file, nav label, source md, hero
     ('d0110', 'v2_d10', '1/10 阿布辛貝・菲萊', W['abusimbel'][0]),
     ('d0111', 'v2_d11', '1/11 卡納克神廟', W['karnak'][1]),
     ('d0112', 'v2_d12', '1/12 西岸・盧克索神廟', W['hatshepsut'][0]),
-    ('d0113', 'v2_d13', '1/13 丹德拉・洪加達', None),
-    ('d0114', 'v2_d14', '1/14 飛沙姆・達哈布', None),
-    ('d0115', 'v2_d15', '1/15–1/16 西奈山・修道院', None),
-    ('d0118', 'v2_d18', '1/17–1/19 潛水 AOW・沙姆', None),
+    ('d0113', 'v2_d13', '1/13 丹德拉・洪加達', {'src': 'dh_d0113.jpg'}),
+    ('d0114', 'v2_d14', '1/14 飛沙姆・達哈布', {'src': 'dh_d0114.jpg'}),
+    ('d0115', 'v2_d15', '1/15–1/16 西奈山・修道院', {'src': 'dh_d0115.jpg'}),
+    ('d0118', 'v2_d18', '1/17–1/19 潛水 AOW・沙姆', {'src': 'dh_d0118.jpg'}),
     ('d0120', 'v2_d20', '1/20 科普特開羅・洞穴教堂', W['cave'][0]),
-    ('d0121', 'v2_d21', '1/21 回台灣', None),
+    ('d0121', 'v2_d21', '1/21 回台灣', {'src': 'dh_d0121.jpg'}),
     ('hotels', 'v2_hotels', '住宿', None),
     ('budget', 'v2_budget', '旅費預估', None),
     ('tips', 'v2_tips', '實用提醒', None),
@@ -383,17 +383,40 @@ ICONS = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true
 <symbol id="i-plane" viewBox="0 0 24 24"><path d="M10.5 21l1.8-.6 1.2-6.9 6.2-2.2c1.3-.5 1.3-2.3 0-2.6l-6.2-1.1L12.3 1.6 10.5 1l.4 6.2-5 2-2.3-2.1L2 7.4l1.6 3.6L2 14.6l1.6.3 2.3-2.1 5 2Z"/></symbol>
 <symbol id="i-cross" viewBox="0 0 24 24"><path d="M12 2v20M6 8h12"/></symbol>
 <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h7"/></symbol>
+<symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 7.5h18v3a1.8 1.8 0 0 0 0 3.6v3H3v-3a1.8 1.8 0 0 0 0-3.6Z"/><path d="M15 7.5v9.6" stroke-dasharray="1.6 1.6"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.8l2.8 6 6.4.6-4.8 4.3 1.4 6.4L12 16.8l-5.8 3.3 1.4-6.4L2.8 9.4l6.4-.6Z"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7 3.5h10v5a5 5 0 0 1-10 0Z"/><path d="M7 5.5H3.8c0 3 1.4 4.6 3.6 4.9M17 5.5h3.2c0 3-1.4 4.6-3.6 4.9M12 13.5V18M8 20.5h8M9.5 18h5"/></symbol>
+<symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3.5 22 20.5H2Z"/><path d="M12 10v4.5M12 17.4v.2"/></symbol>
+<symbol id="i-bus" viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="14" rx="2.5"/><path d="M4 11h16M7.5 17.5V20M16.5 17.5V20M8 14.3h.1M16 14.3h.1"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 8.5h4l1.6-2.5h6.8L17 8.5h4V19H3Z"/><circle cx="12" cy="13.3" r="3.4"/></symbol>
+<symbol id="i-bed" viewBox="0 0 24 24"><path d="M2.5 19V6M2.5 15h19v4M21.5 15v-3.5a3 3 0 0 0-3-3H11V15"/><circle cx="6.8" cy="11.3" r="2"/></symbol>
+<symbol id="i-coin" viewBox="0 0 24 24"><ellipse cx="9.5" cy="8" rx="6" ry="3"/><path d="M3.5 8v4c0 1.7 2.7 3 6 3s6-1.3 6-3V8"/><path d="M8.5 15.5v3c0 1.7 2.7 3 6 3s6-1.3 6-3v-4c0-1.6-2.4-2.9-5.5-3"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6.5V12l3.5 2.2"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-4.5 3.5V16H4Z"/><path d="M8 9.3h8M8 12.3h5"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6Z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></symbol>
+<symbol id="i-fork" viewBox="0 0 24 24"><path d="M7 2.5v6.5a2.5 2.5 0 0 0 5 0V2.5M9.5 2.5V21.5"/><path d="M17.5 21.5V2.5c-2.3 1-3.5 3.5-3.5 7v3.5h3.5"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.2"/></symbol>
+<symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8.5 3.5 3 6.5l2 4.5 2.5-1.2V20.5h9V9.8L19 11l2-4.5-5.5-3a3.5 3.5 0 0 1-7 0Z"/></symbol>
 </defs></svg>'''
 
 def ic(name, cls='ic'):
     return f'<svg class="{cls}" aria-hidden="true"><use href="#i-{name}"/></svg>'
+
+
+EMO = {'🎟️': 'ticket', '🎟': 'ticket', '✝️': 'cross', '✝': 'cross', '🏆': 'trophy', '⚠️': 'warn', '⚠': 'warn', '🚌': 'bus', '📷': 'camera', '⭐': 'star', '☀️': 'noon', '☀': 'noon'}
+_EMO_RE = re.compile('|'.join(sorted(map(re.escape, EMO), key=len, reverse=True)))
+def emo_icons(h):
+    parts = re.split(r'(<[^>]+>)', h)
+    for i in range(0, len(parts), 2):
+        parts[i] = _EMO_RE.sub(lambda m: ic(EMO[m.group(0)], 'ic emo emo-' + EMO[m.group(0)]), parts[i])
+    return ''.join(parts)
 
 def divider():
     return f'<div class="div">{ic("eye")}</div>'
 
 # ---------------------------------------------------------------- page shell
 NAV = [('index', '首頁'), ('flights', '機票與航班'), ('weather', '天氣')] + [(p[0], p[2]) for p in PAGES]
-NAV_IC = {'index': 'pyr', 'flights': 'plane', 'weather': 'sun', 'tips': 'scarab', 'souvenirs': 'lotus', 'arabic': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'pyr', 'food': 'lotus'}
+NAV_IC = {'index': 'pyr', 'flights': 'plane', 'weather': 'noon', 'hotels': 'bed', 'budget': 'coin', 'tips': 'info', 'souvenirs': 'bag', 'arabic': 'chat', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'clock', 'food': 'fork'}
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Sans+Egyptian+Hieroglyphs&family=Noto+Serif+TC:wght@600;900&display=swap">')
 
@@ -467,6 +490,7 @@ for i, (pid, src, label, hero) in enumerate(PAGES):
     elif pid == 'gods':
         body_html = render_gods(md)
     body_html = re.sub(r'<h2>', '<h2>' + ic('lotus', 'ic h2ic'), body_html)
+    body_html = emo_icons(body_html)
     body_html = add_ids(body_html)
     wall = used + EXTRA_WALL.get(pid, [])
     seen, wall2 = set(), []
@@ -560,8 +584,8 @@ for d, wd, t, sleep, page in DAYS:
         rows += f'<a class="dc has" href="{page}.html" data-pid="{page}" data-date="{d}">{inner}<em>›</em></a>'
     else:
         rows += f'<div class="dc" data-date="{d}">{inner}<em class="soon">整理中</em></div>'
-gicons = {'hotels': 'moon', 'budget': 'scarab', 'tips': 'scarab', 'souvenirs': 'lotus', 'arabic': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'pyr', 'food': 'lotus'}
-guides = f'<a class="guide" href="flights.html">{ic("plane")}<span>機票與航班</span></a><a class="guide" href="weather.html">{ic("sun")}<span>天氣與穿著</span></a>' + ''.join(
+gicons = {'hotels': 'bed', 'budget': 'coin', 'tips': 'info', 'souvenirs': 'bag', 'arabic': 'chat', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'clock', 'food': 'fork'}
+guides = f'<a class="guide" href="flights.html">{ic("plane")}<span>機票與航班</span></a><a class="guide" href="weather.html">{ic("noon")}<span>天氣與穿著</span></a>' + ''.join(
     f'<a class="guide" href="{p[0]}.html" data-pid="{p[0]}">{ic(gicons[p[0]])}<span>{html.escape(p[2])}</span></a>' for p in PAGES if not p[0].startswith('d'))
 days_js = json.dumps([{'d': d, 'wd': wd, 't': t, 'p': page} for d, wd, t, sleep, page in DAYS], ensure_ascii=False)
 hero = W['giza'][0]
@@ -579,8 +603,7 @@ index_body = f'''<div class="hero tall home" style="background-image:url('hero.j
 <div class="days">{rows}</div>
 </details>
 {sec("出發前看", "scarab")}
-<a class="cashcard" href="tips.html#cash"><b>每人帶 1,300 美金現金</b><span>落地開羅每人至少換 250 美金成埃鎊（其中公費 120 美金換好當場交出）；其餘分成 5 個信封。點這裡看怎麼分</span><em>›</em></a>
-<a class="cashcard" href="tips.html#clothes"><b>建議攜帶的衣物</b><span>從 20°C 到西奈山頂零下，要帶哪些衣服</span><em>›</em></a>
+<div class="cash2"><a class="cashcard" href="tips.html#cash">{ic("coin")}<b>每人帶 1,300 美金</b><span>怎麼換、怎麼分信封</span></a><a class="cashcard" href="tips.html#clothes">{ic("shirt")}<b>衣物清單</b><span>20°C 到西奈山頂零下</span></a></div>
 <div class="guides">{guides}</div>
 {divider()}
 <section class="offline">{sec("沒網路也能看", "lotus")}
@@ -624,7 +647,9 @@ for p_id, p_label in [('flights', '機票與航班'), ('weather', '天氣')] + [
 json.dump(SEARCH, open(f'{OUT}/search.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('search entries', len(SEARCH))
 pages = ['index.html', 'flights.html', 'weather.html'] + [f'{p[0]}.html' for p in PAGES]
-local_assets = ['style.css', 'app.js', 'icon.png', 'hero.jpg', 'manifest.webmanifest', 'search.json', 'ovmap.jpg'] + [f'{v[1]}' for v in local.values()]
+for _f in os.listdir(HERE):
+    if _f.startswith('dh_') and _f.endswith('.jpg'): shutil.copy(f'{HERE}/{_f}', f'{OUT}/{_f}')
+local_assets = [_f for _f in os.listdir(HERE) if _f.startswith('dh_')] + ['style.css', 'app.js', 'icon.png', 'hero.jpg', 'manifest.webmanifest', 'search.json', 'ovmap.jpg'] + [f'{v[1]}' for v in local.values()]
 remote_imgs = sorted(set(s for s in all_photos + [W['giza'][0]['src'], W['gem'][0]['src'], W['cave'][0]['src']] if s.startswith('http')))
 ver = hashlib.md5(''.join(open(f'{OUT}/{p}', encoding='utf-8').read() for p in pages).encode()
                   + open(f'{HERE}/app.js', 'rb').read() + open(f'{HERE}/style.css', 'rb').read()).hexdigest()[:8]

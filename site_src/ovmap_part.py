@@ -57,7 +57,7 @@ def ov_build():
     days = [dict(d=d, wd=wd, t=t, p=page, at=OV_DAYS[d][0], f=OV_FOCUS.get(d, OV_DAYS[d][0] if OV_DAYS[d][0] != 'top' else 'giza'))
             for d, wd, t, sleep, page in DAYS]
     stops = {k: dict(n=v['n'], s=v['s']) for k, v in OV_STOPS.items()}
-    svg = ''.join(f'<path class="tm-leg {l["m"]}" data-d="{l["d"]}" data-a="{l["a"]}" data-b="{l["b"]}" d="{l["p"]}"/>' for l in legs)
+    svg = ''.join(f'<path class="tm-leg {l["m"]}" style="--i:{n}" {'pathLength="1" ' if l["m"]=="car" else ''}data-d="{l["d"]}" data-a="{l["a"]}" data-b="{l["b"]}" d="{l["p"]}"/>' for n, l in enumerate(legs))
     pins = ''.join(f'<button class="tm-pin s-{v["side"]}" data-k="{k}" style="left:{v["x"]}%;top:{v["y"]}%" aria-label="{v["n"]}"><i></i><span>{v["n"]}</span></button>'
                    for k, v in OV_STOPS.items())
     strip = ''.join(f'<button class="tm-day" data-d="{d["d"]}"><b>{int(d["d"][5:7])}/{int(d["d"][8:])}</b><i>{d["wd"]}</i></button>' for d in days)
