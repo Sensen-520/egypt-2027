@@ -36,7 +36,7 @@ def blur_blocks(h):
     return h.replace('</head>', CSS + '</head>', 1)
 n = 0
 for f in glob.glob(f'{OUT}/*.html'):
-    s = open(f, encoding='utf-8').read(); t = blur_blocks(mask_html(s))
+    s = open(f, encoding='utf-8').read(); t = mask_html(s)
     if t != s: n += 1; open(f, 'w', encoding='utf-8').write(t)
 sj = f'{OUT}/search.json'
 if os.path.exists(sj):
