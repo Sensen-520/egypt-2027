@@ -441,17 +441,23 @@
     });
     var hit = {}; list.forEach(function (x) { hit[x.d] = 1; });
     strip.classList.add('filter');
-    // hide other days; mark a long gap (2+ days) with "…"
     strip.querySelectorAll('.tm-gap').forEach(function (g) { g.remove(); });
-    var run = 0, seenHit = false, firstHit = null, lastHit = null;
+    var firstHit = null, lastHit = null;
     strip.querySelectorAll('.tm-day').forEach(function (b) {
       var h = !!hit[b.getAttribute('data-d')];
-      b.classList.toggle('hit', h); b.classList.toggle('fold', !h);
-      if (h) {
-        if (seenHit && run >= 2) b.insertAdjacentHTML('beforebegin', '<span class="tm-gap">…</span>');
-        seenHit = true; run = 0; if (!firstHit) firstHit = b; lastHit = b;
-      } else run++;
+      b.classList.toggle('hit', h); b.classList.remove('fold');
+      if (h) { if (!firstHit) firstHit = b; lastHit = b; }
     });
+    // only when the lit days don't fit on screen (開羅): hide the others, "…" for gaps of 2+ days
+    if (firstHit && lastHit.offsetLeft + lastHit.offsetWidth - firstHit.offsetLeft > strip.clientWidth - 24) {
+      var run = 0, seenHit = false;
+      strip.querySelectorAll('.tm-day').forEach(function (b) {
+        if (b.classList.contains('hit')) {
+          if (seenHit && run >= 2) b.insertAdjacentHTML('beforebegin', '<span class="tm-gap">…</span>');
+          seenHit = true; run = 0;
+        } else { b.classList.add('fold'); run++; }
+      });
+    }
     if (firstHit) {
       var mid = (firstHit.offsetLeft + lastHit.offsetLeft + lastHit.offsetWidth) / 2;
       strip.scrollTo({ left: mid - strip.clientWidth / 2, behavior: 'smooth' });
