@@ -639,3 +639,7 @@ details.credits>summary{cursor:pointer;padding:12px 0;color:var(--mute)}
 
 .tm-strip.filter .tm-day{opacity:.3;transition:opacity .3s,box-shadow .3s,border-color .3s}
 .tm-strip.filter .tm-day.hit{opacity:1;border-color:#f1d27a;color:#fff3d6;background:linear-gradient(180deg,rgba(241,210,122,.22),rgba(241,210,122,.06));box-shadow:0 0 0 1px #f1d27a,0 0 16px rgba(241,210,122,.55)}
+
+.tm-strip.filter .tm-day.fold{display:none}
+.tm-gap{flex:0 0 auto;align-self:center;padding:0 2px;color:var(--mute);font:700 18px var(--display);letter-spacing:.05em;opacity:.7}
+.tm-strip.filter{justify-content:safe center}
