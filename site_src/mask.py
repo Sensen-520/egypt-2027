@@ -5,8 +5,9 @@ words = ['7BMPJH', 'Pingsen Wang', 'Wanting Huang', '5651908526',
          'Narmer Pyramids View', 'Eileen Hotel Cairo', 'Eileen Hotel', 'Go Inn Backpackers', 'Go Inn',
          '娜芙蒂蒂酒店 Nefertiti Hotel', '娜芙蒂蒂酒店', 'Redcon Suites', 'Redcon', 'Beit Reihana',
          'Pickalbatros Royal Grand Sharm', 'Pickalbatros', 'Heaven Hostel', '1,300 美金']
+DATE = r'''(?:20\d\d\s?年\s?)?\d{1,2}\s?月\s?\d{1,2}\s?日|(?:20\d\d/)?(?<![\d/])(?:1[0-2]|0?[1-9])/(?:3[01]|[12]\d|0?[1-9])(?![\d/])'''
 pat = re.compile('|'.join([re.escape(w) for w in sorted(words, key=len, reverse=True)]
-                          + [r'Nefertiti Hotel', r'\b(?:EY|MS|SM)\s?\d{2,4}\b', r'\+20[\d ]{8,}\d']), re.I)
+                          + [DATE, r'Nefertiti Hotel', r'\b(?:EY|MS|SM)\s?\d{2,4}\b', r'\+20[\d ]{8,}\d']), re.I)
 def mask_html(h):
     out, skip = [], False
     for part in re.split(r'(<[^>]+>)', h):
@@ -34,9 +35,18 @@ def blur_blocks(h):
         return m.group(0).replace('<div class="tl">', '<div class="tl pv">', 1) if FLY.search(inner) else m.group(0)
     h = re.sub(r'<div class="tl">.*?</div></div>', tl, h, flags=re.S)
     return h.replace('</head>', CSS + '</head>', 1)
+JS = '''<script>(function(){var re=new RegExp(%s,'gi');
+function walk(n){if(n.nodeType===3){var t=n.nodeValue;re.lastIndex=0;if(!re.test(t))return;var p=n.parentNode;if(!p||p.closest&&p.closest('.pv,script,style'))return;
+var f=document.createDocumentFragment(),last=0;t.replace(re,function(m,i){if(i>last)f.appendChild(document.createTextNode(t.slice(last,i)));var s=document.createElement('span');s.className='pv';s.textContent=m;f.appendChild(s);last=i+m.length;return m});
+if(last<t.length)f.appendChild(document.createTextNode(t.slice(last)));p.replaceChild(f,n);return}
+if(n.nodeType===1&&!/^(SCRIPT|STYLE)$/.test(n.tagName)&&!(n.classList&&n.classList.contains('pv')))Array.prototype.slice.call(n.childNodes).forEach(walk)}
+function go(){walk(document.body)}go();new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(walk)})}).observe(document.body,{childList:true,subtree:true});})();</script>''' % json.dumps(pat.pattern)
 n = 0
 for f in glob.glob(f'{OUT}/*.html'):
-    s = open(f, encoding='utf-8').read(); t = mask_html(s)
+    s = open(f, encoding='utf-8').read()
+    # headings with gradient text can't be blurred: replace their dates with dots
+    s = re.sub(r'<h1>(.*?)</h1>', lambda m: '<h1>' + re.sub(DATE, '●●', m.group(1)) + '</h1>', s, flags=re.S)
+    t = mask_html(s).replace('</body>', JS + '</body>', 1)
     if t != s: n += 1; open(f, 'w', encoding='utf-8').write(t)
 sj = f'{OUT}/search.json'
 if os.path.exists(sj):
