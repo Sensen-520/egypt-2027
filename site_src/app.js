@@ -420,6 +420,7 @@
     } else status.innerHTML = '旅程結束，歡迎回家！';
   }
   function showDay(d) {
+    map.classList.remove('pick'); map.querySelectorAll('.tm-leg.sel').forEach(function (p) { p.classList.remove('sel'); });
     strip.classList.remove('filter', 'folded'); strip.querySelectorAll('.tm-day').forEach(function (b) { b.classList.remove('hit', 'fold'); }); strip.querySelectorAll('.tm-gap').forEach(function (g) { g.remove(); });
     var back = (phase === 'during' && d !== today) ? '<button class="tm-back" type="button">回到今天</button>' : '';
     var row = document.querySelector('.tm-src .dc[data-date="' + d + '"]');
@@ -440,6 +441,12 @@
       links += '<a href="' + x.p + '.html">' + I(sleep ? 'bed' : 'star') + '<b>' + md(x.d) + '<small>週' + x.wd + '</small></b>' + esc(x.t) + '<em>›</em></a>';
     });
     var hit = {}; list.forEach(function (x) { hit[x.d] = 1; });
+    // only the routes in and out of this stop light up
+    map.classList.add('pick');
+    map.querySelectorAll('.tm-leg').forEach(function (p) {
+      var on = p.getAttribute('data-a') === k || p.getAttribute('data-b') === k;
+      p.classList.toggle('sel', on); p.classList.remove('done');
+    });
     strip.classList.add('filter');
     strip.querySelectorAll('.tm-gap').forEach(function (g) { g.remove(); }); strip.classList.remove('folded');
     var firstHit = null, lastHit = null;
