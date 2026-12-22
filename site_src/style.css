@@ -557,3 +557,14 @@ table.budget td.n{white-space:nowrap}
 .tm-card:has(.tm-row){padding:0;border:0;background:none}
 .tm-card:has(.tm-row) .tm-c-date{margin:0 0 6px 4px}
 .tm-src{display:none!important}
+
+.days-fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px}
+.days-fold>summary::-webkit-details-marker{display:none}
+.days-fold>summary .sec{flex:1;margin-bottom:14px}
+.days-fold .fold-ic{flex:none;margin-top:22px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;color:var(--gold2);font-size:14px}
+.days-fold[open] .fold-ic{font-size:0}
+.days-fold[open] .fold-ic::after{content:"收合 ▴";font-size:14px}
+
+.hero.tall.home{min-height:min(88vh,760px);align-items:flex-start;background-position:center 62%}
+.hero.tall.home .hero-in{padding-top:min(9vh,70px)}
+.hero.home::before{background:linear-gradient(180deg,rgba(11,13,24,.15) 0%,rgba(11,13,24,0) 45%,rgba(11,13,24,.2) 75%,rgba(11,13,24,.96) 100%)!important}

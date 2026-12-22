@@ -565,15 +565,19 @@ guides = f'<a class="guide" href="flights.html">{ic("plane")}<span>機票與航�
     f'<a class="guide" href="{p[0]}.html" data-pid="{p[0]}">{ic(gicons[p[0]])}<span>{html.escape(p[2])}</span></a>' for p in PAGES if not p[0].startswith('d'))
 days_js = json.dumps([{'d': d, 'wd': wd, 't': t, 'p': page} for d, wd, t, sleep, page in DAYS], ensure_ascii=False)
 hero = W['giza'][0]
-index_body = f'''<div class="hero tall" style="background-image:url('{hero["src"]}')"><div class="hero-in">
+import hashlib as _hh
+HERO_V = _hh.md5(open(f'{HERE}/hero.jpg','rb').read()).hexdigest()[:8]
+shutil.copy(f'{HERE}/hero.jpg', f'{OUT}/hero.jpg')
+index_body = f'''<div class="hero tall home" style="background-image:url('hero.jpg?v={HERO_V}')"><div class="hero-in">
 {ic("sun", "ic crest")}
 <p class="kicker">EGYPT · MMXXVII</p><h1>噗嚨共<br>勇闖埃及</h1>
 <p class="sub">2027 年 1 月 4 日 – 1 月 22 日</p></div></div>
 <main class="wrap">
 <section id="now" class="now"></section>
 {OV_HTML.replace('{ROWS_PLACEHOLDER}', rows)}
-{sec("每天行程", "pyr")}
+<details class="days-fold"><summary>{sec("每天行程", "pyr")}<span class="fold-ic">展開 ▾</span></summary>
 <div class="days">{rows}</div>
+</details>
 {sec("出發前看", "scarab")}
 <a class="cashcard" href="tips.html#cash"><b>每人帶 1,300 美金現金</b><span>落地開羅每人至少換 250 美金成埃鎊（其中公費 120 美金換好當場交出）；其餘分成 5 個信封。點這裡看怎麼分</span><em>›</em></a>
 <a class="cashcard" href="tips.html#clothes"><b>建議攜帶的衣物</b><span>從 20°C 到西奈山頂零下，要帶哪些衣服</span><em>›</em></a>
@@ -620,7 +624,7 @@ for p_id, p_label in [('flights', '機票與航班'), ('weather', '天氣')] + [
 json.dump(SEARCH, open(f'{OUT}/search.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('search entries', len(SEARCH))
 pages = ['index.html', 'flights.html', 'weather.html'] + [f'{p[0]}.html' for p in PAGES]
-local_assets = ['style.css', 'app.js', 'icon.png', 'manifest.webmanifest', 'search.json', 'ovmap.jpg'] + [f'{v[1]}' for v in local.values()]
+local_assets = ['style.css', 'app.js', 'icon.png', 'hero.jpg', 'manifest.webmanifest', 'search.json', 'ovmap.jpg'] + [f'{v[1]}' for v in local.values()]
 remote_imgs = sorted(set(s for s in all_photos + [W['giza'][0]['src'], W['gem'][0]['src'], W['cave'][0]['src']] if s.startswith('http')))
 ver = hashlib.md5(''.join(open(f'{OUT}/{p}', encoding='utf-8').read() for p in pages).encode()
                   + open(f'{HERE}/app.js', 'rb').read() + open(f'{HERE}/style.css', 'rb').read()).hexdigest()[:8]
