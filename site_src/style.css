@@ -636,3 +636,6 @@ details.credits>summary{cursor:pointer;padding:12px 0;color:var(--mute)}
 .tm-lg{margin:10px 0 0;font-size:12px;color:var(--mute);display:flex;align-items:center;gap:4px}
 .tm-lg .tm-ri{width:14px;height:14px;color:var(--gold)}
 .tm-links a{align-items:center}
+
+.tm-strip.filter .tm-day{opacity:.3;transition:opacity .3s,box-shadow .3s,border-color .3s}
+.tm-strip.filter .tm-day.hit{opacity:1;border-color:#f1d27a;color:#fff3d6;background:linear-gradient(180deg,rgba(241,210,122,.22),rgba(241,210,122,.06));box-shadow:0 0 0 1px #f1d27a,0 0 16px rgba(241,210,122,.55)}
