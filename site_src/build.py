@@ -406,7 +406,7 @@ def shell(pid, title, body, extra_head=''):
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0b0d18">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png?v=2"><link rel="apple-touch-icon" href="icon.png?v=2">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 {FONTS}
 <link rel="stylesheet" href="style.css">
@@ -612,6 +612,7 @@ dr.polygon([(256, 120), (410, 390), (102, 390)], fill='#d4af37')
 dr.polygon([(256, 120), (410, 390), (290, 390)], fill='#a8842a')
 dr.ellipse([236, 70, 276, 110], fill='#f1d27a')
 icn.save(f'{OUT}/icon.png')
+if os.path.exists(f'{HERE}/icon_art.png'): shutil.copy(f'{HERE}/icon_art.png', f'{OUT}/icon.png')
 
 SEARCH = []
 for p_id, p_label in [('flights', '機票與航班'), ('weather', '天氣')] + [(p[0], p[2]) for p in PAGES]:
