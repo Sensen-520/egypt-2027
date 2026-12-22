@@ -65,8 +65,7 @@ def ov_build():
 <div class="tm-head"><p class="tm-kicker">TRIP MAP</p><h2>旅程地圖</h2><p id="tmStatus" class="tm-status"></p></div>
 <div class="tmap"><img src="ovmap.jpg?v={OV_V}" alt="埃及旅程地圖" width="1122" height="1402">
 <svg viewBox="0 0 1122 1402" preserveAspectRatio="none" aria-hidden="true">{svg}</svg>{pins}</div>
-<div class="tm-strip" id="tmStrip">{strip}</div>
-<div class="tm-card" id="tmCard"></div>
+<div class="tm-sel" id="tmSel"></div>
 <p class="tm-legend"><span class="lg car"></span>開車　<span class="lg plane"></span>飛機　<span class="lg dot"></span>今天在這裡</p>
 </section>
 <script>window.TM={json.dumps(dict(days=days, stops=stops), ensure_ascii=False)};</script>'''

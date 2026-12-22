@@ -547,3 +547,18 @@ table.budget td.n{white-space:nowrap}
 .tm-legend .lg{display:inline-block;width:22px;height:0;vertical-align:middle;margin:0 4px 0 10px;border-top:3px solid #f1d27a}
 .tm-legend .lg.plane{border-top:3px dotted #f1d27a}
 .tm-legend .lg.dot{width:9px;height:9px;border:0;border-radius:50%;background:#fff3d6;box-shadow:0 0 8px 3px rgba(241,210,122,.7)}
+
+/* trip map ↔ daily list */
+.tm-sel{margin:12px 0 4px}
+.tm-hint{margin:0;text-align:center;color:var(--muted,#a9a28d);font-size:14px}
+.tm-sel-in{border:1px solid var(--line);border-radius:16px;padding:14px 16px;background:rgba(20,22,32,.75)}
+.tm-sel-in h3{margin:0 0 4px;font:700 19px var(--serif);color:var(--gold2)}
+.tm-sel-in p{margin:0 0 10px;font-size:15px}
+.tm-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.tm-chips a{padding:5px 12px;border:1px solid var(--gold3);border-radius:999px;color:var(--gold2);text-decoration:none;font:700 15px var(--serif);background:rgba(212,175,55,.1)}
+.tm-clear{background:none;border:0;color:var(--gold);font-size:14px;padding:0;text-decoration:underline;cursor:pointer}
+.days .dc{transition:opacity .25s,box-shadow .25s,border-color .25s}
+.days.tm-filter .dc:not(.tm-hit){opacity:.32}
+.days .dc.tm-hit{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),0 0 18px rgba(212,175,55,.35)}
+.days .dc.tm-today{border-color:var(--gold2);box-shadow:0 0 16px rgba(241,210,122,.35)}
+.tm-strip,.tm-card{display:none}
