@@ -89,9 +89,10 @@
       if (t < DEP) {
         var s = Math.floor((DEP - t) / 1000);
         var d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
-        now.innerHTML = '<div class="now-card"><p class="now-k">距離出發（1/4 18:40 桃園起飛）還有</p>' +
-          '<div class="count"><div><b>' + d + '</b><span>天</span></div><div><b>' + h + '</b><span>時</span></div><div><b>' + m + '</b><span>分</span></div><div><b>' + sec + '</b><span>秒</span></div></div>' +
-          '<p style="margin:12px 0 0;display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="d0104.html">先看第一天 ›</a><a class="btn" style="background:transparent;color:#f1d27a;border:1px solid rgba(212,175,55,.5);box-shadow:none" href="weather.html">看天氣</a></p></div>';
+        var p2 = function (n) { return (n < 10 ? '0' : '') + n; };
+        now.innerHTML = '<div class="now-card cd"><p class="now-k">DEPARTURE · 1/4 18:40 桃園起飛</p>' +
+          '<div class="count"><div class="cd-d"><b>' + d + '</b><span>天</span></div><i></i><div><b>' + p2(h) + '</b><span>時</span></div><i>:</i><div><b>' + p2(m) + '</b><span>分</span></div><i>:</i><div><b>' + p2(sec) + '</b><span>秒</span></div></div>' +
+          '<p class="cd-btns"><a class="btn" href="d0104.html">先看第一天 ›</a><a class="btn ghost" href="weather.html">看天氣</a></p></div>';
         return;
       }
       var today = cairoDate();
@@ -450,4 +451,38 @@
     if (on) strip.scrollLeft = on.offsetLeft - strip.clientWidth / 2 + on.clientWidth / 2;
   }
   render(); intro(); scrollStrip();
+})();
+
+/* ---------- map route draw-in when it scrolls into view ---------- */
+(function () {
+  var m = document.querySelector('.tmap'); if (!m) return;
+  if (!('IntersectionObserver' in window)) { m.classList.add('anim'); return; }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { m.classList.add('anim'); io.disconnect(); } });
+  }, { threshold: 0.25 });
+  m.classList.add('pre'); io.observe(m);
+})();
+
+/* ---------- day timeline: mark what's happening now (Egypt time) ---------- */
+(function () {
+  var pid = document.body.dataset.page || '';
+  var mm = /^d(\d\d)(\d\d)$/.exec(pid); if (!mm) return;
+  var tl = document.querySelector('.timeline'); if (!tl) return;
+  var date = '2027-' + mm[1] + '-' + mm[2], now;
+  var tq = /[?&]tmtest=([0-9-]{10})(?:T(\d\d:\d\d))?/.exec(location.search);
+  try {
+    var f = new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+    var g = {}; f.forEach(function (x) { g[x.type] = x.value; });
+    now = { d: g.year + '-' + g.month + '-' + g.day, t: (g.hour === '24' ? '00' : g.hour) + ':' + g.minute };
+  } catch (e) { return; }
+  if (tq) now = { d: tq[1], t: tq[2] || '12:00' };
+  if (now.d !== date) return;
+  var rows = tl.querySelectorAll('.tl'), cur = null;
+  rows.forEach(function (r) {
+    var t = (r.querySelector('.tl-t') || {}).textContent || '';
+    var a = /(\d\d:\d\d)/.exec(t); if (!a) return;
+    if (a[1] <= now.t) cur = r;
+  });
+  rows.forEach(function (r) { if (!cur) return; if (r === cur) r.classList.add('is-now'); else if (r.compareDocumentPosition(cur) & 4) r.classList.add('past'); });
+  if (cur) cur.querySelector('.tl-b').insertAdjacentHTML('afterbegin', '<em class="tl-now">現在</em>');
 })();
