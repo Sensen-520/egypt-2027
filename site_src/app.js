@@ -434,6 +434,8 @@
   }
   map.addEventListener('click', function (e) {
     var b = e.target.closest('.tm-pin'); if (!b) return;
+    map.querySelectorAll('.tm-pin').forEach(function (x) { x.classList.remove('now'); });
+    b.classList.add('now');
     showStop(b.getAttribute('data-k'));
   });
   strip.addEventListener('click', function (e) {
