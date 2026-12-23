@@ -141,11 +141,11 @@
       var today = cairoToday();
       document.querySelectorAll('.dc-wx[data-loc]').forEach(function (el) {
         var f = data[el.dataset.loc] && data[el.dataset.loc][el.dataset.date];
-        if (f) { el.textContent = '預報 ' + Math.round(f.hi) + '° / ' + Math.round(f.lo) + '°'; el.classList.add('live'); }
+        if (f && f.hi != null && f.lo != null) { el.textContent = '預報 ' + Math.round(f.hi) + '° / ' + Math.round(f.lo) + '°'; el.classList.add('live'); }
       });
       document.querySelectorAll('.wx-mini[data-loc]').forEach(function (el) {
         var d = data[el.dataset.loc] || {}, html = '';
-        el.dataset.dates.split(',').forEach(function (dt) { if (d[dt]) html += row(dt, d[dt]); });
+        el.dataset.dates.split(',').forEach(function (dt) { if (d[dt] && d[dt].hi != null) html += row(dt, d[dt]); });
         if (html) {
           el.querySelector('.wx-live').innerHTML = '<div class="fc-h">即時預報</div>' + html;
           var tag = el.querySelector('.wx-tag'); tag.textContent = '有預報了'; tag.classList.add('live');
@@ -153,7 +153,7 @@
       });
       document.querySelectorAll('.wx[data-loc]').forEach(function (el) {
         var loc = el.dataset.loc, d = data[loc] || {}, html = '';
-        tripDates(loc).forEach(function (dt) { if (d[dt]) html += row(dt, d[dt]); });
+        tripDates(loc).forEach(function (dt) { if (d[dt] && d[dt].hi != null) html += row(dt, d[dt]); });
         if (html) html = '<div class="fc-h">你們在這裡的那幾天：即時預報</div>' + html;
         else if (d[today]) html = '<div class="fc-h">現在這裡的天氣（今天 ' + md(today) + ' 的預報）</div>' + row(today, d[today], '今天');
         el.querySelector('.wx-live').innerHTML = html;
