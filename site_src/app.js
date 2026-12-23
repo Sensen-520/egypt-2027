@@ -179,6 +179,7 @@
         arr.forEach(function (res, i) {
           var dd = res.daily, o = {};
           dd.time.forEach(function (t, j) {
+            if (dd.temperature_2m_max[j] == null || dd.temperature_2m_min[j] == null) return;  // last forecast day can come back empty
             o[t] = { hi: dd.temperature_2m_max[j], lo: dd.temperature_2m_min[j], p: dd.precipitation_probability_max[j], c: dd.weather_code[j], w: dd.wind_speed_10m_max[j] };
           });
           data[keys[i]] = o;
