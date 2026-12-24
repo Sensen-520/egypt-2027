@@ -666,8 +666,24 @@ h1 .pv,.cd .pv{display:inline-block;-webkit-text-fill-color:transparent;color:tr
 .asmap,.content span[id]{scroll-margin-top:var(--asoff,120px)}
 .content span[id]{display:block}
 
-.asimg a.mk.stay{background:#16b3a3;border-color:#fff;width:30px;height:30px;border-radius:50% 50% 50% 0;transform:translate(-50%,-100%) rotate(-45deg);box-shadow:0 0 0 3px rgba(22,179,163,.45),0 3px 8px rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;z-index:2}
-.asimg a.mk.stay .ic{transform:rotate(45deg);width:16px;height:16px;color:#fff;stroke-width:2.2}
-@media (max-width:640px){.asimg a.mk.stay{width:24px;height:24px}.asimg a.mk.stay .ic{width:13px;height:13px}}
-.stay-lg{display:inline-flex;width:18px;height:18px;border-radius:50%;background:#16b3a3;align-items:center;justify-content:center;vertical-align:-3px}
-.stay-lg .ic{width:12px;height:12px;color:#fff;stroke-width:2.4}
+
+/* ===== map markers v2: navy + gold, one family ===== */
+.asimg a.mk{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#1d2550,#0b1030 70%);border:1.5px solid #d9b65a;color:#f3dc9a;font:700 13px/23px var(--display);letter-spacing:0;box-shadow:0 0 0 2px rgba(11,13,24,.35),0 3px 8px rgba(0,0,0,.55);transition:transform .15s}
+.asimg a.mk:hover,.asimg a.mk:active{background:radial-gradient(circle at 35% 30%,#2a346b,#121a44 70%)}
+.asimg a.mk.must{background:linear-gradient(160deg,#fbe7a6,#e2b84f 55%,#b8862a);border:1.5px solid #fff3d6;color:#1a1405;box-shadow:0 0 0 3px rgba(226,184,79,.35),0 0 14px rgba(241,210,122,.55),0 3px 8px rgba(0,0,0,.5)}
+.asimg a.mk.must::after{content:"";position:absolute;top:-6px;right:-6px;width:12px;height:12px;background:#0b1030;border:1px solid #f1d27a;border-radius:50%;
+  -webkit-mask:none}
+.asimg a.mk.must::before{content:"★";position:absolute;top:-6px;right:-6px;width:12px;height:12px;font:9px/12px sans-serif;color:#f6d77e;text-align:center;z-index:1}
+/* where we sleep: ivory badge pin with a navy bed, tail points at the spot */
+.asimg a.mk.stay{width:32px;height:32px;border-radius:10px;background:linear-gradient(180deg,#fffaf0,#f1e4c4);border:1.5px solid #d4af37;color:#0e1430;display:flex;align-items:center;justify-content:center;transform:translate(-50%,calc(-100% - 7px));box-shadow:0 0 0 3px rgba(255,248,230,.28),0 6px 14px rgba(0,0,0,.55);z-index:3}
+.asimg a.mk.stay::after{content:"";position:absolute;left:50%;bottom:-7px;width:10px;height:10px;background:#f1e4c4;border-right:1.5px solid #d4af37;border-bottom:1.5px solid #d4af37;transform:translateX(-50%) rotate(45deg)}
+.asimg a.mk.stay::before{content:"";position:absolute;left:50%;bottom:-13px;width:8px;height:4px;margin-left:-4px;border-radius:50%;background:rgba(0,0,0,.45);filter:blur(1px)}
+.asimg a.mk.stay .ic{width:18px;height:18px;color:#0e1430;stroke-width:2;position:relative;z-index:1}
+@media (max-width:640px){
+  .asimg a.mk{width:21px;height:21px;font-size:11px;line-height:18px;border-width:1.2px}
+  .asimg a.mk.must::after,.asimg a.mk.must::before{width:10px;height:10px;top:-5px;right:-5px;font-size:7px;line-height:10px}
+  .asimg a.mk.stay{width:26px;height:26px;border-radius:8px}
+  .asimg a.mk.stay .ic{width:15px;height:15px}
+}
+.stay-lg{display:inline-flex;width:20px;height:20px;border-radius:6px;background:linear-gradient(180deg,#fffaf0,#f1e4c4);border:1px solid #d4af37;align-items:center;justify-content:center;vertical-align:-4px;margin-right:2px}
+.stay-lg .ic{width:13px;height:13px;color:#0e1430;stroke-width:2.2}
