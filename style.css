@@ -667,23 +667,25 @@ h1 .pv,.cd .pv{display:inline-block;-webkit-text-fill-color:transparent;color:tr
 .content span[id]{display:block}
 
 
-/* ===== map markers v2: navy + gold, one family ===== */
-.asimg a.mk{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#1d2550,#0b1030 70%);border:1.5px solid #d9b65a;color:#f3dc9a;font:700 13px/23px var(--display);letter-spacing:0;box-shadow:0 0 0 2px rgba(11,13,24,.35),0 3px 8px rgba(0,0,0,.55);transition:transform .15s}
-.asimg a.mk:hover,.asimg a.mk:active{background:radial-gradient(circle at 35% 30%,#2a346b,#121a44 70%)}
-.asimg a.mk.must{background:linear-gradient(160deg,#fbe7a6,#e2b84f 55%,#b8862a);border:1.5px solid #fff3d6;color:#1a1405;box-shadow:0 0 0 3px rgba(226,184,79,.35),0 0 14px rgba(241,210,122,.55),0 3px 8px rgba(0,0,0,.5)}
-.asimg a.mk.must::after{content:"";position:absolute;top:-6px;right:-6px;width:12px;height:12px;background:#0b1030;border:1px solid #f1d27a;border-radius:50%;
-  -webkit-mask:none}
-.asimg a.mk.must::before{content:"★";position:absolute;top:-6px;right:-6px;width:12px;height:12px;font:9px/12px sans-serif;color:#f6d77e;text-align:center;z-index:1}
-/* where we sleep: ivory badge pin with a navy bed, tail points at the spot */
-.asimg a.mk.stay{width:32px;height:32px;border-radius:10px;background:linear-gradient(180deg,#fffaf0,#f1e4c4);border:1.5px solid #d4af37;color:#0e1430;display:flex;align-items:center;justify-content:center;transform:translate(-50%,calc(-100% - 7px));box-shadow:0 0 0 3px rgba(255,248,230,.28),0 6px 14px rgba(0,0,0,.55);z-index:3}
-.asimg a.mk.stay::after{content:"";position:absolute;left:50%;bottom:-7px;width:10px;height:10px;background:#f1e4c4;border-right:1.5px solid #d4af37;border-bottom:1.5px solid #d4af37;transform:translateX(-50%) rotate(45deg)}
-.asimg a.mk.stay::before{content:"";position:absolute;left:50%;bottom:-13px;width:8px;height:4px;margin-left:-4px;border-radius:50%;background:rgba(0,0,0,.45);filter:blur(1px)}
-.asimg a.mk.stay .ic{width:18px;height:18px;color:#0e1430;stroke-width:2;position:relative;z-index:1}
+
+/* ===== map markers B1: navy glass pill + gold seal ===== */
+.asimg a.mk{--c:22px;width:auto;height:auto;min-width:0;display:flex;align-items:center;gap:6px;white-space:nowrap;padding:2px 10px 2px 2px;border-radius:999px;background:rgba(13,17,40,.8);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);border:1px solid rgba(241,210,122,.55);color:#f6ecd2;font:500 12.5px/1.2 var(--serif);text-align:left;text-decoration:none;box-shadow:0 4px 10px rgba(0,0,0,.4);transform:translate(calc(var(--c)/-2 - 3px),-50%);z-index:1}
+.asimg a.mk b{flex:none;width:var(--c);height:var(--c);border-radius:50%;background:linear-gradient(160deg,#f7dd8f,#c9993a);color:#14110a;font:700 11px/var(--c) var(--serif);text-align:center}
+.asimg a.mk .t i{font-style:normal;color:#f1d27a;margin-right:2px;font-size:.9em}
+.asimg a.mk.R{flex-direction:row-reverse;padding:2px 2px 2px 10px;transform:translate(calc(-100% + var(--c)/2 + 3px),-50%)}
+.asimg a.mk.num{padding:2px}.asimg a.mk.num .t{display:none}
+.asimg a.mk.must{background:rgba(13,17,40,.85);color:#f6ecd2;border-color:#f1d27a;box-shadow:0 0 0 2px rgba(241,210,122,.25),0 0 12px rgba(241,210,122,.45),0 4px 10px rgba(0,0,0,.4);z-index:2}
+.asimg a.mk:hover{background:rgba(26,33,74,.92)}
+.asimg a.mk.stay{--c:24px;background:linear-gradient(160deg,#f7dd8f,#c9993a);border:1px solid #fff3d6;color:#14110a;font-weight:700;box-shadow:0 0 0 3px rgba(241,210,122,.3),0 4px 12px rgba(0,0,0,.5);z-index:3;padding-right:12px}
+.asimg a.mk.stay.R{padding:2px 2px 2px 12px}
+.asimg a.mk.stay b{background:#0d1128;display:flex;align-items:center;justify-content:center}
+.asimg a.mk.stay b .ic{width:14px;height:14px;color:#f1d27a;stroke-width:2.2}
 @media (max-width:640px){
-  .asimg a.mk{width:21px;height:21px;font-size:11px;line-height:18px;border-width:1.2px}
-  .asimg a.mk.must::after,.asimg a.mk.must::before{width:10px;height:10px;top:-5px;right:-5px;font-size:7px;line-height:10px}
-  .asimg a.mk.stay{width:26px;height:26px;border-radius:8px}
-  .asimg a.mk.stay .ic{width:15px;height:15px}
+  .asimg a.mk{--c:18px;font-size:10.5px;gap:4px;padding-right:7px}
+  .asimg a.mk.R{padding:2px 2px 2px 7px}
+  .asimg a.mk b{font-size:9.5px}
+  .asimg a.mk.stay{--c:20px;padding-right:8px}.asimg a.mk.stay.R{padding-left:8px}
+  .asimg a.mk.stay b .ic{width:12px;height:12px}
 }
-.stay-lg{display:inline-flex;width:20px;height:20px;border-radius:6px;background:linear-gradient(180deg,#fffaf0,#f1e4c4);border:1px solid #d4af37;align-items:center;justify-content:center;vertical-align:-4px;margin-right:2px}
-.stay-lg .ic{width:13px;height:13px;color:#0e1430;stroke-width:2.2}
+.stay-lg{display:inline-flex;width:20px;height:20px;border-radius:50%;background:#0d1128;border:1.5px solid #e2b84f;align-items:center;justify-content:center;vertical-align:-4px;margin-right:2px}
+.stay-lg .ic{width:12px;height:12px;color:#f1d27a;stroke-width:2.2}
