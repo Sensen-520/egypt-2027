@@ -665,3 +665,9 @@ h1 .pv,.cd .pv{display:inline-block;-webkit-text-fill-color:transparent;color:tr
 @media (max-width:640px){.asimg a.mk{width:21px;height:21px;font-size:11px;line-height:17px;border-width:1.5px}}
 .asmap,.content span[id]{scroll-margin-top:var(--asoff,120px)}
 .content span[id]{display:block}
+
+.asimg a.mk.stay{background:#16b3a3;border-color:#fff;width:30px;height:30px;border-radius:50% 50% 50% 0;transform:translate(-50%,-100%) rotate(-45deg);box-shadow:0 0 0 3px rgba(22,179,163,.45),0 3px 8px rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;z-index:2}
+.asimg a.mk.stay .ic{transform:rotate(45deg);width:16px;height:16px;color:#fff;stroke-width:2.2}
+@media (max-width:640px){.asimg a.mk.stay{width:24px;height:24px}.asimg a.mk.stay .ic{width:13px;height:13px}}
+.stay-lg{display:inline-flex;width:18px;height:18px;border-radius:50%;background:#16b3a3;align-items:center;justify-content:center;vertical-align:-3px}
+.stay-lg .ic{width:12px;height:12px;color:#fff;stroke-width:2.4}
