@@ -62,7 +62,7 @@
 
 - **入住**：1/9（六）13:00 起
 - **退房**：1/11（一）11:00 前
-- **地址**：3VHM+WH, Sheyakhah Oula, Aswan（尼羅河西岸）　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Go%20Inn%20Backpackers&query_place_id=ChIJ4wDjDadkNhQRQpzly5KwqzI)
+- **地址**：3VHM+WH, Sheyakhah Oula, Aswan（尼羅河東岸，老瀑布飯店南邊的河邊，努比亞博物館附近）　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Go%20Inn%20Backpackers&query_place_id=ChIJ4wDjDadkNhQRQpzly5KwqzI)
 - **電話**：+20 12 27952197
 - **早餐**：訂單上沒寫含早餐，網友說早餐清晨就有
 - **免費取消到**：2027/1/6 23:59

@@ -54,7 +54,7 @@ Eileen Hotel、Heaven Hostel 都在 Abdeen，這幾家走路或短程計程車�
 
 <details><summary>▸ 亞斯文（1/9–1/10）</summary>
 
-Go Inn 在尼羅河西岸，前四家在西岸和象島的努比亞村一帶，El Dokka 要搭餐廳的免費小船；最後兩家在東岸市區，1/10 晚上逛市集時順路。
+Go Inn 在尼羅河東岸南邊（老瀑布飯店、努比亞博物館附近）。前四家在西岸和象島的努比亞村一帶，要坐船過河，El Dokka 可以搭餐廳的免費小船；最後兩家在東岸市區，1/10 晚上逛市集時順路。
 
 - **King Jamaica**｜⭐ 4.7（1,746 則評論）：象島上的努比亞風格餐廳，網友常推。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=King%20Jamaica%20Restaurant%20Aswan&query_place_id=ChIJLWv3iAVlNhQRl0_wt3gFDLg)
 - **Bob Marley Moonlight**｜⭐ 4.7（1,706 則評論）：象島上的露台餐廳，看尼羅河。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Bob%20Marley%20Moonlight%20terrace%20restaurant%20Aswan&query_place_id=ChIJwRsNt7FkNhQR4c9Ktt7KysQ)
