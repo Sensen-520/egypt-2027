@@ -6,6 +6,32 @@
 
 **小提醒**：埃及很多餐廳菜單上的價錢還沒含服務費和稅，結帳時會另外加；點菜前看清楚，結帳時對一下明細。達哈布的店家在 [1/14 頁的「達哈布吃喝逛」](d0114.html)。
 
+## 必吃菜色
+
+<details><summary>▸ 7 道菜，順路在哪吃</summary>
+
+- **Koshary**：米、麵、扁豆拌在一起，加番茄醬和炸洋蔥，埃及的國民小吃，便宜又有飽足感。1/8 開羅的 [Koshary Abou Tarek](https://www.google.com/maps/search/?api=1&query=Koshary%20Abou%20Tarek&query_place_id=ChIJPRFR2cBAWBQRVzGtipOF0Dw)。
+- **Ta'ameya**：蠶豆做的炸豆餅，外酥內綠，常夾在大餅裡當早餐。1/9 大埃及博物館的 [Zooba](https://www.google.com/maps/search/?api=1&query=Zooba%20Grand%20Egyptian%20Museum&query_place_id=ChIJcSXbEiJFWBQR3ai65L6NfJM)。
+- **Feteer**：埃及千層派，一層一層的薄餅皮，有甜的也有鹹的。1/6 哈利利市集的 [Fatatry El Hussein](https://www.google.com/maps/search/?api=1&query=Fatatry%20El%20Hussein%20Pancake%20Restaurant&query_place_id=ChIJF7xlR6BAWBQRtn9_D3gLo20)。
+- **Hamam mahshi**：烤鴿子，肚子裡塞滿調味過的米飯。1/6 哈利利市集的 [Farahat](https://www.google.com/maps/search/?api=1&query=Farahat%20Al%20Azhar%20Cairo&query_place_id=ChIJkS0EPKBAWBQRV7u_34h8cNE)。
+- **努比亞家常菜**：埃及南部的口味，常見用陶鍋慢燉的肉和蔬菜。1/10 亞斯文象島的 [Nubian Dreams](https://www.google.com/maps/search/?api=1&query=Nubian%20Dreams%20Restaurant%20Aswan&query_place_id=ChIJz5YTGyllNhQRMsYKqFXZrdo)。
+- **Kofta**：加了香料的絞肉串，炭火烤，配大餅和芝麻醬。1/11 盧克索的 [Al Sahaby Lane](https://www.google.com/maps/search/?api=1&query=Al%20Sahaby%20Lane%20Restaurant&query_place_id=ChIJXb_I7s0VSRQRikAKkB46_ZY)。
+- **紅海海鮮**：自己挑魚和蝦，秤重後現做。1/13 洪加達的 [Starfish](https://www.google.com/maps/search/?api=1&query=Starfish%20Sheraton%20Hurghada&query_place_id=ChIJFVLZoq2HUhQRIyI5-zONmJ4)。
+
+</details>
+
+<details><summary>▸ 甜點、飲料</summary>
+
+- **Om Ali**：熱的牛奶麵包布丁，上面有堅果和葡萄乾。
+- **Basbousa**：淋糖漿的粗麥蛋糕，很甜。
+- **Karkade**：洛神花茶，冷熱都有，亞斯文最有名。
+- **甘蔗汁、薄荷茶**：路上和餐廳都很常見。
+- **顧腸胃**：只喝瓶裝水，路邊攤的生菜和冰塊先避開。
+
+</details>
+
+## 各區餐廳
+
 <details><summary>▸ 吉薩：飯店附近、金字塔周邊（1/5–1/6）</summary>
 
 1/5 晚餐、1/6 午餐都可以從這裡挑。前三家是看得到金字塔的頂樓餐廳，後兩家在金字塔園區裡面，適合 1/6 中午。
