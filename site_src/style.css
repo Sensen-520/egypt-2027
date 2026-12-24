@@ -658,3 +658,10 @@ details.credits>summary{cursor:pointer;padding:12px 0;color:var(--mute)}
 html,body,.tmap,.tm-pin,.tm-strip,.tm-day,a,button{touch-action:manipulation}
 .pv{filter:blur(6px);-webkit-user-select:none;user-select:none}
 h1 .pv,.cd .pv{display:inline-block;-webkit-text-fill-color:transparent;color:transparent;background:rgba(241,210,122,.45);border-radius:.2em;filter:blur(5px)}
+/* maps fit the screen width, no sideways scrolling */
+.asmap{overflow:hidden}
+.asimg{min-width:0}
+.asmap svg{min-width:0}
+@media (max-width:640px){.asimg a.mk{width:21px;height:21px;font-size:11px;line-height:17px;border-width:1.5px}}
+.asmap,.content span[id]{scroll-margin-top:var(--asoff,120px)}
+.content span[id]{display:block}
