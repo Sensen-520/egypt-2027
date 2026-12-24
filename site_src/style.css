@@ -677,9 +677,11 @@ h1 .pv,.cd .pv{display:inline-block;-webkit-text-fill-color:transparent;color:tr
 .asimg a.mk.must::after{content:"★";position:absolute;top:-7px;right:-7px;width:13px;height:13px;border-radius:50%;background:#0d1128;color:#f1d27a;font:8px/13px sans-serif;text-align:center;box-shadow:0 0 0 1px #f1d27a}
 .asimg a.mk:hover b{filter:brightness(1.1)}
 /* labelled pill (city maps) */
-.asimg a.mk.lb{gap:7px;padding:3px 12px 3px 3px;background:rgba(11,15,36,.82);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);border:1px solid rgba(241,210,122,.5);color:#f6ecd2;font:600 13px/1 var(--serif);letter-spacing:.06em;box-shadow:0 4px 12px rgba(0,0,0,.45);transform:translate(calc(var(--c)/-2 - 4px),-50%)}
-.asimg a.mk.lb b{box-shadow:none}
-.asimg a.mk.lb.R{flex-direction:row-reverse;padding:3px 3px 3px 12px;transform:translate(calc(-100% + var(--c)/2 + 4px),-50%)}
+.asimg a.mk.lb{--c:20px;gap:5px;padding:2px 9px 2px 2px;background:rgba(11,15,36,.82);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);border:1px solid rgba(241,210,122,.5);color:#f6ecd2;font:600 11px/1 var(--serif);letter-spacing:.04em;box-shadow:0 4px 12px rgba(0,0,0,.45);transform:translate(calc(var(--c)/-2 - 4px),-50%)}
+.asimg a.mk.lb b{box-shadow:none;font-size:10.5px}
+.asimg a.mk.lb.num{--c:24px}.asimg a.mk.lb.num b{font-size:12px}
+.asimg a.mk.stay.lb{--c:22px}
+.asimg a.mk.lb.R{flex-direction:row-reverse;padding:2px 2px 2px 9px;transform:translate(calc(-100% + var(--c)/2 + 4px),-50%)}
 .asimg a.mk.lb.num{padding:0;background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;transform:translate(-50%,-50%)}
 .asimg a.mk.lb.num b{box-shadow:0 0 0 1.5px #0d1128,0 0 0 3px rgba(246,236,210,.55),0 3px 8px rgba(0,0,0,.55)}
 .asimg a.mk.num .t{display:none}
@@ -695,8 +697,11 @@ h1 .pv,.cd .pv{display:inline-block;-webkit-text-fill-color:transparent;color:tr
   .asimg a.mk{--c:19px}
   .asimg a.mk b{font-size:10px}
   .asimg a.mk.must::after{width:11px;height:11px;top:-6px;right:-6px;font-size:7px;line-height:11px}
-  .asimg a.mk.lb{gap:5px;padding:2px 8px 2px 2px;font-size:11px;letter-spacing:.03em}
-  .asimg a.mk.lb.R{padding:2px 2px 2px 8px}
+  .asimg a.mk.lb{--c:15px;gap:3px;padding:1.5px 6px 1.5px 1.5px;font-size:9px;letter-spacing:.02em}
+  .asimg a.mk.lb.R{padding:1.5px 1.5px 1.5px 6px}
+  .asimg a.mk.lb b{font-size:8.5px}
+  .asimg a.mk.lb.num{--c:19px}.asimg a.mk.lb.num b{font-size:10px}
+  .asimg a.mk.stay.lb{--c:17px}
   .asimg a.mk.stay{--c:21px}.asimg a.mk.stay b .ic{width:12px;height:12px}
   .astag{font-size:10.5px!important;padding:1px 6px!important}
 }
