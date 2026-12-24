@@ -552,7 +552,8 @@
   if (!maps.length) return;
   maps.forEach(function (m) {
     m.querySelectorAll('a.mk').forEach(function (a) {
-      var l = a.getAttribute('data-l'); if (!l) return;
+      var l = a.getAttribute('data-l');
+      if (!l) { if (!a.querySelector('b')) { var nb = document.createElement('b'); if (a.classList.contains('stay')) { var sv = a.querySelector('svg'); if (sv) nb.appendChild(sv); } else nb.textContent = a.textContent.trim(); a.textContent = ''; a.appendChild(nb); } return; }
       if (a.classList.contains('stay')) {
         var ic = a.querySelector('svg'); a.textContent = '';
         var b = document.createElement('b'); if (ic) b.appendChild(ic); a.appendChild(b);
@@ -560,8 +561,9 @@
         var n = a.textContent.trim(); a.textContent = '';
         var b2 = document.createElement('b'); b2.textContent = n; a.appendChild(b2);
       }
+      a.classList.add('lb');
       var t = document.createElement('span'); t.className = 't';
-      t.innerHTML = (a.classList.contains('must') ? '<i>★</i>' : '') + l.replace(/</g, '&lt;');
+      t.innerHTML = l.replace(/</g, '&lt;');
       a.appendChild(t);
     });
   });
