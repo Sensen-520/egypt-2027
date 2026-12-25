@@ -118,7 +118,7 @@
 ### Beit Reihana
 
 - **入住**：1/14（四）13:00–18:00　⚠️ 我們傍晚才到，**要先跟住宿說會晚到**（Booking.com App 裡可以直接傳訊息）
-- **1/14 接車**：沙姆機場到達哈布，飯店協助叫車，4 人一台車共 42 美金（每人 10.5 美金）
+- **1/14 接車**：沙姆機場到達哈布，飯店協助叫車，4 人一台車共 42 美金（每人 10.5 美金），付美金現金
 - **退房**：1/19（二）08:00–11:00
 - **地址**：El Fanar Street, Dahab（Lighthouse 燈塔區）　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Beit%20Reihana%20Dahab&query_place_id=ChIJDdYWHABLqxURvyUClJfX_LY)
 - **電話**：+20 10 26862748
