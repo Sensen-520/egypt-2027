@@ -635,8 +635,9 @@ index_body = f'''<div class="hero tall home" style="background-image:url('hero.j
 <div class="guides">{guides}</div>
 {divider()}
 <section class="offline">{sec("沒網路也能看", "lotus")}
-<p>第一次打開網站後，頁面會自動存在手機裡。到沙漠或飛機上前，先按下面的按鈕把所有頁面和照片存好；iPhone 用 Safari「分享 → 加入主畫面」，之後從主畫面點開最穩。</p>
-<button id="saveAll" class="btn">{ic("ankh")}把全部頁面和照片存到手機</button><p id="saveMsg" class="hint"></p>
+<p>第一次打開網站後，頁面會自動存在手機裡。到沙漠或飛機上前，按下面的按鈕把所有頁面和照片存好。網站更新後再按一次，會先下載最新版，全部成功後才刪掉舊的。</p>
+<p>iPhone 用 Safari「分享 → 加入主畫面」，之後都從主畫面的圖示打開，<b>也在那裡按這個按鈕</b>，因為 Safari 和主畫面是分開存的。</p>
+<button id="saveAll" class="btn">{ic("ankh")}更新並存到手機</button><p id="saveMsg" class="hint"></p>
 <p class="hint">地圖底圖只會存你看過的範圍，出發前把每一天的地圖都打開看一下就好。天氣預報會記住最後一次抓到的內容。</p></section>
 <p class="foot">照片：自己的資料夾、Wikimedia Commons（各頁最下面有來源）。地圖：© OpenStreetMap © CARTO。天氣：Open-Meteo。</p>
 </main>
@@ -685,9 +686,10 @@ pages = ['index.html', 'flights.html', 'weather.html'] + [f'{p[0]}.html' for p i
 for _f in os.listdir(HERE):
     if (_f.startswith('dh_') and _f.endswith('.jpg')) or (_f.startswith('pl_') and _f.endswith('.svg')): shutil.copy(f'{HERE}/{_f}', f'{OUT}/{_f}')
 local_assets = [_f for _f in os.listdir(HERE) if _f.startswith(('dh_', 'hz_', 'gd_', 'pl_'))] + [f'hz_c_{_k}.svg' for _k in _hp.KINGS] + ['style.css', 'app.js', 'icon.png', 'hero.jpg', 'manifest.webmanifest', 'search.json', 'ovmap.jpg'] + [f'{_m}.jpg' for _m in ('asmap', 'smmap', 'phmap', 'gzmap', 'krmap', 'lxmap', 'htmap', 'dnmap', 'snmap', 'scmap', 'cpmap', 'kvmap', 'sxmap', 'sqmap', 'dzmap', 'cy_lx', 'cy_as', 'cy_hg', 'cy_dh', 'cy_sh', 'cy_cr') if os.path.exists(f'{HERE}/{_m}.jpg')] + [f'{v[1]}' for v in local.values()]
-remote_imgs = sorted(set(s for s in all_photos + sorted(PH_USED) + [W['giza'][0]['src'], W['gem'][0]['src'], W['cave'][0]['src']] if s.startswith('http')))
+remote_imgs = sorted(set(s for s in all_photos + sorted(PH_USED) + list(json.load(open(f'{HERE}/gods_img.json')).values()) + [W['giza'][0]['src'], W['gem'][0]['src'], W['cave'][0]['src']] if s.startswith('http')))
 ver = hashlib.md5(''.join(open(f'{OUT}/{p}', encoding='utf-8').read() for p in pages).encode()
-                  + open(f'{HERE}/app.js', 'rb').read() + open(f'{HERE}/style.css', 'rb').read()).hexdigest()[:8]
+                  + open(f'{HERE}/app.js', 'rb').read() + open(f'{HERE}/style.css', 'rb').read() + open(f'{HERE}/sw.js', 'rb').read()
+                  + ''.join(hashlib.md5(open(f'{OUT}/{p}', 'rb').read()).hexdigest() for p in sorted(set(local_assets)) if os.path.exists(f'{OUT}/{p}')).encode()).hexdigest()[:8]
 sw = open(f'{HERE}/sw.js', encoding='utf-8').read()
 sw = sw.replace('__VER__', ver).replace('__CORE__', json.dumps(['./'] + pages + local_assets)) \
        .replace('__IMGS__', json.dumps(remote_imgs))
