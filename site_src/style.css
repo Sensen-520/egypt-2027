@@ -805,3 +805,6 @@ details.card h4{font-family:var(--serif,'Noto Serif TC',serif);font-size:1.06em;
 .content .cwt,.cwt{width:calc(100% - 2px);font-size:15px}
 #g-aten .gc-img{height:210px}#g-aten .gc-img img{max-height:202px;border-radius:8px}
 @media (max-width:640px){#g-aten .gc-img{height:180px}#g-aten .gc-img img{max-height:172px}}
+.content table.kvtb{table-layout:fixed}
+details.card table.kvtb td,details.card table.kvtb th{padding:7px 5px;font-size:13px;line-height:1.45;overflow-wrap:anywhere}
+table.kvtb th:first-child,table.kvtb td:first-child{width:19%}
