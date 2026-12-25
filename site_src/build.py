@@ -324,8 +324,8 @@ def convert(md, pid):
         k, cap = m.group(1), m.group(2)
         p = PHI[k]
         PH_USED.add(p['src'])
-        r = PHR.get(p['page'])  # 先留好照片的位置，載入時版面才不會跳
-        return ('\n<figure class="wide ph"><img loading="lazy"' + (f' style="aspect-ratio:auto {r}"' if r else '') + ' src="' + p['src'] + '" alt="' + html.escape(cap) + '" data-credit="' + html.escape(p['credit'])
+        r = PHR.get(p['page'])  # 先留好照片的位置，載入時版面才不會跳；直的照片限制寬度，才不會被裁掉上下
+        return ('\n<figure class="wide ph"><img loading="lazy"' + (f' style="aspect-ratio:auto {r}' + (f';max-width:calc(70vh*{r})' if r < 1.35 else '') + '"' if r else '') + ' src="' + p['src'] + '" alt="' + html.escape(cap) + '" data-credit="' + html.escape(p['credit'])
                 + '" data-page="' + p['page'] + '"><figcaption>' + html.escape(cap) + '<span class="cr">照片：<a href="' + p['page'] + '" target="_blank" rel="noopener">'
                 + html.escape(p['credit']) + '</a></span></figcaption></figure>\n')
     md = re.sub(r'\{\{ph:([\w]+)\|([^}]+)\}\}', phf, md)
