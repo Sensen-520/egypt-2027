@@ -833,7 +833,7 @@ details.kvgrp>summary{list-style:none;cursor:pointer;position:relative;padding:1
 .ph2 figure.wide{margin:0}
 .ph1{max-width:300px}
 .ph1 figure.wide{margin:16px 0}
-.rm{display:flex;align-items:center;gap:10px;margin:26px 0 6px!important;font:700 18px/1.4 var(--serif);color:var(--ivory)}
+.rm{display:flex;align-items:center;gap:10px;margin-top:26px!important;margin-bottom:6px!important;font:700 18px/1.4 var(--serif);color:var(--ivory)}
 .rm b{flex:none;padding:2px 11px;border-radius:999px;background:var(--gold2);color:#14110a;font:700 14px/1.6 var(--sans)}
-.moreph{margin:12px 0!important}
+.moreph{margin-top:12px!important;margin-bottom:12px!important}
 .moreph a{display:inline-block;padding:9px 14px;border:1px solid var(--line);border-radius:10px;font-size:15px;line-height:1.5}
