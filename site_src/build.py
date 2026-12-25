@@ -285,6 +285,7 @@ def gallery(photos):
         return ''
     return '<div class="gallery">' + ''.join(fig(p) for p in photos) + '</div>'
 
+PH_USED = set()  # 內文照片，按「存到手機」時一起存
 def convert(md, pid):
     for a,b in [('磚砖','磚'),('砖','磚'),('吉萨','吉薩'),('粮','糧'),('却','卻'),('煉飯','煮飯')]:
         md = md.replace(a,b)
@@ -317,6 +318,7 @@ def convert(md, pid):
     def phf(m):
         k, cap = m.group(1), m.group(2)
         p = PHI[k]
+        PH_USED.add(p['src'])
         return ('\n<figure class="wide ph"><img loading="lazy" src="' + p['src'] + '" alt="' + html.escape(cap) + '" data-credit="' + html.escape(p['credit'])
                 + '" data-page="' + p['page'] + '"><figcaption>' + html.escape(cap) + '<span class="cr">照片：<a href="' + p['page'] + '" target="_blank" rel="noopener">'
                 + html.escape(p['credit']) + '</a></span></figcaption></figure>\n')
@@ -666,9 +668,9 @@ json.dump(SEARCH, open(f'{OUT}/search.json', 'w', encoding='utf-8'), ensure_asci
 print('search entries', len(SEARCH))
 pages = ['index.html', 'flights.html', 'weather.html'] + [f'{p[0]}.html' for p in PAGES]
 for _f in os.listdir(HERE):
-    if _f.startswith('dh_') and _f.endswith('.jpg'): shutil.copy(f'{HERE}/{_f}', f'{OUT}/{_f}')
-local_assets = [_f for _f in os.listdir(HERE) if _f.startswith(('dh_', 'hz_'))] + [f'hz_c_{_k}.svg' for _k in _hp.KINGS] + ['style.css', 'app.js', 'icon.png', 'hero.jpg', 'manifest.webmanifest', 'search.json', 'ovmap.jpg'] + [f'{_m}.jpg' for _m in ('asmap', 'smmap', 'phmap', 'gzmap', 'krmap', 'lxmap', 'htmap', 'dnmap', 'snmap', 'scmap', 'cpmap', 'kvmap', 'sxmap', 'cy_lx', 'cy_as', 'cy_hg', 'cy_dh', 'cy_sh', 'cy_cr') if os.path.exists(f'{HERE}/{_m}.jpg')] + [f'{v[1]}' for v in local.values()]
-remote_imgs = sorted(set(s for s in all_photos + [W['giza'][0]['src'], W['gem'][0]['src'], W['cave'][0]['src']] if s.startswith('http')))
+    if (_f.startswith('dh_') and _f.endswith('.jpg')) or (_f.startswith('pl_') and _f.endswith('.svg')): shutil.copy(f'{HERE}/{_f}', f'{OUT}/{_f}')
+local_assets = [_f for _f in os.listdir(HERE) if _f.startswith(('dh_', 'hz_', 'pl_'))] + [f'hz_c_{_k}.svg' for _k in _hp.KINGS] + ['style.css', 'app.js', 'icon.png', 'hero.jpg', 'manifest.webmanifest', 'search.json', 'ovmap.jpg'] + [f'{_m}.jpg' for _m in ('asmap', 'smmap', 'phmap', 'gzmap', 'krmap', 'lxmap', 'htmap', 'dnmap', 'snmap', 'scmap', 'cpmap', 'kvmap', 'sxmap', 'cy_lx', 'cy_as', 'cy_hg', 'cy_dh', 'cy_sh', 'cy_cr') if os.path.exists(f'{HERE}/{_m}.jpg')] + [f'{v[1]}' for v in local.values()]
+remote_imgs = sorted(set(s for s in all_photos + sorted(PH_USED) + [W['giza'][0]['src'], W['gem'][0]['src'], W['cave'][0]['src']] if s.startswith('http')))
 ver = hashlib.md5(''.join(open(f'{OUT}/{p}', encoding='utf-8').read() for p in pages).encode()
                   + open(f'{HERE}/app.js', 'rb').read() + open(f'{HERE}/style.css', 'rb').read()).hexdigest()[:8]
 sw = open(f'{HERE}/sw.js', encoding='utf-8').read()

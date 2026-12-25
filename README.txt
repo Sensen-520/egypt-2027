@@ -10,3 +10,4 @@
 - 部署：把產生的網站檔案推到 GitHub Sensen-520/egypt-2027 的 main 分支（GitHub Pages）
 - 建置指令：TABS_DIR=src/tabs PREV_SITE=<舊網站資料夾> python3 src/site_src/build.py（PREV_SITE 用來沿用舊網站裡的自拍照片，找不到 .tmp_claude 原圖時用）
 - 鳥瞰圖：asmap/phmap/smmap/gzmap/krmap/lxmap（盧克索神廟）/htmap（哈特謝普蘇特）/dnmap（丹德拉）.jpg
+- 墓室平面圖：site_src/plans.py 產生 site_src/pl_*.svg（改圖後重跑）
