@@ -1,5 +1,6 @@
 """一頁看懂：朝代 × 法老 × 神明 × 我們去的景點"""
 import html
+import crown_part
 # key, 名稱, 起, 迄, 顏色, 年代文字, 一句話, 法老[(名,people id)], 景點[(日期,名稱,頁)]
 ERAS = [
  ('old', '古王國', -2700, -2200, '#d9a441', '約前 2700–前 2200 年', '蓋金字塔的時代。從階梯狀一路試，最後蓋出吉薩那三座。',
@@ -99,6 +100,7 @@ def render():
             + '<div class="dl-row"><a href="glance.jpg" download="一頁看懂古埃及.jpg">⬇ 存到手機：一頁看懂長圖</a></div>'
             + '<div id="glshot"><h2>四千七百年有多長</h2>' + svgbar()
             + '<p class="hint">灰色是兩段分裂的時期。埃及豔后離我們，比離大金字塔還近。</p>' + eras()
+            + '<h2>上下埃及和兩頂王冠</h2>' + crown_part.unity(False) + '<p class="cwmore"><a href="symbols.html#unity">王冠和符號的完整介紹</a></p>'
             + '<h2>每個景點一行</h2>' + card('照行程順序：時代、誰蓋的、拜誰', sites())
             + '<h2>看頭就認得的十位神</h2>' + card('頭上戴什麼、在哪裡看得到', gods())
             + '<h2>誰是誰的誰</h2>' + card('五個家族', fam()) + '</div>'

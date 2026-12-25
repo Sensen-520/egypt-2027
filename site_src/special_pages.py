@@ -5,6 +5,8 @@ def _inline(s):
 
 
 def render_symbols(md):
+    import sys as _sys; _sys.path.insert(0, HERE)
+    import crown_part as CP
     intro, rest = md.split('<details>', 1)
     out = [markdown.markdown(intro)]
     out.append('<nav class="chips">' + ''.join(
@@ -14,7 +16,7 @@ def render_symbols(md):
     for ci, m in enumerate(re.finditer(r'<details><summary>▸ (.*?)</summary>(.*?)</details>', '<details>' + rest, re.S)):
         title, body = m.group(1), m.group(2)
         is_crown = '王冠' in title
-        out.append(f'<h2 id="cat{ci}">{html.escape(title)}</h2><div class="symgrid">')
+        out.append(f'<h2 id="cat{ci}">{html.escape(title)}</h2>' + ('<details class="card" id="unity" open><summary>上下埃及統一：兩頂王冠變一頂</summary>' + CP.unity() + '</details>' if is_crown else '') + '<div class="symgrid">')
         tail = []
         for line in body.strip().split('\n'):
             mm = re.match(r'^- \*\*(.+?)｜(.+?)\*\*：(.*)$', line)
@@ -31,14 +33,16 @@ def render_symbols(md):
             if '；在哪裡最容易看到：' in desc:
                 desc, where = desc.split('；在哪裡最容易看到：', 1)
             g = ic('sun', 'ic gsvg') if glyph.strip() == '—' else html.escape(glyph)
+            pic = CP.find(name)
+            if pic: g = f'<img{" class=pho" if pic[0] in ("khop", "sema", "pyr", "ouro") else ""} src="gd_i_{pic[0]}.jpg" alt="">'
             n += 1
             out.append(
-                f'<article class="symcard" id="y{n}" data-t="{html.escape(name)}"><div class="glyph">{g}</div>'
+                f'<article class="symcard" id="y{n}" data-t="{html.escape(name)}"><div class="glyph{" gimg" if pic else ""}">{g}</div>'
                 f'<div class="symtxt"><h3>{html.escape(name)}</h3>'
                 + (f'<p class="symsub">{html.escape(sub)}</p>' if sub else '')
                 + f'<p>{_inline(desc)}</p>'
                 + (f'<p class="where">{ic("eye")}<span>{_inline(where)}</span></p>' if where else '')
-                + '</div></article>')
+                + (CP.fig(pic[1], '', pic[2], 'in') if pic and pic[1] else '') + '</div></article>')
         out.append('</div>')
         if tail:
             out.append('<p class="hint">' + _inline(' '.join(tail)) + '</p>')

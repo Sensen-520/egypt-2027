@@ -11,7 +11,7 @@ async def m():
           const m=document.createElement('main');m.className='content';m.id='L';m.style.cssText='padding:26px 28px 30px;margin:0;max-width:none;background:#0b0d18';
           m.innerHTML='<div style="font:700 34px var(--serif);color:#f1d27a;text-align:center">一頁看懂古埃及</div><div style="text-align:center;color:#a99d86;font-size:15px;margin-top:4px">噗嚨共勇闖埃及　2027/1/4–1/22</div>';
           m.append(g);const c=document.createElement('div');c.style.cssText='color:#8d836f;font-size:12px;margin-top:18px;text-align:center';c.textContent='神像圖：Jeff Dahl, Wikimedia Commons, CC BY-SA 4.0（有裁切）';m.append(c);document.body.append(m);
-          m.querySelectorAll('button').forEach(e=>e.remove());m.querySelectorAll('summary').forEach(e=>e.style.position='static')}''')
+          m.querySelectorAll('button,.cwmore').forEach(e=>e.remove());m.querySelectorAll('summary').forEach(e=>e.style.position='static')}''')
         await pg.wait_for_timeout(500)
         await (await pg.query_selector('#L')).screenshot(path='/tmp/gl.png'); await b.close()
     im = Image.open('/tmp/gl.png').convert('RGB'); im.save(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'glance.jpg'), quality=86); print(im.size)
