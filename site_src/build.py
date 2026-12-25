@@ -660,7 +660,7 @@ import hiero_part as _hp
 _hp.write_carts(OUT)
 if os.path.exists(f'{HERE}/hiero.pdf'):
     shutil.copy(f'{HERE}/hiero.pdf', OUT)
-for _m in ('lxmap', 'htmap', 'dnmap', 'snmap', 'scmap', 'cpmap', 'kvmap', 'sxmap', 'cy_lx', 'cy_as', 'cy_hg', 'cy_dh', 'cy_sh', 'cy_cr'):
+for _m in ('lxmap', 'htmap', 'dnmap', 'snmap', 'scmap', 'cpmap', 'kvmap', 'sxmap', 'sqmap', 'dzmap', 'cy_lx', 'cy_as', 'cy_hg', 'cy_dh', 'cy_sh', 'cy_cr'):
     if os.path.exists(f'{HERE}/{_m}.jpg'):
         shutil.copy(f'{HERE}/{_m}.jpg', f'{OUT}/{_m}.jpg')
 
@@ -684,7 +684,7 @@ print('search entries', len(SEARCH))
 pages = ['index.html', 'flights.html', 'weather.html'] + [f'{p[0]}.html' for p in PAGES]
 for _f in os.listdir(HERE):
     if (_f.startswith('dh_') and _f.endswith('.jpg')) or (_f.startswith('pl_') and _f.endswith('.svg')): shutil.copy(f'{HERE}/{_f}', f'{OUT}/{_f}')
-local_assets = [_f for _f in os.listdir(HERE) if _f.startswith(('dh_', 'hz_', 'gd_', 'pl_'))] + [f'hz_c_{_k}.svg' for _k in _hp.KINGS] + ['style.css', 'app.js', 'icon.png', 'hero.jpg', 'manifest.webmanifest', 'search.json', 'ovmap.jpg'] + [f'{_m}.jpg' for _m in ('asmap', 'smmap', 'phmap', 'gzmap', 'krmap', 'lxmap', 'htmap', 'dnmap', 'snmap', 'scmap', 'cpmap', 'kvmap', 'sxmap', 'cy_lx', 'cy_as', 'cy_hg', 'cy_dh', 'cy_sh', 'cy_cr') if os.path.exists(f'{HERE}/{_m}.jpg')] + [f'{v[1]}' for v in local.values()]
+local_assets = [_f for _f in os.listdir(HERE) if _f.startswith(('dh_', 'hz_', 'gd_', 'pl_'))] + [f'hz_c_{_k}.svg' for _k in _hp.KINGS] + ['style.css', 'app.js', 'icon.png', 'hero.jpg', 'manifest.webmanifest', 'search.json', 'ovmap.jpg'] + [f'{_m}.jpg' for _m in ('asmap', 'smmap', 'phmap', 'gzmap', 'krmap', 'lxmap', 'htmap', 'dnmap', 'snmap', 'scmap', 'cpmap', 'kvmap', 'sxmap', 'sqmap', 'dzmap', 'cy_lx', 'cy_as', 'cy_hg', 'cy_dh', 'cy_sh', 'cy_cr') if os.path.exists(f'{HERE}/{_m}.jpg')] + [f'{v[1]}' for v in local.values()]
 remote_imgs = sorted(set(s for s in all_photos + sorted(PH_USED) + [W['giza'][0]['src'], W['gem'][0]['src'], W['cave'][0]['src']] if s.startswith('http')))
 ver = hashlib.md5(''.join(open(f'{OUT}/{p}', encoding='utf-8').read() for p in pages).encode()
                   + open(f'{HERE}/app.js', 'rb').read() + open(f'{HERE}/style.css', 'rb').read()).hexdigest()[:8]
