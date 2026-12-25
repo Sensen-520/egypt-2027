@@ -215,6 +215,6 @@
 <details><summary>▸ 資料來源</summary>
 
 - 整理自網友 Vincent & Tammy 的埃及旅遊手冊（眾神家譜與介紹），內容改寫並補充與行程的對照
-- 神像插圖：Wikimedia Commons（Jeff Dahl 等繪，CC BY-SA）
+- 神像插圖：Wikimedia Commons（Jeff Dahl 等繪，CC BY-SA）；阿頓的浮雕照片：Jean-Pierre Dalbéra，公有領域
 
 </details>
