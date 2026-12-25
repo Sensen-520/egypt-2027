@@ -4,7 +4,7 @@ HOTEL = {
                ci='14:00–23:00', co='11:00 前', tel='+20 15 54077706', cn='6689716432', bf='免費早餐', room='2 間（金字塔景露台房、法老國王套房）'),
  'eileen': dict(n='Eileen Hotel Cairo', a='stay-2', area='開羅市中心 Abdeen', pid='ChIJBQhtTINBWBQRnnP9ArHdP6c', q='Eileen Hotel Cairo',
                ci='14:00–24:00', co='12:00 前', tel='+20 15 56434043', cn='5834232695', bf='含早餐', room='標準三人房 × 2'),
- 'goinn': dict(n='Go Inn Backpackers', a='stay-3', area='亞斯文・尼羅河西岸', pid='ChIJ4wDjDadkNhQRQpzly5KwqzI', q='Go Inn Backpackers',
+ 'goinn': dict(n='Go Inn Backpackers', a='stay-3', area='亞斯文・尼羅河東岸', pid='ChIJ4wDjDadkNhQRQpzly5KwqzI', q='Go Inn Backpackers',
                ci='13:00 起', co='11:00 前', tel='+20 12 27952197', cn='5885720696', bf='訂單沒寫含早餐，網友說清晨就有', room='海景雙人房 × 2'),
  'nefertiti': dict(n='娜芙蒂蒂酒店 Nefertiti Hotel', a='stay-4', area='盧克索神廟對面', pid='ChIJJQHbPXkVSRQRNVDyPUB9V-Y', q='Nefertiti Hotel Luxor',
                ci='14:00–24:00', co='12:00 前', tel='+20 15 50189551', cn='6042543040', bf='免費早餐', room='雙人房 × 2'),
