@@ -514,11 +514,6 @@
 "credit": "R Prazeres／CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:KV11_Tomb_of_Ramses_III_DSCF2941.jpg"
 },
-"k_weap": {
-"src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Weapons_%28KV11%29.jpg",
-"credit": "Wikimedia Commons／Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:Weapons_%28KV11%29.jpg"
-},
 "k_races": {
 "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Races2.jpg",
 "credit": "19 世紀臨摹／Public domain",
@@ -1254,11 +1249,6 @@
 "credit": "Chabe01／CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_VII_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_2.jpg"
 },
-"m1_cav": {
-"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Tomb_of_the_Ramses_VII%2C_Luxor_%2867112%29.jpg/1280px-Tomb_of_the_Ramses_VII%2C_Luxor_%2867112%29.jpg",
-"credit": "Rzuwig／CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Tomb_of_the_Ramses_VII%2C_Luxor_%2867112%29.jpg"
-},
 "n2_graf": {
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/KV2_Tomb_of_Rameses_IV_%289794931136%29.jpg/1280px-KV2_Tomb_of_Rameses_IV_%289794931136%29.jpg",
 "credit": "Gary Todd／CC0",
@@ -1374,11 +1364,6 @@
 "credit": "R Prazeres／CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:KV14_Tomb_of_Tausert_and_Setnakht_DSCF3122.jpg"
 },
-"m16_boat": {
-"src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Book_of_Gates_Barque_of_Ra.jpg",
-"credit": "作者不詳／公有領域",
-"page": "https://commons.wikimedia.org/wiki/File:Book_of_Gates_Barque_of_Ra.jpg"
-},
 "m16_gods": {
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Egipt_2020_%2851827271794%29.jpg/1280px-Egipt_2020_%2851827271794%29.jpg",
 "credit": "Nuță Lucian／CC BY 2.0",
@@ -1433,5 +1418,595 @@
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Entrance_celing_of_Ramses_IV_tomb_in_the_Valley_of_the_Kings_%28KV2%29.jpg/1280px-Entrance_celing_of_Ramses_IV_tomb_in_the_Valley_of_the_Kings_%28KV2%29.jpg",
 "credit": "Strike28／CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Entrance_celing_of_Ramses_IV_tomb_in_the_Valley_of_the_Kings_%28KV2%29.jpg"
+},
+"q11_lin": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/KV11_Tomb_of_Ramses_III_DSCF3105.jpg/1280px-KV11_Tomb_of_Ramses_III_DSCF3105.jpg",
+"credit": "R Prazeres／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:KV11_Tomb_of_Ramses_III_DSCF3105.jpg"
+},
+"q11_cow": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/KV11_Tomb_of_Ramses_III_DSCF3100.jpg/1280px-KV11_Tomb_of_Ramses_III_DSCF3100.jpg",
+"credit": "R Prazeres／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:KV11_Tomb_of_Ramses_III_DSCF3100.jpg"
+},
+"q11_king": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/KV11_Tomb_of_Ramses_III_DSCF3091.jpg/1280px-KV11_Tomb_of_Ramses_III_DSCF3091.jpg",
+"credit": "R Prazeres／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:KV11_Tomb_of_Ramses_III_DSCF3091.jpg"
+},
+"q11_disk": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Tumba_de_Rams%C3%A9s_III%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_44.jpg/1280px-Tumba_de_Rams%C3%A9s_III%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_44.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_III%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_44.jpg"
+},
+"q11_bake": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ramses_III_bakery.jpg/1280px-Ramses_III_bakery.jpg",
+"credit": "19 世紀臨摹／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Ramses_III_bakery.jpg"
+},
+"q11_boat1": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sailing_boats_%28KV11%29.jpg",
+"credit": "Wikimedia Commons／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Sailing_boats_%28KV11%29.jpg"
+},
+"q11_boat2": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Sailing_boat_on_pilgrimage_%28KV11%29.jpg",
+"credit": "Wikimedia Commons／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Sailing_boat_on_pilgrimage_%28KV11%29.jpg"
+},
+"q11_boat3": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Boat_with_furled_sail_%28KV11%29.jpg",
+"credit": "Wikimedia Commons／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Boat_with_furled_sail_%28KV11%29.jpg"
+},
+"q11_cor": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/KV11_Tomb_of_Ramses_III_DSCF3074.jpg/1280px-KV11_Tomb_of_Ramses_III_DSCF3074.jpg",
+"credit": "R Prazeres／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:KV11_Tomb_of_Ramses_III_DSCF3074.jpg"
+},
+"q11_ra": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tumba_de_Rams%C3%A9s_III%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_42.jpg/1280px-Tumba_de_Rams%C3%A9s_III%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_42.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_III%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_42.jpg"
+},
+"q11_l1": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Nepret%2C_Renenutet_and_Hu_as_cobras_%28KV11%29.jpg",
+"credit": "Wikimedia Commons／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Nepret%2C_Renenutet_and_Hu_as_cobras_%28KV11%29.jpg"
+},
+"q11_l2": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Nile_god_and_goddesses_%28KV11%29.jpg",
+"credit": "Wikimedia Commons／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Nile_god_and_goddesses_%28KV11%29.jpg"
+},
+"q11_l2b": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/KV11_Tomb_of_Rameses_III_%289794964463%29.jpg/1280px-KV11_Tomb_of_Rameses_III_%289794964463%29.jpg",
+"credit": "Gary Todd／CC0",
+"page": "https://commons.wikimedia.org/wiki/File:KV11_Tomb_of_Rameses_III_%289794964463%29.jpg"
+},
+"q11_l3": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Bull_and_cows_%28KV11%29.jpg",
+"credit": "Wikimedia Commons／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Bull_and_cows_%28KV11%29.jpg"
+},
+"q11_l3b": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Cow_and_steering_oar_%28KV11%29.jpg",
+"credit": "Wikimedia Commons／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Cow_and_steering_oar_%28KV11%29.jpg"
+},
+"q11_l4": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Harper_playing_%28KV11%29.jpg",
+"credit": "Wikimedia Commons／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Harper_playing_%28KV11%29.jpg"
+},
+"q11_l4b": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Harper_playing2_%28KV11%29.jpg",
+"credit": "Wikimedia Commons／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Harper_playing2_%28KV11%29.jpg"
+},
+"q11_r1": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Weapons_%28KV11%29.jpg",
+"credit": "Wikimedia Commons／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Weapons_%28KV11%29.jpg"
+},
+"q11_r1b": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Divine_standards_%28KV11%29.jpg",
+"credit": "Wikimedia Commons／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Divine_standards_%28KV11%29.jpg"
+},
+"q11_r1c": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Illustration_from_Monuments_de_l%E2%80%99Egypte_de_la_Nubie_by_Jean-Fran%C3%A7ois_Champollion%2C_digitally_enhanced_by_rawpixel-com_55.jpg/1280px-Illustration_from_Monuments_de_l%E2%80%99Egypte_de_la_Nubie_by_Jean-Fran%C3%A7ois_Champollion%2C_digitally_enhanced_by_rawpixel-com_55.jpg",
+"credit": "19 世紀臨摹，Rawpixel／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Illustration_from_Monuments_de_l%E2%80%99Egypte_de_la_Nubie_by_Jean-Fran%C3%A7ois_Champollion%2C_digitally_enhanced_by_rawpixel-com_55.jpg"
+},
+"q11_r2": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Leopard_skin_%28KV11%29.jpg",
+"credit": "Wikimedia Commons／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Leopard_skin_%28KV11%29.jpg"
+},
+"q11_r2b": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Elephant_tusks_%28KV11%29.jpg",
+"credit": "Wikimedia Commons／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Elephant_tusks_%28KV11%29.jpg"
+},
+"q11_r2c": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Illustration_from_Monuments_de_l%E2%80%99Egypte_de_la_Nubie_by_Jean-Fran%C3%A7ois_Champollion%2C_digitally_enhanced_by_rawpixel-com_50.jpg/1280px-Illustration_from_Monuments_de_l%E2%80%99Egypte_de_la_Nubie_by_Jean-Fran%C3%A7ois_Champollion%2C_digitally_enhanced_by_rawpixel-com_50.jpg",
+"credit": "19 世紀臨摹，Rawpixel／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Illustration_from_Monuments_de_l%E2%80%99Egypte_de_la_Nubie_by_Jean-Fran%C3%A7ois_Champollion%2C_digitally_enhanced_by_rawpixel-com_50.jpg"
+},
+"q11_r3": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Fields_of_Iaru_%28KV11%29.jpg",
+"credit": "19 世紀初臨摹／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Fields_of_Iaru_%28KV11%29.jpg"
+},
+"q11_bend": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/KV11_Tomb_of_Ramses_III_DSCF3049.jpg/1280px-KV11_Tomb_of_Ramses_III_DSCF3049.jpg",
+"credit": "R Prazeres／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:KV11_Tomb_of_Ramses_III_DSCF3049.jpg"
+},
+"q11_atum": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Tumba_de_Rams%C3%A9s_III%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_39.jpg/1280px-Tumba_de_Rams%C3%A9s_III%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_39.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_III%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_39.jpg"
+},
+"q11_anub": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/KV11_Tomb_of_Rameses_III_%289794787996%29.jpg/1280px-KV11_Tomb_of_Rameses_III_%289794787996%29.jpg",
+"credit": "Gary Todd／CC0",
+"page": "https://commons.wikimedia.org/wiki/File:KV11_Tomb_of_Rameses_III_%289794787996%29.jpg"
+},
+"q11_h4": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/KV11_Tomb_of_Ramses_III_DSCF3011.jpg/1280px-KV11_Tomb_of_Ramses_III_DSCF3011.jpg",
+"credit": "R Prazeres／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:KV11_Tomb_of_Ramses_III_DSCF3011.jpg"
+},
+"q11_h4b": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Nachtbarke_aus_KV11.jpg",
+"credit": "Wikimedia Commons／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Nachtbarke_aus_KV11.jpg"
+},
+"q11_h5": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Rams%C3%A8s_III_%28KV11%29_%2849835121242%29.jpg/1280px-%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Rams%C3%A8s_III_%28KV11%29_%2849835121242%29.jpg",
+"credit": "Marie Thérèse Hébert & Jean Robert Thibault／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Rams%C3%A8s_III_%28KV11%29_%2849835121242%29.jpg"
+},
+"q11_hall": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/KV11_Tomb_of_Ramses_III_DSCF2941.jpg/1280px-KV11_Tomb_of_Ramses_III_DSCF2941.jpg",
+"credit": "R Prazeres／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:KV11_Tomb_of_Ramses_III_DSCF2941.jpg"
+},
+"q11_nub": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Nubian_%28KV11%29.jpg",
+"credit": "Wikimedia Commons／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Nubian_%28KV11%29.jpg"
+},
+"q11_fa": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Tal_der_Koenige-20-Grab_11-3_Figuren-1982-gje.jpg/1280px-Tal_der_Koenige-20-Grab_11-3_Figuren-1982-gje.jpg",
+"credit": "Gerd Eichmann／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tal_der_Koenige-20-Grab_11-3_Figuren-1982-gje.jpg"
+},
+"q11_fb": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Tal_der_Koenige-22-Grab_11-2_Figuren-1982-gje.jpg/1280px-Tal_der_Koenige-22-Grab_11-2_Figuren-1982-gje.jpg",
+"credit": "Gerd Eichmann／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tal_der_Koenige-22-Grab_11-2_Figuren-1982-gje.jpg"
+},
+"q9_ent": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_1.jpg/1280px-Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_1.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_1.jpg"
+},
+"q9_graf": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/KV9_graffiti_1.jpg",
+"credit": "Agnieszka Szulc-Kajak／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:KV9_graffiti_1.jpg"
+},
+"q9_jud": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_46.jpg/1280px-Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_46.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_46.jpg"
+},
+"q9_cav": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_70.jpg/1280px-Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_70.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_70.jpg"
+},
+"q9_pil": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_36.jpg/1280px-Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_36.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_36.jpg"
+},
+"q9_im": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_56.jpg/1280px-Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_56.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_56.jpg"
+},
+"q9_h6": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_59.jpg/1280px-Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_59.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_59.jpg"
+},
+"q9_cryp": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_51.jpg/1280px-Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_51.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_51.jpg"
+},
+"q9_bab": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_57.jpg/1280px-Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_57.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_57.jpg"
+},
+"q9_hand": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_135.jpg/1280px-Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_135.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_135.jpg"
+},
+"q9_arms": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_ss96.jpg/1280px-Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_ss96.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_ss96.jpg"
+},
+"q9_face": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_88.jpg/1280px-Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_88.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_88.jpg"
+},
+"q9_nun": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_110.jpg/1280px-Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_110.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_V_Rams%C3%A8s_VI_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_110.jpg"
+},
+"q62_st": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Egipt_2020_%2851827654025%29.jpg/1280px-Egipt_2020_%2851827654025%29.jpg",
+"credit": "Nuță Lucian／CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Egipt_2020_%2851827654025%29.jpg"
+},
+"q62_ante": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Vallei_der_Koningen._Tombe_van_Toetanchamon_Voorkamer_Zuidkant_met_gedemonteerde_strijdwagens%2C_kisten%2C_funeraire_bedden_en_andere_artefacten%2C_GDE002071_%28cropped%29.jpg/1280px-thumbnail.jpg",
+"credit": "Harry Burton／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Vallei_der_Koningen._Tombe_van_Toetanchamon_Voorkamer_Zuidkant_met_gedemonteerde_strijdwagens%2C_kisten%2C_funeraire_bedden_en_andere_artefacten%2C_GDE002071_%28cropped%29.jpg"
+},
+"q62_door": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Vallei_der_Koningen._Tombe_van_Toetanchamon_Doorgang_vanuit_de_voorkamer_naar_de_grafkamer%2C_geflankeerd_door_twee_beelden%2C_GDE002080_%28cropped%29.jpg/1280px-Vallei_der_Koningen._Tombe_van_Toetanchamon_Doorgang_vanuit_de_voorkamer_naar_de_grafkamer%2C_geflankeerd_door_twee_beelden%2C_GDE002080_%28cropped%29.jpg",
+"credit": "Harry Burton／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Vallei_der_Koningen._Tombe_van_Toetanchamon_Doorgang_vanuit_de_voorkamer_naar_de_grafkamer%2C_geflankeerd_door_twee_beelden%2C_GDE002080_%28cropped%29.jpg"
+},
+"q62_anub": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Vallei_der_Koningen._Tombe_van_Toetanchamon_Schatkamer_Anubis_op_schrijn%2C_GDE002079_%28cropped%29.jpg/1280px-Vallei_der_Koningen._Tombe_van_Toetanchamon_Schatkamer_Anubis_op_schrijn%2C_GDE002079_%28cropped%29.jpg",
+"credit": "Harry Burton／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Vallei_der_Koningen._Tombe_van_Toetanchamon_Schatkamer_Anubis_op_schrijn%2C_GDE002079_%28cropped%29.jpg"
+},
+"q62_cow": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Vallei_der_Koningen._Tombe_van_Toetanchamon_Schatkamer_Kisten_en_vergulde_buste_van_de_Hemelse_Koe_Mehet-Weret%2C_GDE002075_%28cropped%29.jpg/1280px-Vallei_der_Koningen._Tombe_van_Toetanchamon_Schatkamer_Kisten_en_vergulde_buste_van_de_Hemelse_Koe_Mehet-Weret%2C_GDE002075_%28cropped%29.jpg",
+"credit": "Harry Burton／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Vallei_der_Koningen._Tombe_van_Toetanchamon_Schatkamer_Kisten_en_vergulde_buste_van_de_Hemelse_Koe_Mehet-Weret%2C_GDE002075_%28cropped%29.jpg"
+},
+"q6_ent": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_1.jpg/1280px-Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_1.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_1.jpg"
+},
+"q6_cob": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Valley_of_the_Kings_Valle_dei_Re_%2853612290500%29.jpg/1280px-Valley_of_the_Kings_Valle_dei_Re_%2853612290500%29.jpg",
+"credit": "Luigi Rosa／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_Valle_dei_Re_%2853612290500%29.jpg"
+},
+"q6_star": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_40.jpg/1280px-Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_40.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_40.jpg"
+},
+"q6_nic": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_10.jpg/1280px-Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_10.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_10.jpg"
+},
+"q6_khon": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_35.jpg/1280px-Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_35.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_35.jpg"
+},
+"q6_cav": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_44.jpg/1280px-Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_44.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_44.jpg"
+},
+"q6_ram": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_51.jpg/1280px-Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_51.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_51.jpg"
+},
+"q6_day": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tumba_de_Rams%C3%A9s_IX%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_94.jpg/1280px-Tumba_de_Rams%C3%A9s_IX%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_94.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_IX%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_94.jpg"
+},
+"q6_boat": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_27.jpg/1280px-Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_27.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_27.jpg"
+},
+"q6_cap": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_28.jpg/1280px-Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_28.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_28.jpg"
+},
+"q6_hall": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_20.jpg/1280px-Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_20.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IX_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_20.jpg"
+},
+"q2_ra": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_95.jpg/1280px-Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_95.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_95.jpg"
+},
+"q2_vul": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Flickr_-_archer10_%28Dennis%29_-_Egypt-4A-026.jpg",
+"credit": "Dennis G. Jarvis／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_%28Dennis%29_-_Egypt-4A-026.jpg"
+},
+"q2_disk": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_62.jpg/1280px-Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_62.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_62.jpg"
+},
+"q2_cof": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_80.jpg/1280px-Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_80.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_80.jpg"
+},
+"q2_cof2": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_63.jpg/1280px-Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_63.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_63.jpg"
+},
+"q2_boat": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_22.jpg/1280px-Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_22.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_22.jpg"
+},
+"q2_atum": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_38.jpg/1280px-Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_38.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_38.jpg"
+},
+"q2_godd": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Grabmalereien.jpg",
+"credit": "Wikimedia Commons／CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Grabmalereien.jpg"
+},
+"q2_shu": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/KV2_Tomb_of_Rameses_IV_%289794904604%29.jpg/1280px-KV2_Tomb_of_Rameses_IV_%289794904604%29.jpg",
+"credit": "Gary Todd／CC0",
+"page": "https://commons.wikimedia.org/wiki/File:KV2_Tomb_of_Rameses_IV_%289794904604%29.jpg"
+},
+"q2_swal": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/KV2_Tomb_of_Rameses_IV_%289794888755%29.jpg/1280px-KV2_Tomb_of_Rameses_IV_%289794888755%29.jpg",
+"credit": "Gary Todd／CC0",
+"page": "https://commons.wikimedia.org/wiki/File:KV2_Tomb_of_Rameses_IV_%289794888755%29.jpg"
+},
+"q2_hole": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Sarcophagus_of_Ramesses_IV_2024.jpg/1280px-Sarcophagus_of_Ramesses_IV_2024.jpg",
+"credit": "Luigi Rosa／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sarcophagus_of_Ramesses_IV_2024.jpg"
+},
+"q2_falc": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_84.jpg/1280px-Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_84.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_84.jpg"
+},
+"q2_rear": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_32.jpg/1280px-Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_32.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Rams%C3%A8s_IV_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_32.jpg"
+},
+"q2_ush": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Flickr_-_archer10_%28Dennis%29_-_Egypt-4A-030.jpg",
+"credit": "Dennis G. Jarvis／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_%28Dennis%29_-_Egypt-4A-030.jpg"
+},
+"q14_old": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Neues_Reich._Dynastie_XIX-_a_-_c._Theben_%28Thebes%29-_%28a._b.%29_Bab_el_Meluk_%28B%C3%AEb%C3%A2n_el-Mul%C3%BBk%29%2C_Grab_14%3B_%28c.%29_Tempel_Sethos_I_%28Seti_I%29_von_Alt-Qurna%2C_Vorhalle%3B_d._West-Silsilis_%28Gebel_el-Silsila%29%2C_%28NYPL_b14291191-38376%29.jpg/1280px-thumbnail.jpg",
+"credit": "19 世紀臨摹，紐約公共圖書館／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Neues_Reich._Dynastie_XIX-_a_-_c._Theben_%28Thebes%29-_%28a._b.%29_Bab_el_Meluk_%28B%C3%AEb%C3%A2n_el-Mul%C3%BBk%29%2C_Grab_14%3B_%28c.%29_Tempel_Sethos_I_%28Seti_I%29_von_Alt-Qurna%2C_Vorhalle%3B_d._West-Silsilis_%28Gebel_el-Silsila%29%2C_%28NYPL_b14291191-38376%29.jpg"
+},
+"q14_sons": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._03.jpg/1280px-112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._03.jpg",
+"credit": "Holger Uwe Schmitt／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._03.jpg"
+},
+"q14_way": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Passageway_of_Tausert_and_Setnakht%E2%80%99s_tomb_2023.jpg/1280px-Passageway_of_Tausert_and_Setnakht%E2%80%99s_tomb_2023.jpg",
+"credit": "Fabio Achili／CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Passageway_of_Tausert_and_Setnakht%E2%80%99s_tomb_2023.jpg"
+},
+"q14_mouth": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._06.jpg/1280px-112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._06.jpg",
+"credit": "Holger Uwe Schmitt／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._06.jpg"
+},
+"q14_geb": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._08.jpg/1280px-112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._08.jpg",
+"credit": "Holger Uwe Schmitt／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._08.jpg"
+},
+"q14_ptah": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._09.jpg/1280px-112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._09.jpg",
+"credit": "Holger Uwe Schmitt／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._09.jpg"
+},
+"q14_left": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._14.jpg/1280px-112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._14.jpg",
+"credit": "Holger Uwe Schmitt／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._14.jpg"
+},
+"q14_snake": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/1903_entdeckte_Howard_Carter_das_Grab_von_Thutmosis_IV_im_Tal_der_K%C3%B6nige._16.jpg/1280px-1903_entdeckte_Howard_Carter_das_Grab_von_Thutmosis_IV_im_Tal_der_K%C3%B6nige._16.jpg",
+"credit": "Holger Uwe Schmitt／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:1903_entdeckte_Howard_Carter_das_Grab_von_Thutmosis_IV_im_Tal_der_K%C3%B6nige._16.jpg"
+},
+"q14_gate": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._24.jpg/1280px-112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._24.jpg",
+"credit": "Holger Uwe Schmitt／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._24.jpg"
+},
+"q14_h7": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_la_reine_Taousert_Setnakht_%28KV_14%29_%2849834821891%29.jpg/1280px-%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_la_reine_Taousert_Setnakht_%28KV_14%29_%2849834821891%29.jpg",
+"credit": "Marie Thérèse Hébert & Jean Robert Thibault／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_la_reine_Taousert_Setnakht_%28KV_14%29_%2849834821891%29.jpg"
+},
+"q14_croc": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._15.jpg/1280px-112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._15.jpg",
+"credit": "Holger Uwe Schmitt／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._15.jpg"
+},
+"q14_h9": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._20.jpg/1280px-112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._20.jpg",
+"credit": "Holger Uwe Schmitt／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._20.jpg"
+},
+"q14_line": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._19.jpg/1280px-112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._19.jpg",
+"credit": "Holger Uwe Schmitt／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:112_Meter_lang_es_das_Grab_der_K%C3%B6nigin_Tausert_und_ihres_Nachfolgers_Setnakht._19.jpg"
+},
+"q16_left": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Tumba_de_Rams%C3%A9s_I%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_101.jpg/1280px-Tumba_de_Rams%C3%A9s_I%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_101.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_I%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_101.jpg"
+},
+"q16_ha": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Tumba_de_Rams%C3%A9s_I%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_103.jpg/1280px-Tumba_de_Rams%C3%A9s_I%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_103.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_I%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_103.jpg"
+},
+"q16_right": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Tumba_de_Rams%C3%A9s_I%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_96.jpg/1280px-Tumba_de_Rams%C3%A9s_I%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_96.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_I%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_96.jpg"
+},
+"q16_bull": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Tumba_de_Rams%C3%A9s_I%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_97.jpg/1280px-Tumba_de_Rams%C3%A9s_I%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_97.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_I%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_97.jpg"
+},
+"q16_back": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Tumba_de_Rams%C3%A9s_I%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_102.jpg/1280px-Tumba_de_Rams%C3%A9s_I%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_102.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_I%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_102.jpg"
+},
+"q16_souls": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/The_tomb_of_Pamses_I%2C_%28KV16%29_3.jpg/1280px-The_tomb_of_Pamses_I%2C_%28KV16%29_3.jpg",
+"credit": "Leon petrosyan／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:The_tomb_of_Pamses_I%2C_%28KV16%29_3.jpg"
+},
+"q8_h5": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849835125352%29.jpg/1280px-%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849835125352%29.jpg",
+"credit": "Marie Thérèse Hébert & Jean Robert Thibault／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849835125352%29.jpg"
+},
+"q8_tow": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849835125877%29.jpg/1280px-%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849835125877%29.jpg",
+"credit": "Marie Thérèse Hébert & Jean Robert Thibault／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849835125877%29.jpg"
+},
+"q8_well": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849834281528%29.jpg/1280px-%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849834281528%29.jpg",
+"credit": "Marie Thérèse Hébert & Jean Robert Thibault／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849834281528%29.jpg"
+},
+"q8_maat": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849834280868%29.jpg/1280px-%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849834280868%29.jpg",
+"credit": "Marie Thérèse Hébert & Jean Robert Thibault／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849834280868%29.jpg"
+},
+"q8_pil": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849835126212%29.jpg/1280px-%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849835126212%29.jpg",
+"credit": "Marie Thérèse Hébert & Jean Robert Thibault／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849835126212%29.jpg"
+},
+"q8_gate": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849835125662%29.jpg/1280px-%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849835125662%29.jpg",
+"credit": "Marie Thérèse Hébert & Jean Robert Thibault／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849835125662%29.jpg"
+},
+"q8_lid1": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Egipt_2020_%2851825981967%29.jpg/1280px-Egipt_2020_%2851825981967%29.jpg",
+"credit": "Nuță Lucian／CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Egipt_2020_%2851825981967%29.jpg"
+},
+"q8_ram": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849834279928%29.jpg/1280px-%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849834279928%29.jpg",
+"credit": "Marie Thérèse Hébert & Jean Robert Thibault／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%89gypte%2C_Vall%C3%A9e_des_Rois%2C_N%C3%A9cropole_th%C3%A9baine%2C_Tombe_de_Merenptah_%28KV8%29_%2849834279928%29.jpg"
+},
+"q1_king": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Tomb_KV1_Ramesses_VII_Lepsius.jpg",
+"credit": "19 世紀臨摹／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Tomb_KV1_Ramesses_VII_Lepsius.jpg"
+},
+"q1_ceil": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Th%C3%A8bes._Byb%C3%A2n_el-Molouk_%28B%C3%AEb%C3%A2n_al-Mul%C3%BBk%29._Tableau_astronomique_peint_au_plafond_du_1-er_tombeau_des_rois_%C3%A0_l%27ouest_%28NYPL_b14212718-1268012%29.jpg/1280px-Th%C3%A8bes._Byb%C3%A2n_el-Molouk_%28B%C3%AEb%C3%A2n_al-Mul%C3%BBk%29._Tableau_astronomique_peint_au_plafond_du_1-er_tombeau_des_rois_%C3%A0_l%27ouest_%28NYPL_b14212718-1268012%29.jpg",
+"credit": "19 世紀初臨摹，紐約公共圖書館／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Th%C3%A8bes._Byb%C3%A2n_el-Molouk_%28B%C3%AEb%C3%A2n_al-Mul%C3%BBk%29._Tableau_astronomique_peint_au_plafond_du_1-er_tombeau_des_rois_%C3%A0_l%27ouest_%28NYPL_b14212718-1268012%29.jpg"
+},
+"q47_ent": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tombe_Siptah_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_1.jpg/1280px-Tombe_Siptah_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_1.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Siptah_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_1.jpg"
+},
+"q47_hi": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Hieroglyphs_from_Siptah%E2%80%99s_tomb.jpg/1280px-Hieroglyphs_from_Siptah%E2%80%99s_tomb.jpg",
+"credit": "Keith／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Hieroglyphs_from_Siptah%E2%80%99s_tomb.jpg"
+},
+"q47_band": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Valle_de_los_Reyes_1999_02.jpg",
+"credit": "LBM1948／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Valle_de_los_Reyes_1999_02.jpg"
+},
+"q47_d": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Tombe_Siptah_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_12.jpg/1280px-Tombe_Siptah_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_12.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Siptah_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_12.jpg"
+},
+"q47_rock": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Tombe_Siptah_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_16.jpg/1280px-Tombe_Siptah_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_16.jpg",
+"credit": "Chabe01／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tombe_Siptah_Vall%C3%A9e_Rois_-_Louxor_%28EG%29_-_2025-12-10_-_16.jpg"
+},
+"q17_h4": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/KV17%2C_the_tomb_of_Pharaoh_Seti_I_of_the_Nineteenth_Dynasty%2C_Corridor_D_decorated_with_the_fourth_hour_of_the_Amduat%2C_Valley_of_the_Kings%2C_Egypt_%2849849708608%29.jpg/1280px-thumbnail.jpg",
+"credit": "Carole Raddato／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:KV17%2C_the_tomb_of_Pharaoh_Seti_I_of_the_Nineteenth_Dynasty%2C_Corridor_D_decorated_with_the_fourth_hour_of_the_Amduat%2C_Valley_of_the_Kings%2C_Egypt_%2849849708608%29.jpg"
+},
+"q17_h4b": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/KV17%2C_the_tomb_of_Pharaoh_Seti_I_of_the_Nineteenth_Dynasty%2C_Corridor_D_decorated_with_the_fourth_hour_of_the_Amduat%2C_Valley_of_the_Kings%2C_Egypt_%2849846343896%29.jpg/1280px-thumbnail.jpg",
+"credit": "Carole Raddato／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:KV17%2C_the_tomb_of_Pharaoh_Seti_I_of_the_Nineteenth_Dynasty%2C_Corridor_D_decorated_with_the_fourth_hour_of_the_Amduat%2C_Valley_of_the_Kings%2C_Egypt_%2849846343896%29.jpg"
+},
+"q17_f": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/KV17%2C_the_tomb_of_Pharaoh_Seti_I_of_the_Nineteenth_Dynasty%2C_Pillared_chamber_F%2C_southeast_wall_decorated_with_the_scenes_from_the_Book_of_Gates%2C_Valley_of_the_Kings%2C_Egypt_%2849845805158%29.jpg/1280px-thumbnail.jpg",
+"credit": "Carole Raddato／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:KV17%2C_the_tomb_of_Pharaoh_Seti_I_of_the_Nineteenth_Dynasty%2C_Pillared_chamber_F%2C_southeast_wall_decorated_with_the_scenes_from_the_Book_of_Gates%2C_Valley_of_the_Kings%2C_Egypt_%2849845805158%29.jpg"
+},
+"q17_race": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/From_right_to_left_an_Egyptian%2C_an_Assyrian%2C_a_Nubian%2C_and_Libyans.jpg",
+"credit": "19 世紀臨摹／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:From_right_to_left_an_Egyptian%2C_an_Assyrian%2C_a_Nubian%2C_and_Libyans.jpg"
+},
+"q17_side": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/The_tomb_of_SetiI_I_11.jpg/1280px-The_tomb_of_SetiI_I_11.jpg",
+"credit": "Leon petrosyan／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:The_tomb_of_SetiI_I_11.jpg"
+},
+"q17_nic": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/The_tomb_of_Seti_I_9.jpg/1280px-The_tomb_of_Seti_I_9.jpg",
+"credit": "Leon petrosyan／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:The_tomb_of_Seti_I_9.jpg"
+},
+"q17_vault": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_tomb_of_Seti_I_6.jpg/1280px-The_tomb_of_Seti_I_6.jpg",
+"credit": "Leon petrosyan／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:The_tomb_of_Seti_I_6.jpg"
 }
 }

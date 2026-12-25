@@ -828,3 +828,12 @@ details.kvgrp>summary{list-style:none;cursor:pointer;position:relative;padding:1
 .asimg a.mk.bk b{background:#e9e0cb;opacity:.92}
 .gobtn{display:block;margin:16px 0;padding:14px 18px;border-radius:14px;background:linear-gradient(160deg,#f9e3a0,#d2a446 60%,#b8892c);color:#14110a!important;text-decoration:none!important;font:700 18px/1.4 var(--serif);text-align:center}
 .gobtn small{display:block;font:500 13px/1.5 var(--sans);opacity:.8}
+/* 帝王谷導覽：照片緊跟著說明 */
+.ph2{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start;margin:16px 0}
+.ph2 figure.wide{margin:0}
+.ph1{max-width:300px}
+.ph1 figure.wide{margin:16px 0}
+.rm{display:flex;align-items:center;gap:10px;margin:26px 0 6px!important;font:700 18px/1.4 var(--serif);color:var(--ivory)}
+.rm b{flex:none;padding:2px 11px;border-radius:999px;background:var(--gold2);color:#14110a;font:700 14px/1.6 var(--sans)}
+.moreph{margin:12px 0!important}
+.moreph a{display:inline-block;padding:9px 14px;border:1px solid var(--line);border-radius:10px;font-size:15px;line-height:1.5}
