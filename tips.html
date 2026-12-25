@@ -45,9 +45,143 @@
 <button class="search-btn" aria-label="搜尋" onclick="openSearch()"><svg class="ic" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
 <button class="menu-btn" aria-label="所有頁面" onclick="document.body.classList.toggle('drawer-open')"><i></i><i></i><i></i></button></header>
 <nav class="drawer" onclick="if(event.target.closest('a')||event.target===this)document.body.classList.remove('drawer-open')"><div class="drawer-in"><p class="drawer-h"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg> 跳到…</p><a href="index.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-pyr"/></svg><span>首頁</span></a><a href="flights.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg><span>機票與航班</span></a><a href="weather.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-noon"/></svg><span>天氣</span></a><a href="d0104.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/4 出發</span></a><a href="d0105.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/5 薩卡拉・達舒爾</span></a><a href="d0106.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/6 吉薩</span></a><a href="d0107.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/7–1/8 黑白沙漠</span></a><a href="d0109.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/9 大埃及博物館</span></a><a href="d0110.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/10 阿布辛貝・菲萊</span></a><a href="d0111.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/11 卡納克神廟</span></a><a href="d0112.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/12 西岸・盧克索神廟</span></a><a href="d0113.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/13 丹德拉・洪加達</span></a><a href="d0114.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/14 飛沙姆・達哈布</span></a><a href="d0115.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/15–1/16 西奈山・修道院</span></a><a href="d0118.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/17–1/19 潛水 AOW・沙姆</span></a><a href="d0120.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/20 科普特開羅・洞穴教堂</span></a><a href="d0121.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/21 回台灣</span></a><a href="hotels.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-bed"/></svg><span>住宿</span></a><a href="budget.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-coin"/></svg><span>旅費預估</span></a><a href="tips.html" class="on"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span>實用提醒</span></a><a href="souvenirs.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg><span>紀念品採購指南</span></a><a href="food.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-fork"/></svg><span>餐廳推薦</span></a><a href="arabic.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>阿拉伯語</span></a><a href="glance.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-pyr"/></svg><span>一頁看懂</span></a><a href="hiero.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg><span>聖書體速成</span></a><a href="symbols.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>古埃及符號</span></a><a href="gods.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span>埃及眾神</span></a><a href="timeline.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span>古埃及年表</span></a><a href="people.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-crown"/></svg><span>這趟會遇到的人</span></a><a href="guide.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-scarab"/></svg><span>導遊知識筆記</span></a></div></nav>
-<div class="hero plain"><div class="hero-in"><p class="kicker"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg>GUIDE</p><h1>實用提醒</h1></div></div><main class="wrap"><article class="content"><div id="cash"></div>
+<div class="hero plain"><div class="hero-in"><p class="kicker"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg>GUIDE</p><h1>實用提醒</h1></div></div><main class="wrap"><article class="content"><h2 id="h29"><svg class="ic h2ic" aria-hidden="true"><use href="#i-lotus"/></svg>出發前要完成</h2>
+<details class="card" id="s1" data-t="還沒完成的事（勾選用）">
+<summary>還沒完成的事（勾選用）</summary>
+<p><strong>有期限的</strong></p>
+<ul>
+<li>☐ <strong>12/29 前</strong>：確定要不要住洪加達 Redcon Suites，過了就不能免費取消</li>
+<li>☐ <strong>1/1 前</strong>：確定吉薩 Narmer Pyramids View（同上）</li>
+<li>☐ <strong>越早越好</strong>：大埃及博物館 1/9（六）09:00 的票，官網 <a href="https://tickets.gem.eg/" target="_blank" rel="noopener">tickets.gem.eg</a>；先問導遊會不會幫忙訂</li>
+<li>☐ <strong>1/12 前</strong>：傳訊息問 King Tut Balloons 實際起飛時間，和能不能降落後留在西岸（<a href="d0112.html">1/12 那一頁</a>）</li>
+<li>☐ <strong>1/14 前</strong>：跟達哈布 Beit Reihana 說晚上才到</li>
+</ul>
+<p><strong>還沒訂的</strong></p>
+<ul>
+<li>☐ 1/15 西奈山夜爬團：確認有含修道院、嚮導、接送</li>
+<li>☐ 1/17–1/18 AOW 課程（要考的人）</li>
+<li>☐ 1/19 達哈布到沙姆的車</li>
+<li>☐ 1/20 開羅半天包車：科普特開羅＋洞穴教堂，要放得下大行李</li>
+</ul>
+<p><strong>辦好放著的</strong></p>
+<ul>
+<li>☐ 旅平險，出發前先問清楚下面「安全」那一段的三個問題</li>
+<li>☐ 外交部「出國登錄」：<a href="https://www.boca.gov.tw/sp-abre-main-1.html" target="_blank" rel="noopener">領事事務局網頁</a>，或加 LINE 官方帳號 @boca.tw</li>
+<li>☐ 護照效期 6 個月以上；影本 2 份，照片存手機，和護照分開放</li>
+<li>☐ 機票、飯店訂單存成離線檔；這個網站按一次「更新並存到手機」</li>
+<li>☐ Google 地圖下載離線地圖：開羅、亞斯文、盧克索、達哈布、聖凱瑟琳</li>
+<li>☐ 信用卡開通海外刷卡和海外提款</li>
+</ul>
+</details>
+<div id="safety"></div>
 
-<h2 id="h20"><svg class="ic h2ic" aria-hidden="true"><use href="#i-lotus"/></svg>每人要帶多少現金</h2>
+<h2 id="h30"><svg class="ic h2ic" aria-hidden="true"><use href="#i-lotus"/></svg>安全和緊急聯絡</h2>
+<details class="card" id="s2" data-t="外交部旅遊警示、保險">
+<summary>外交部旅遊警示、保險</summary>
+<p><strong>外交部目前的警示</strong>（公告日期 2026/8/28，出發前再查一次<a href="https://www.boca.gov.tw/sp-trwa-content-3093-4908a-1.html" target="_blank" rel="noopener">最新公告</a>）</p>
+<ul>
+<li><strong>埃及全國：橙色「避免前往」</strong>，建議暫緩觀光和非必要旅行。</li>
+<li><strong>西奈半島：紅色「儘速離境」</strong>。公告同時寫，危險主要在北部和中部，<strong>南部觀光區相對穩定</strong>。我們去的達哈布、聖凱瑟琳、沙姆都在南部。</li>
+<li><strong>利比亞、蘇丹邊境：紅色</strong>，我們沒有去。</li>
+</ul>
+<p>這表示要不要去西奈，四個人要一起知道這件事再決定。</p>
+<p><strong>打電話問旅平險公司這三題</strong></p>
+<ol>
+<li>去橙色、紅色警示的地區，<strong>理賠會不會打折或不賠</strong>？</li>
+<li>夜爬西奈山、熱氣球、動力飛行傘有沒有包含？</li>
+<li>水肺潛水有沒有包含？AOW 會下到 30 公尺，很多保單不賠。要考的人可以另外買潛水保險。</li>
+</ol>
+</details>
+<details class="card" id="s3" data-t="緊急電話（截圖存起來）">
+<summary>緊急電話（截圖存起來）</summary>
+<p><strong>埃及當地</strong></p>
+<ul>
+<li><strong>救護車</strong>：123</li>
+<li><strong>警察</strong>：122</li>
+<li><strong>觀光警察</strong>：126</li>
+</ul>
+<p><strong>台灣</strong></p>
+<ul>
+<li><strong>外貿協會開羅臺灣貿易中心</strong>：+20-2-2813-3511（埃及沒有台灣的大使館，這裡會幫忙）；舊公告的手機 +20-100-7182522</li>
+<li><strong>駐約旦代表處緊急電話</strong>：+962-79-5552605（埃及的急難救助由這裡負責）</li>
+<li><strong>外交部緊急聯絡中心</strong>：請台灣家人打 0800-085-095</li>
+</ul>
+<p><strong>潛水意外</strong></p>
+<ul>
+<li><strong>DAN 國際潛水急救專線</strong>：+1-919-684-9111，24 小時</li>
+<li>達哈布和沙姆都有減壓艙。電話常換，<strong>上課第一天就問潛水中心現在的號碼</strong>，存進手機</li>
+</ul>
+<p><strong>自己人</strong></p>
+<ul>
+<li>四個人互相存電話，也存南部包車司機、開羅導遊的 WhatsApp</li>
+</ul>
+</details>
+<details class="card" id="s4" data-t="護照不見、錢包被偷">
+<summary>護照不見、錢包被偷</summary>
+<ol>
+<li>先找最近的警察局（觀光區找觀光警察 126）報案，<strong>拿到報案單</strong>，補護照和保險都要用。</li>
+<li>打開羅臺灣貿易中心或駐約旦代表處，問怎麼補旅行文件。</li>
+<li>打信用卡公司停卡。兩張卡分開放，另一張還能用。</li>
+<li>護照影本、2 張證件照帶著，辦起來會快很多。</li>
+</ol>
+</details>
+<details class="card" id="s5" data-t="生病和常備藥">
+<summary>生病和常備藥</summary>
+<ul>
+<li><strong>水</strong>：只喝瓶裝水，刷牙也用瓶裝水；小店的冰塊、生菜、切好的水果先避開。</li>
+<li><strong>拉肚子最常見</strong>：帶止瀉藥、電解質粉，自己平常吃得慣的就好。發燒、血便、超過兩天沒好就去看醫生。</li>
+<li><strong>常備藥</strong>：個人處方藥（放手提行李，帶原包裝）、止痛退燒藥、腸胃藥、感冒藥、過敏藥、暈車暈船藥、OK 繃、人工淚液。要吃什麼、能不能一起吃，出發前問醫師或藥師。</li>
+<li><strong>潛水前</strong>：感冒、鼻塞不要下水；暈船藥能不能吃，先問潛水醫師或教練。</li>
+<li><strong>藥局</strong>：大城市很多，招牌是綠色十字，店員多半會講英文。</li>
+</ul>
+</details>
+<details class="card" id="s6" data-t="不要帶、不要撿、不要拍">
+<summary>不要帶、不要撿、不要拍</summary>
+<ul>
+<li><strong>空拍機</strong>：不能帶進埃及。</li>
+<li><strong>石頭、貝殼、化石、珊瑚、古物碎片</strong>：不要撿。外交部提醒，帶出境可能違法。沙漠的水晶、海邊的貝殼都一樣。</li>
+<li><strong>古物複製品</strong>：不要買太多，跟店家拿寫了品項和日期的收據，出境時給海關看。</li>
+<li><strong>換錢的水單</strong>：留著，被問的時候可以證明是在合法的地方換的。</li>
+<li><strong>不要拍</strong>：軍人、警察、檢查站、橋、機場。</li>
+</ul>
+</details>
+<details class="card" id="s7" data-t="常見的騙局">
+<summary>常見的騙局</summary>
+<ul>
+<li><strong>「今天沒開」「這邊才是入口」</strong>：路上的人這樣說，一律走到售票口自己看。</li>
+<li><strong>「免費送你」</strong>：圍巾披上來、手環套上去，拿了就要付錢。手不要伸出去。</li>
+<li><strong>駱駝和馬</strong>：說好的價錢只有「上去」，下來要再付。先講好總價、幾分鐘、包含下來。</li>
+<li><strong>幫你拍照</strong>：手機不要交給主動說要幫忙的人。</li>
+<li><strong>計程車不跳表</strong>：先講價，或直接用 Uber、Careem。</li>
+<li><strong>找錢少找</strong>：小鈔的 50 埃鎊和 50 皮亞斯特長得有點像，當面數。</li>
+</ul>
+</details>
+<details class="card" id="s8" data-t="行程出狀況怎麼辦">
+<summary>行程出狀況怎麼辦</summary>
+<ul>
+<li><strong>1/5 飛機晚到</strong>：先去薩卡拉，達舒爾只看紅色金字塔，孟菲斯放棄。</li>
+<li><strong>1/6 風太大，飛行傘取消</strong>：改成一早進吉薩，飛行傘問業者能不能改期或退費。</li>
+<li><strong>1/8 沙漠回來晚</strong>：晚餐在飯店附近吃，1/9 的 09:00 不能遲到。</li>
+<li><strong>1/9 晚班機取消</strong>：當天就到航空公司櫃台改最早一班；同時通知南部包車司機。1/10 阿布辛貝改到 1/11 清晨。</li>
+<li><strong>1/10 沙塵太大，阿布辛貝封路</strong>：先看亞斯文和菲萊，隔天再去。</li>
+<li><strong>1/12 熱氣球取消</strong>：1/13 早上可以補飛，丹德拉往後延；不行就要求退費。</li>
+<li><strong>1/14 班機取消</strong>：從洪加達到達哈布開車非常遠，先等下一班；通知 Beit Reihana。</li>
+<li><strong>1/15 天氣太差不能上山</strong>：1/17 是週日，修道院休息，所以改爬山就看不到修道院。先保修道院：1/16 早上直接坐車去。</li>
+<li><strong>1/20 沙姆飛開羅誤點</strong>：先去洞穴教堂。1/21 才回台灣，還有一晚緩衝。</li>
+</ul>
+</details>
+<details class="card" id="s9" data-t="時差、插座、網路">
+<summary>時差、插座、網路</summary>
+<ul>
+<li><strong>時差</strong>：埃及比台灣<strong>慢 6 小時</strong>。台灣晚上 8 點，埃及是下午 2 點。</li>
+<li><strong>插座</strong>：兩支圓腳（C、F 型），220V。帶轉接頭 2 個、延長線 1 條，四個人比較好充電。</li>
+<li><strong>行動電源</strong>：不能託運，要放手提行李。</li>
+<li><strong>放假的日子</strong>：1/7 科普特聖誕節全國放假；星期五很多店下午才開。</li>
+</ul>
+</details>
+<div id="cash"></div>
+
+<h2 id="h31"><svg class="ic h2ic" aria-hidden="true"><use href="#i-lotus"/></svg>每人要帶多少現金</h2>
 <div class="cash-hero">
 <p class="ch-k">每人帶</p>
 <p class="ch-n">1,300<small>美金現鈔</small></p>
@@ -70,8 +204,8 @@
 
 <p class="hint"><b>公費每人準備 300 美金，但一開始只交 120 美金</b>：就是上面落地換好的那份（約 6,000 埃鎊），當場交給管公費的人。其餘 180 美金自己先收著、保持美金，公費快用完才再交。</p>
 
-<details class="card" id="s1" data-t="公費 300 美金裝什麼、什麼時候交">
-<summary>公費 300 美金裝什麼、什麼時候交</summary>
+<details class="card" id="s10" data-t="信封 ③ 公費：300 美金裝什麼、什麼時候交">
+<summary>信封 ③ 公費：300 美金裝什麼、什麼時候交</summary>
 <p>公費由一個人統一管，大家一起的開銷都從這裡出。</p>
 <table class="budget">
 <thead>
@@ -134,7 +268,7 @@
 </tbody>
 </table>
 </details>
-<details class="card" id="s2" data-t="落地開羅換錢步驟">
+<details class="card" id="s11" data-t="落地開羅換錢步驟">
 <summary>落地開羅換錢步驟</summary>
 <p>在機場的 Elourouba Exchange 兌換櫃台，每人拿出 <strong>至少 250 美金</strong> 換成埃鎊（約 12,500 埃鎊），請櫃台多給小鈔，換完馬上分好：</p>
 <ol>
@@ -145,7 +279,7 @@
 </ol>
 <p>公費預留的 180 美金、零用錢第 2 份的 40 美金，先保持美金，要用時再換。</p>
 </details>
-<details class="card" id="s3" data-t="1,300 美金每一筆怎麼分（詳細）">
+<details class="card" id="s12" data-t="1,300 美金每一筆怎麼分（詳細）">
 <summary>1,300 美金每一筆怎麼分（詳細）</summary>
 <table class="budget">
 <thead>
@@ -189,9 +323,9 @@
 </tr>
 </tbody>
 </table>
-<p class="hint">公費每人準備 300 美金（吃飯約 250 美金＋小費 50 美金）：落地先換 120 美金成埃鎊交出去，另外 180 美金自己先收著，不夠才交（詳見上面「公費 300 美金裝什麼、什麼時候交」）。自己的零用錢共約 103 美金（落地簽 33 美金＋換成埃鎊的 70 美金）。下面依信封說明細節。</p>
+<p class="hint">公費每人準備 300 美金（吃飯約 250 美金＋小費 50 美金）：落地先換 120 美金成埃鎊交出去，另外 180 美金自己先收著，不夠才交（詳見上面「信封 ③ 公費」）。自己的零用錢共約 103 美金（落地簽 33 美金＋換成埃鎊的 70 美金）。下面依信封說明細節。</p>
 </details>
-<details class="card" id="s4" data-t="信封 ① 付給導遊、司機、業者：700 美金">
+<details class="card" id="s13" data-t="信封 ① 付給導遊、司機、業者：700 美金">
 <summary>信封 ① 付給導遊、司機、業者：700 美金</summary>
 <p>照付錢的日期排，付完一筆劃掉一筆。盧克索熱氣球 73 美金已經先付了，不用帶。</p>
 <table class="budget">
@@ -231,7 +365,7 @@
 </tbody>
 </table>
 </details>
-<details class="card" id="s5" data-t="信封 ② 西奈半島：3,500 埃鎊（70 美金換）">
+<details class="card" id="s14" data-t="信封 ② 西奈半島：3,500 埃鎊（70 美金換）">
 <summary>信封 ② 西奈半島：3,500 埃鎊（70 美金換）</summary>
 <p>落地開羅換錢時就換好，裝進這個信封、寫上「西奈」，<strong>一路都不要動</strong>，到西奈半島才拿出來用。裡面分兩包：</p>
 <p><strong>A. 西奈山：2,000 埃鎊（在達哈布一定要留著）</strong></p>
@@ -278,7 +412,7 @@
 <li>沒用完的，最後幾天回開羅再花掉。</li>
 </ul>
 </details>
-<details class="card" id="s6" data-t="信封 ④ 自己的零用錢：約 103 美金">
+<details class="card" id="s15" data-t="信封 ④ 自己的零用錢：約 103 美金">
 <summary>信封 ④ 自己的零用錢：約 103 美金</summary>
 <table class="budget">
 <thead>
@@ -303,7 +437,7 @@
 </tbody>
 </table>
 </details>
-<details class="card" id="s7" data-t="信封 ⑤ 紀念品：80 美金">
+<details class="card" id="s16" data-t="信封 ⑤ 紀念品：80 美金">
 <summary>信封 ⑤ 紀念品：80 美金</summary>
 <ul>
 <li>每人先抓 <strong>80 美金</strong>（約 4,000 埃鎊），落地先換 30 美金（約 1,500 埃鎊），夠買幾樣小東西：紙莎草畫、香料、小雕像、棉 T 恤、聖甲蟲之類。</li>
@@ -313,7 +447,7 @@
 </ul>
 </details>
 <p><strong>門票</strong>：每人約 12,780 埃鎊，售票口大多只收卡，各自刷卡付。</p>
-<details class="card" id="s8" data-t="零用錢怎麼估的">
+<details class="card" id="s17" data-t="零用錢怎麼估的">
 <summary>零用錢怎麼估的</summary>
 <p>只算自己要付的小東西；吃飯、一起叫的車和船、小費走公費，門票刷卡，西奈山和西奈交通在信封 ①、②，都不算在這裡。整趟約 17 天，每人：</p>
 <ul>
@@ -328,7 +462,7 @@
 <li>真的剩一點可以帶回台灣當紀念，出入境帶 5,000 埃鎊以內不用申報。</li>
 </ul>
 </details>
-<details class="card" id="s9" data-t="美金和埃鎊怎麼分、帶錢小提醒">
+<details class="card" id="s18" data-t="美金和埃鎊怎麼分、帶錢小提醒">
 <summary>美金和埃鎊怎麼分、帶錢小提醒</summary>
 <p><strong>美金和埃鎊怎麼分</strong></p>
 <ul>
@@ -347,8 +481,8 @@
 </details>
 <div id="arrival"></div>
 
-<h2 id="h21"><svg class="ic h2ic" aria-hidden="true"><use href="#i-lotus"/></svg>落地開羅：入境卡、落地簽、換錢</h2>
-<details class="card" id="s10" data-t="飛機上：填入境卡">
+<h2 id="h32"><svg class="ic h2ic" aria-hidden="true"><use href="#i-lotus"/></svg>落地開羅：入境卡、落地簽、換錢</h2>
+<details class="card" id="s19" data-t="飛機上：填入境卡">
 <summary>飛機上：填入境卡</summary>
 <p>落地前空服員會發入境卡，<strong>隨身準備一支筆</strong>。照下面填，英文大寫：</p>
 <ul>
@@ -372,7 +506,7 @@
 <li>領行李。</li>
 <li><strong>買電話卡（SIM 卡）</strong>：行李轉盤旁、出關前就有 Orange、Vodafone 櫃台。</li>
 </ol>
-<details class="card" id="s11" data-t="電話卡怎麼買">
+<details class="card" id="s20" data-t="電話卡怎麼買">
 <summary>電話卡怎麼買</summary>
 <ul>
 <li><strong>價格（網友參考）</strong>：Orange 42GB 約 495 埃鎊／30 天；Vodafone 39GB 約 870 埃鎊。整趟 17 天，30 天方案就夠。</li>
@@ -384,9 +518,9 @@
 </details>
 <div id="clothes"></div>
 
-<h2 id="h22"><svg class="ic h2ic" aria-hidden="true"><use href="#i-lotus"/></svg>建議攜帶的衣物</h2>
+<h2 id="h33"><svg class="ic h2ic" aria-hidden="true"><use href="#i-lotus"/></svg>建議攜帶的衣物</h2>
 <p>整趟從開羅 20°C 的白天，到白沙漠夜晚 0–5°C、西奈山頂日出零下，溫差很大。<strong>用洋蔥式穿法</strong>，一件件加減；國內段託運只有 23 kg，保暖衣選輕的。</p>
-<details class="card" id="s12" data-t="各地溫度">
+<details class="card" id="s21" data-t="各地溫度">
 <summary>各地溫度</summary>
 <ul>
 <li><strong>開羅・吉薩</strong>：白天約 20°C，早晚 9–13°C，風大沙多</li>
@@ -396,7 +530,7 @@
 <li><strong>西奈山頂</strong>：看日出時約 -1°C 上下，加上風更冷，<strong>整趟最冷</strong></li>
 </ul>
 </details>
-<details class="card" id="s13" data-t="衣物清單（勾選用）">
+<details class="card" id="s22" data-t="衣物清單（勾選用）">
 <summary>衣物清單（勾選用）</summary>
 <p><strong>上身</strong></p>
 <ul>
@@ -434,7 +568,7 @@
 </ul>
 <p>衣服不用帶太多件，中途可以在飯店送洗。</p>
 </details>
-<details class="card" id="s14" data-t="必帶物品清單">
+<details class="card" id="s23" data-t="必帶物品清單">
 <summary>必帶物品清單</summary>
 <p><strong>簽證</strong>：到開羅機場辦落地簽，不要辦電子簽（電子簽常常出狀況）。落地簽用美金現金買，信用卡也帶著備用。</p>
 <p><strong>防曬、防風沙</strong></p>
@@ -455,13 +589,19 @@
 </ul>
 <p><strong>其他</strong></p>
 <ul>
+<li>☐ 頭燈：沙漠營地、夜爬西奈山，手要空出來</li>
+<li>☐ 轉接頭（C／F 型兩圓腳）2 個、延長線</li>
+<li>☐ 行動電源（放手提行李）</li>
+<li>☐ 常備藥：見「生病和常備藥」</li>
+<li>☐ 護照影本、證件照 2 張</li>
+<li>☐ 防水袋：達哈布、坐船</li>
 <li>☐ 濕紙巾：多帶一些，沙漠過夜沒地方洗手</li>
 <li>☐ 泡麵</li>
 <li>☐ 吹風機：埃及電壓 220V、插座是兩圓孔（C／F 型），台灣的 110V 吹風機不能直接插，要帶 110–240V 雙電壓的</li>
 <li>☐ 拋棄式室內拖鞋：飯店幾乎都不附</li>
 </ul>
 </details>
-<details class="card" id="s15" data-t="網友出發前提醒">
+<details class="card" id="s24" data-t="網友出發前提醒">
 <summary>網友出發前提醒</summary>
 <ul>
 <li><strong>小費用埃鎊小鈔</strong>：網友常說帶 1 美金紙鈔給小費，我們的小費都從公費出、用埃鎊給，不用另外準備。</li>
@@ -474,7 +614,7 @@
 <li><strong>穿好走、防滑的鞋</strong>：很多景點是不平的石子路，或一半是塵土。</li>
 </ul>
 </details>
-<details class="card" id="s16" data-t="看景點當天要帶">
+<details class="card" id="s25" data-t="看景點當天要帶">
 <summary>看景點當天要帶</summary>
 <ul>
 <li>帶信用卡（售票）、埃鎊小鈔（小費、廁所、停車）、護照。</li>
@@ -482,9 +622,9 @@
 <li>教堂要遮肩、膝，帶一條大圍巾最方便。</li>
 </ul>
 </details>
-<h2 id="h23"><svg class="ic h2ic" aria-hidden="true"><use href="#i-lotus"/></svg>小費</h2>
+<h2 id="h34"><svg class="ic h2ic" aria-hidden="true"><use href="#i-lotus"/></svg>小費</h2>
 <p><strong>我們的小費都從公費錢包出</strong>，不用每個人各自掏錢。開羅導遊和南部包車司機的小費已經含在費用裡。</p>
-<details class="card" id="s17" data-t="小費行情">
+<details class="card" id="s26" data-t="小費行情">
 <summary>小費行情</summary>
 <ul>
 <li><strong>計程車</strong>：車資湊整數就好，不強制</li>
@@ -500,9 +640,9 @@
 </ul>
 <p>準備大量 5、10、20 埃鎊的小鈔，多數小費都用得到。觀光區的人對外國遊客會期待多一點；沒幫忙卻硬要小費的，可以禮貌拒絕。</p>
 </details>
-<details class="card" id="s18" data-t="專欄：守墓人小費">
+<details class="card" id="s27" data-t="專欄：守墓人小費">
 <summary>專欄：守墓人小費</summary>
-<p>你們行程表的筆記已經寫到：一進墓就有人熱心開燈、介紹，然後要小費，給了 5、10 埃鎊 還嫌 small money。應對方式：</p>
+<p>一進墓常有人熱心開燈、介紹，然後要小費，給了 5、10 埃鎊還說太少。應對方式：</p>
 <ul>
 <li>進墓前就先說「No guide, thank you」，不接過他們的手電筒、不讓他們拿手機幫拍。</li>
 <li>自己帶手電筒或用手機燈。</li>
@@ -510,8 +650,8 @@
 <li>小鈔分開放口袋，不要在他們面前拿出整疊錢。</li>
 </ul>
 </details>
-<h2 id="h24"><svg class="ic h2ic" aria-hidden="true"><use href="#i-lotus"/></svg>宗教與文化</h2>
-<details class="card" id="s19" data-t="宗教與文化">
+<h2 id="h35"><svg class="ic h2ic" aria-hidden="true"><use href="#i-lotus"/></svg>宗教與文化</h2>
+<details class="card" id="s28" data-t="宗教與文化">
 <summary>宗教與文化</summary>
 <ul>
 <li>約九成埃及人信伊斯蘭教（以遜尼派為主），另有約一成科普特基督徒（1/20 的洞穴教堂、懸空教堂就是科普特教會）。</li>
