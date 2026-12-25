@@ -251,6 +251,7 @@
   function reveal() {
     var id = decodeURIComponent(location.hash.slice(1));
     if (!id) return;
+    if (document.body.dataset.page === 'd0112' && !document.getElementById(id) && /^(t[a-m]|k)/.test(id)) { location.replace('valley.html#' + id); return; }
     var el = document.getElementById(id);
     if (!el) return;
     if (el.tagName === 'DETAILS') el.open = true;
@@ -362,7 +363,7 @@
 
 // ---------- "收起" button at the bottom of every open card, so long cards can be closed without scrolling back up
 (function () {
-  document.querySelectorAll('details.card').forEach(function (d) {
+  document.querySelectorAll('details.card,details.kvsub').forEach(function (d) {
     var b = document.createElement('button');
     b.type = 'button'; b.className = 'card-close'; b.textContent = '收起 ▲';
     b.addEventListener('click', function () {

@@ -125,6 +125,16 @@ def index_page(pid, label, page_html):
     main = m.group(1)
     main = re.sub(r'<details class="credits">.*?</details>', '', main, flags=re.S)
     main = re.sub(r'<nav class="pager">.*?</nav>', '', main, flags=re.S)
+    # 卡片裡面的小收合區改成一般區塊，搜尋才讀得到整張卡片
+    out, stack, pos = [], [], 0
+    for t in re.finditer(r'<details\b[^>]*>|</details>', main):
+        out.append(main[pos:t.start()]); pos = t.end()
+        if t.group(0) == '</details>':
+            out.append('</div>' if stack and stack.pop() else '</details>')
+        else:
+            inner = bool(re.search(r'class="(kvsub|kvgrp)"', t.group(0))); stack.append(inner)
+            out.append('<div>' if inner else t.group(0))
+    main = ''.join(out) + main[pos:]
     entries = []
     pat = re.compile(r'<(details|article)\b[^>]*\bid="([^"]+)"[^>]*\bdata-t="([^"]*)"[^>]*>(.*?)</\1>', re.S)
     for mm in pat.finditer(main):
