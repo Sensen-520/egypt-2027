@@ -12,6 +12,7 @@
 </head><body data-page="timeline">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="i-pyr" viewBox="0 0 24 24"><path d="M12 3 22 20H2Z"/><path d="M12 3l3.5 17"/><path d="M5.5 14h13M8.5 9h7"/></symbol>
+<symbol id="i-crown" viewBox="0 0 24 24"><path d="M3 8l4.5 4L12 4l4.5 8L21 8l-2 11H5Z"/><path d="M5.5 16h13"/></symbol>
 <symbol id="i-ankh" viewBox="0 0 24 24"><path d="M12 11.5C9.6 10.3 8 8.6 8 6.3 8 4 9.7 2 12 2s4 2 4 4.3c0 2.3-1.6 4-4 5.2Z"/><path d="M12 11.5V22M6 13h12"/></symbol>
 <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 10.5C5 7 8.6 5.5 12 5.5S19 7 22 10.5c-3 2.6-6.6 4-10 4s-7-1.4-10-4Z"/><circle cx="12" cy="10" r="2.6"/><path d="M3.5 6.5C6.3 4.4 9 3.6 12 3.6s5.9.8 8.5 2.9"/><path d="M10.2 14.3v3.6c0 1.7-1.3 2.7-2.8 2.4"/><path d="M14.2 14l4.3 6.2c.4.6 1.4.4 1.5-.3"/></symbol>
 <symbol id="i-scarab" viewBox="0 0 24 24"><circle cx="12" cy="3.6" r="1.8"/><path d="M12 7c-2.9 0-4.8 2.6-4.8 6.6S9.2 21 12 21s4.8-3.4 4.8-7.4S14.9 7 12 7Z"/><path d="M12 10.5V21M7.4 11 3.5 9M16.6 11l3.9-2M7.2 15l-3.8.8M16.8 15l3.8.8M8.4 18.8l-2.8 2.4M15.6 18.8l2.8 2.4"/></symbol>
@@ -43,7 +44,7 @@
 <header class="bar"><a class="home" href="index.html#from-timeline" aria-label="回首頁"><svg class="ic" aria-hidden="true"><use href="#i-pyr"/></svg><span>首頁</span></a><span class="bar-t">古埃及年表</span>
 <button class="search-btn" aria-label="搜尋" onclick="openSearch()"><svg class="ic" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
 <button class="menu-btn" aria-label="所有頁面" onclick="document.body.classList.toggle('drawer-open')"><i></i><i></i><i></i></button></header>
-<nav class="drawer" onclick="if(event.target.closest('a')||event.target===this)document.body.classList.remove('drawer-open')"><div class="drawer-in"><p class="drawer-h"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg> 跳到…</p><a href="index.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-pyr"/></svg><span>首頁</span></a><a href="flights.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg><span>機票與航班</span></a><a href="weather.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-noon"/></svg><span>天氣</span></a><a href="d0104.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/4 出發</span></a><a href="d0105.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/5 薩卡拉・達舒爾</span></a><a href="d0106.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/6 吉薩</span></a><a href="d0107.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/7–1/8 黑白沙漠</span></a><a href="d0109.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/9 大埃及博物館</span></a><a href="d0110.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/10 阿布辛貝・菲萊</span></a><a href="d0111.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/11 卡納克神廟</span></a><a href="d0112.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/12 西岸・盧克索神廟</span></a><a href="d0113.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/13 丹德拉・洪加達</span></a><a href="d0114.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/14 飛沙姆・達哈布</span></a><a href="d0115.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/15–1/16 西奈山・修道院</span></a><a href="d0118.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/17–1/19 潛水 AOW・沙姆</span></a><a href="d0120.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/20 科普特開羅・洞穴教堂</span></a><a href="d0121.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/21 回台灣</span></a><a href="hotels.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-bed"/></svg><span>住宿</span></a><a href="budget.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-coin"/></svg><span>旅費預估</span></a><a href="tips.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span>實用提醒</span></a><a href="souvenirs.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg><span>紀念品採購指南</span></a><a href="food.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-fork"/></svg><span>餐廳推薦</span></a><a href="arabic.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>阿拉伯語</span></a><a href="hiero.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg><span>聖書體速成</span></a><a href="symbols.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>古埃及符號</span></a><a href="gods.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span>埃及眾神</span></a><a href="timeline.html" class="on"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span>古埃及年表</span></a></div></nav>
+<nav class="drawer" onclick="if(event.target.closest('a')||event.target===this)document.body.classList.remove('drawer-open')"><div class="drawer-in"><p class="drawer-h"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg> 跳到…</p><a href="index.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-pyr"/></svg><span>首頁</span></a><a href="flights.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg><span>機票與航班</span></a><a href="weather.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-noon"/></svg><span>天氣</span></a><a href="d0104.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/4 出發</span></a><a href="d0105.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/5 薩卡拉・達舒爾</span></a><a href="d0106.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/6 吉薩</span></a><a href="d0107.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/7–1/8 黑白沙漠</span></a><a href="d0109.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/9 大埃及博物館</span></a><a href="d0110.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/10 阿布辛貝・菲萊</span></a><a href="d0111.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/11 卡納克神廟</span></a><a href="d0112.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/12 西岸・盧克索神廟</span></a><a href="d0113.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/13 丹德拉・洪加達</span></a><a href="d0114.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/14 飛沙姆・達哈布</span></a><a href="d0115.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/15–1/16 西奈山・修道院</span></a><a href="d0118.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/17–1/19 潛水 AOW・沙姆</span></a><a href="d0120.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/20 科普特開羅・洞穴教堂</span></a><a href="d0121.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>1/21 回台灣</span></a><a href="hotels.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-bed"/></svg><span>住宿</span></a><a href="budget.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-coin"/></svg><span>旅費預估</span></a><a href="tips.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span>實用提醒</span></a><a href="souvenirs.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg><span>紀念品採購指南</span></a><a href="food.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-fork"/></svg><span>餐廳推薦</span></a><a href="arabic.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>阿拉伯語</span></a><a href="hiero.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg><span>聖書體速成</span></a><a href="symbols.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-ankh"/></svg><span>古埃及符號</span></a><a href="gods.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span>埃及眾神</span></a><a href="timeline.html" class="on"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span>古埃及年表</span></a><a href="people.html" class=""><svg class="ic" aria-hidden="true"><use href="#i-crown"/></svg><span>這趟會遇到的人</span></a></div></nav>
 <div class="hero plain"><div class="hero-in"><p class="kicker"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg>GUIDE</p><h1>古埃及年表</h1></div></div><main class="wrap"><article class="content"><p>古埃及歷史長達三千年。我們這趟看的東西橫跨好幾個時代：金字塔比卡納克神廟早了一千多年，菲萊、丹德拉又是在那之後一千年才蓋的。先知道每個景點落在哪個時代，看的時候比較不會亂。</p>
 <table class="budget ftab"><thead><tr><th>時代</th><th>年代</th><th>我們去哪</th></tr></thead><tbody>
 <tr><td><b>古王國</b><br>金字塔</td><td>約前 2700–前 2200 年</td><td>1/5 薩卡拉、達舒爾<br>1/6 吉薩</td></tr>
@@ -65,7 +66,7 @@
 <p>上下埃及統一後的第一個盛世，首都在孟菲斯。法老把國力都花在蓋自己的金字塔，從階梯狀一路試到平滑的角錐，最後在吉薩蓋出最大的那座。</p>
 <p><strong>重要法老</strong></p>
 <ul>
-<li><strong>左塞爾</strong>（約前 2667–前 2648 年）：建築師伊姆霍特普替他蓋了第一座金字塔，階梯狀。</li>
+<li><strong>左塞爾</strong>（約前 2667–前 2648 年）：建築師印何闐替他蓋了第一座金字塔，階梯狀。</li>
 <li><strong>斯尼夫魯</strong>（約前 2613–前 2589 年）：胡夫的爸爸，一路試錯，蓋出彎曲金字塔和第一座平滑的紅色金字塔。</li>
 <li><strong>胡夫、卡夫拉、孟卡拉</strong>（約前 2589–前 2503 年）：祖孫三代，吉薩三座大金字塔；獅身人面像是卡夫拉的。</li>
 <li><strong>烏納斯、提提</strong>（約前 2375–前 2323 年）：金字塔變小了，但墓室牆上開始刻「金字塔文」。</li>
@@ -89,7 +90,7 @@
 </ul>
 <p><strong>重要法老</strong></p>
 <ul>
-<li><strong>曼圖霍特普二世</strong>（約前 2055 年）：從底比斯出兵，重新統一埃及。</li>
+<li><strong>孟圖霍特普二世</strong>（約前 2055 年）：從底比斯出兵，重新統一埃及。</li>
 <li><strong>辛努塞爾特一世</strong>（約前 1971 年）：在卡納克蓋了第一座阿蒙神廟。</li>
 <li><strong>辛努塞爾特三世</strong>（約前 1870 年）：削弱州長、征服努比亞；他的雕像表情很疲憊、很人性，跟古王國的完美臉很不一樣。</li>
 <li><strong>阿蒙涅姆赫特三世</strong>（約前 1831 年）：中王國的盛世，在達舒爾蓋了「黑色金字塔」。</li>
@@ -99,7 +100,7 @@
 <li><a href="d0105.html">1/5 達舒爾</a>：在彎曲金字塔附近往東邊看，遠處那座塌掉的黑色土堆，就是阿蒙涅姆赫特三世的黑色金字塔。</li>
 <li><a href="d0109.html">1/9 大埃及博物館</a>：中王國的法老雕像，可以比較一下臉部表情。</li>
 <li><a href="d0111.html">1/11 卡納克</a>：露天博物館裡辛努塞爾特一世的白色禮拜堂，是卡納克現存最古老的完整建築之一。</li>
-<li><a href="d0112.html">1/12 哈特謝普蘇特神殿</a>：神殿左邊（南邊）那片低矮的遺址，是曼圖霍特普二世的葬祭殿，哈特謝普蘇特就是模仿它蓋自己的神殿。</li>
+<li><a href="d0112.html">1/12 哈特謝普蘇特神殿</a>：神殿左邊（南邊）那片低矮的遺址，是孟圖霍特普二世的葬祭殿，哈特謝普蘇特就是模仿它蓋自己的神殿。</li>
 </ul>
 </details>
 <details class="card" id="s3" data-t="第二中間期：西克索人入侵（約前 1650–前 1550 年）">
@@ -124,7 +125,7 @@
 <p><strong>我們會看到</strong></p>
 <ul>
 <li><a href="d0109.html">1/9 大埃及博物館</a>：拉美西斯二世巨像、圖坦卡門的寶物</li>
-<li><a href="d0110.html">1/10 阿布辛貝</a>：拉美西斯二世和王后妮菲塔莉的神殿</li>
+<li><a href="d0110.html">1/10 阿布辛貝</a>：拉美西斯二世和王后奈菲爾塔利的神殿</li>
 <li><a href="d0111.html">1/11 卡納克神廟</a>：圖特摩斯三世的節慶大廳、哈特謝普蘇特的方尖碑、塞提一世和拉美西斯二世的列柱大廳</li>
 <li><a href="d0112.html">1/12 盧克索</a>：帝王谷（拉美西斯三世墓等）、哈特謝普蘇特神殿、曼農巨像、盧克索神廟</li>
 </ul>
@@ -144,7 +145,7 @@
 </ul>
 <p><strong>我們會看到</strong></p>
 <ul>
-<li><a href="d0110.html">1/10 菲萊神廟</a>：獻給伊西斯女神，主體是托勒密時期蓋的</li>
+<li><a href="d0110.html">1/10 菲萊神廟</a>：獻給伊西絲女神，主體是托勒密時期蓋的</li>
 <li><a href="d0113.html">1/13 丹德拉神廟</a>：獻給哈托爾女神，保存最完整的神廟之一</li>
 </ul>
 </details>
@@ -176,7 +177,7 @@
 <ol>
 <li><strong>統一</strong>（約前 3100 年）：上埃及（南邊、尼羅河谷）和下埃及（北邊、三角洲）合成一個國家，法老戴的紅白雙冠就是這個意思。</li>
 <li><strong>古王國 → 第一中間期</strong>：法老把國力花在金字塔上，地方州長越來越強；末年又碰上尼羅河連年水量不足、鬧饑荒，中央政府垮掉，各地各自為政。</li>
-<li><strong>第一中間期 → 中王國</strong>：底比斯的曼圖霍特普二世打贏北方，重新統一。</li>
+<li><strong>第一中間期 → 中王國</strong>：底比斯的孟圖霍特普二世打贏北方，重新統一。</li>
 <li><strong>中王國 → 第二中間期</strong>：王位交替不穩、國力變弱，西克索人趁機佔了北部。</li>
 <li><strong>第二中間期 → 新王國</strong>：底比斯的雅赫摩斯一世用戰車把西克索人趕走。從此埃及不只要守，還主動出擊，變成帝國；底比斯的阿蒙神也變成國家最重要的神，卡納克越蓋越大。</li>
 <li><strong>新王國 → 衰落期</strong>：拉美西斯家族後期國力下滑，北邊的國王和底比斯的阿蒙祭司各管一半；之後利比亞人、努比亞人、亞述人、波斯人輪流統治，偶爾有本地法老短暫復興。</li>
@@ -186,6 +187,7 @@
 </ol>
 </details>
 <h2 id="h13"><svg class="ic h2ic" aria-hidden="true"><use href="#i-lotus"/></svg>法老速查表</h2>
+<p>想知道每個人的故事，看<a href="people.html">這趟會遇到的人</a>。</p>
 <details class="card" id="s10" data-t="這趟會遇到的法老和統治者">
 <summary>這趟會遇到的法老和統治者</summary>
 <table class="budget ftab">
@@ -228,7 +230,7 @@
 <td>1/5 薩卡拉</td>
 </tr>
 <tr>
-<td><b>曼圖霍特普二世</b><br>中王國統一</td>
+<td><b>孟圖霍特普二世</b><br>中王國統一</td>
 <td>約前 2055 年</td>
 <td>1/12 西岸神殿旁的遺址</td>
 </tr>
@@ -275,7 +277,7 @@
 </tbody>
 </table>
 <p class="hint">年代是在位開始的年份，都是大約的數字，不同書會差幾十年。</p>
-</details></article><div class="div"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg></div><nav class="pager"><a href="gods.html" class="prev"><small>上一頁</small>埃及眾神</a><a href="index.html" class="next"><small>回到</small>首頁</a></nav></main>
+</details></article><div class="div"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg></div><nav class="pager"><a href="gods.html" class="prev"><small>上一頁</small>埃及眾神</a><a href="people.html" class="next"><small>下一頁</small>這趟會遇到的人</a></nav></main>
 <div id="srch" class="srch" hidden><div class="srch-in"><div class="srch-bar"><svg class="ic" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="srch-q" type="search" placeholder="搜尋：例如 小費、聖甲蟲、廁所、駱駝" autocomplete="off" enterkeyhint="search"><button class="srch-x" onclick="closeSearch()" aria-label="關閉">取消</button></div><div id="srch-r" class="srch-r"></div></div></div>
 <div id="lb" class="lb" hidden><button class="lb-x" aria-label="關閉">✕</button><button class="lb-p" aria-label="上一張">‹</button><button class="lb-n" aria-label="下一張">›</button><figure><img alt=""><figcaption></figcaption></figure></div>
 <button class="backbtn" type="button" aria-label="回上一頁" onclick="if(history.length>1&&document.referrer.indexOf(location.host)>-1)history.back();else location.href='index.html'"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span>上一頁</span></button>
