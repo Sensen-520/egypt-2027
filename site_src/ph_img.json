@@ -19,15 +19,10 @@
 "credit": "Dennis G. Jarvis／CC BY-SA 2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Rameses_II%2C_eight_Osiris_pillars.jpg"
 },
-"kad": {
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_74-76_HDR.jpg/1280px-Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_74-76_HDR.jpg",
-"credit": "Diego Delso／CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_74-76_HDR.jpg"
-},
 "sanct": {
-"src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Abu_Simbel_temple%2C_four_statues_of_divinities_in_sanctuary.jpg",
-"credit": "UNESCO／CC BY-SA 3.0 IGO",
-"page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_temple%2C_four_statues_of_divinities_in_sanctuary.jpg"
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Heiligtum_05.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Heiligtum_05.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Heiligtum_05.jpg"
 },
 "small": {
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Templo_de_Nefertari%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_153.jpg/1280px-Templo_de_Nefertari%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_153.jpg",
@@ -2533,5 +2528,310 @@
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Wall_carving_in_Luxor_Temple%2C_the_birth_room_of_Wellcome_M0003363.jpg/1280px-Wall_carving_in_Luxor_Temple%2C_the_birth_room_of_Wellcome_M0003363.jpg",
 "credit": "Wellcome Images／CC BY 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Wall_carving_in_Luxor_Temple%2C_the_birth_room_of_Wellcome_M0003363.jpg"
+},
+"a_fallen": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_04.jpg/1280px-Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_04.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_04.jpg"
+},
+"a_nef": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Nefertari_01.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Nefertari_01.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Nefertari_01.jpg"
+},
+"a_prs": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Abu_Simbel_0230.JPG/1280px-Abu_Simbel_0230.JPG",
+"credit": "Hedwig Storch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_0230.JPG"
+},
+"a_stela": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Heiratsstele_02.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Heiratsstele_02.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Heiratsstele_02.jpg"
+},
+"a_chn": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Gro%C3%9Fer_Tempel_Kapelle_Re-Harachte_02.jpg/1280px-Gro%C3%9Fer_Tempel_Kapelle_Re-Harachte_02.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_Kapelle_Re-Harachte_02.jpg"
+},
+"a_chs": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Kapelle_Thot_01.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Kapelle_Thot_01.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Kapelle_Thot_01.jpg"
+},
+"a_asia": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Eingangsbereich_03.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Eingangsbereich_03.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Eingangsbereich_03.jpg"
+},
+"a_graf": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Egypt-10C-038_%282216684851%29.jpg/1280px-Egypt-10C-038_%282216684851%29.jpg",
+"credit": "Dennis G. Jarvis／CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Egypt-10C-038_%282216684851%29.jpg"
+},
+"a_white": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_29.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_29.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_29.jpg"
+},
+"a_double": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_40.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_40.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_40.jpg"
+},
+"a_ceil": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_47-49_HDR.jpg/1280px-Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_47-49_HDR.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_47-49_HDR.jpg"
+},
+"a_store": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_95.jpg/1280px-Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_95.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_95.jpg"
+},
+"a_cutdoor": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_28.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_28.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_28.jpg"
+},
+"k_king": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_34.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_34.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_34.jpg"
+},
+"k_camp": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_45.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_45.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_45.jpg"
+},
+"k_march": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_40.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_40.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_40.jpg"
+},
+"k_throne": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_54.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_54.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_54.jpg"
+},
+"k_spy": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_72.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_72.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_72.jpg"
+},
+"k_guard": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_68.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_68.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_68.jpg"
+},
+"k_clash": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_20.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_20.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_20.jpg"
+},
+"k_town": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_32.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_32.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Nordwand_32.jpg"
+},
+"w_fort": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_06.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_06.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_06.jpg"
+},
+"w_herd": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_07.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_07.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_07.jpg"
+},
+"w_bow": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_09.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_09.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_09.jpg"
+},
+"w_sons": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_14.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_14.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_14.jpg"
+},
+"w_lion": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_74-76_HDR.jpg/1280px-Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_74-76_HDR.jpg",
+"credit": "Diego Delso／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_74-76_HDR.jpg"
+},
+"w_nub": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_30.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_30.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_S%C3%BCdwand_30.jpg"
+},
+"e_amun": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Ostwand_01.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Ostwand_01.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Ostwand_01.jpg"
+},
+"e_ra": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Ostwand_35.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Ostwand_35.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Ostwand_35.jpg"
+},
+"e_prin": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Ostwand_28.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Ostwand_28.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Ostwand_28.jpg"
+},
+"e_dau": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Ostwand_58.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Ostwand_58.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Ostwand_58.jpg"
+},
+"b_nub": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Westwand_01.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Westwand_01.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Westwand_01.jpg"
+},
+"b_asia": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Westwand_05.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Westwand_05.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Gro%C3%9Fe_Pfeilerhalle_Westwand_05.jpg"
+},
+"b_draw": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Presenta_quelli_schiavi_ad_Amon-r%C3%AA_%28Amon%29%2C_Phr%C3%AA_%28Khonsu%29_e_Mut%2C_triplice_deit%C3%A0_dello_Speco_%28NYPL_b14291206-425639%29.tiff/lossy-page1-1280px-Presenta_quelli_schiavi_ad_Amon-r%C3%AA_%28Amon%29%2C_Phr%C3%AA_%28Khonsu%29_e_Mut%2C_triplice_deit%C3%A0_dello_Speco_%28NYPL_b14291206-425639%29.tiff.jpg",
+"credit": "羅塞里尼 19 世紀臨摹，紐約公共圖書館／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Presenta_quelli_schiavi_ad_Amon-r%C3%AA_%28Amon%29%2C_Phr%C3%AA_%28Khonsu%29_e_Mut%2C_triplice_deit%C3%A0_dello_Speco_%28NYPL_b14291206-425639%29.tiff"
+},
+"p_bark": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Kleine_Pfeilerhalle_19.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Kleine_Pfeilerhalle_19.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Kleine_Pfeilerhalle_19.jpg"
+},
+"p_queen": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Kleine_Pfeilerhalle_22.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Kleine_Pfeilerhalle_22.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Kleine_Pfeilerhalle_22.jpg"
+},
+"p_hug": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Kleine_Pfeilerhalle_12.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Kleine_Pfeilerhalle_12.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Kleine_Pfeilerhalle_12.jpg"
+},
+"p_god": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Kleine_Pfeilerhalle_41.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Kleine_Pfeilerhalle_41.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Kleine_Pfeilerhalle_41.jpg"
+},
+"p_vest": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Vorraum_13.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Vorraum_13.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Vorraum_13.jpg"
+},
+"a_sbark": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Heiligtum_18.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Heiligtum_18.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Heiligtum_18.jpg"
+},
+"n_kids": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Kleiner_Tempel_%28Abu_Simbel%29_06a.jpg/1280px-Kleiner_Tempel_%28Abu_Simbel%29_06a.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kleiner_Tempel_%28Abu_Simbel%29_06a.jpg"
+},
+"n_hall": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_01.jpg/1280px-Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_01.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_01.jpg"
+},
+"n_face": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_16.jpg/1280px-Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_16.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_16.jpg"
+},
+"n_smite": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_39.jpg/1280px-Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_39.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_39.jpg"
+},
+"n_seth": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Temple_of_Hathor_and_Nefertari%2C_Abu_Simbel%2C_AG%2C_EGY_%2848016749333%29.jpg/1280px-Temple_of_Hathor_and_Nefertari%2C_Abu_Simbel%2C_AG%2C_EGY_%2848016749333%29.jpg",
+"credit": "Warren LeMay／CC0",
+"page": "https://commons.wikimedia.org/wiki/File:Temple_of_Hathor_and_Nefertari%2C_Abu_Simbel%2C_AG%2C_EGY_%2848016749333%29.jpg"
+},
+"n_anuk": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_32.jpg/1280px-Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_32.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_32.jpg"
+},
+"n_mut": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_21.jpg/1280px-Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_21.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_21.jpg"
+},
+"n_hat": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_20.jpg/1280px-Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_20.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_20.jpg"
+},
+"n_nef": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_47.jpg/1280px-Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_47.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kleiner_Tempel_%28Abu_Simbel%29_Pfeilerhalle_47.jpg"
+},
+"n_cowq": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Kleiner_Tempel_%28Abu_Simbel%29_Vorraum_06.jpg/1280px-Kleiner_Tempel_%28Abu_Simbel%29_Vorraum_06.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kleiner_Tempel_%28Abu_Simbel%29_Vorraum_06.jpg"
+},
+"n_cowk": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Kleiner_Tempel_%28Abu_Simbel%29_Vorraum_10.jpg/1280px-Kleiner_Tempel_%28Abu_Simbel%29_Vorraum_10.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kleiner_Tempel_%28Abu_Simbel%29_Vorraum_10.jpg"
+},
+"n_inc": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Kleiner_Tempel_%28Abu_Simbel%29_Heiligtum_06.jpg/1280px-Kleiner_Tempel_%28Abu_Simbel%29_Heiligtum_06.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kleiner_Tempel_%28Abu_Simbel%29_Heiligtum_06.jpg"
+},
+"a_steles": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Abu_Simbel_Felsstelen_01.jpg/1280px-Abu_Simbel_Felsstelen_01.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_Felsstelen_01.jpg"
+},
+"a_dbl": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Abu_Simbel_Doppelstele_Ramses_II._01.jpg/1280px-Abu_Simbel_Doppelstele_Ramses_II._01.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_Doppelstele_Ramses_II._01.jpg"
+},
+"r_model": {
+"src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Abu_Simbel_relocation_by_Zureks.jpg",
+"credit": "Zureks／CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_relocation_by_Zureks.jpg"
+},
+"r_face": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Abusimbel.jpg/1280px-Abusimbel.jpg",
+"credit": "Per-Olow Anderson／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Abusimbel.jpg"
+},
+"r_seam": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Abu_Simbel_temple_guard_face_angle_view.jpg/1280px-Abu_Simbel_temple_guard_face_angle_view.jpg",
+"credit": "Mmelouk／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_temple_guard_face_angle_view.jpg"
+},
+"r_seam2": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Eingangsbereich_08.jpg/1280px-Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Eingangsbereich_08.jpg",
+"credit": "Olaf Tausch／CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_%28Abu_Simbel%29_Eingangsbereich_08.jpg"
+},
+"a_pano": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Abu_Simbel_temples%2C_panoramic_view_%281%29.jpg/1280px-Abu_Simbel_temples%2C_panoramic_view_%281%29.jpg",
+"credit": "Fanny Schertzer／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_temples%2C_panoramic_view_%281%29.jpg"
+},
+"a_greek": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Griechische%2C_Phoenicische_und_Karische_%28-%29_Inschriften_aus_Abusimbel_%28Ab%C3%BB_Sunbul%29._Gr._513-530%3B_Phoenic._2-6%3B_Kar._%28-%29_1-3_%28NYPL_b14291191-44327%29.jpg/1280px-Griechische%2C_Phoenicische_und_Karische_%28-%29_Inschriften_aus_Abusimbel_%28Ab%C3%BB_Sunbul%29._Gr._513-530%3B_Phoenic._2-6%3B_Kar._%28-%29_1-3_%28NYPL_b14291191-44327%29.jpg",
+"credit": "萊普修斯 19 世紀臨摹，紐約公共圖書館／公有領域",
+"page": "https://commons.wikimedia.org/wiki/File:Griechische%2C_Phoenicische_und_Karische_%28-%29_Inschriften_aus_Abusimbel_%28Ab%C3%BB_Sunbul%29._Gr._513-530%3B_Phoenic._2-6%3B_Kar._%28-%29_1-3_%28NYPL_b14291191-44327%29.jpg"
+},
+"w_all": {
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2N9A6519-Pano.jpg/1280px-2N9A6519-Pano.jpg",
+"credit": "Dwkrider1／CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:2N9A6519-Pano.jpg"
 }
 }
