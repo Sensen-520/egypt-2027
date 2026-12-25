@@ -7,7 +7,7 @@ from PIL import Image
 
 SRC = os.environ.get('TABS_DIR', '/mnt/user-data/outputs/tabs')
 LOCAL_IMG = '/mnt/user-data/uploads/埃及/.tmp_claude'
-OUT = '/home/claude/site'
+OUT = os.environ.get('OUT_DIR', '/home/claude/site')
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
@@ -319,11 +319,13 @@ def convert(md, pid):
         return ''
     md = re.sub(r'\{\{gal:([^}]+)\}\}', galph, md)
     PHI = json.load(open(f'{HERE}/ph_img.json', encoding='utf-8'))
+    PHR = json.load(open(f'{HERE}/ph_ratio.json', encoding='utf-8'))
     def phf(m):
         k, cap = m.group(1), m.group(2)
         p = PHI[k]
         PH_USED.add(p['src'])
-        return ('\n<figure class="wide ph"><img loading="lazy" src="' + p['src'] + '" alt="' + html.escape(cap) + '" data-credit="' + html.escape(p['credit'])
+        r = PHR.get(p['page'])  # 先留好照片的位置，載入時版面才不會跳
+        return ('\n<figure class="wide ph"><img loading="lazy"' + (f' style="aspect-ratio:auto {r}"' if r else '') + ' src="' + p['src'] + '" alt="' + html.escape(cap) + '" data-credit="' + html.escape(p['credit'])
                 + '" data-page="' + p['page'] + '"><figcaption>' + html.escape(cap) + '<span class="cr">照片：<a href="' + p['page'] + '" target="_blank" rel="noopener">'
                 + html.escape(p['credit']) + '</a></span></figcaption></figure>\n')
     md = re.sub(r'\{\{ph:([\w]+)\|([^}]+)\}\}', phf, md)

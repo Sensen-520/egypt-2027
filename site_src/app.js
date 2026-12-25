@@ -263,6 +263,15 @@
       var tgt = (el.tagName === 'SPAN' && !el.textContent.trim() && el.parentElement) ? el.parentElement : el;
       var y = tgt.getBoundingClientRect().top + window.scrollY - off;
       window.scrollTo({ top: y, behavior: 'smooth' });
+      // 上面的圖載入後位置可能會跑掉，再對準一次；自己滑動過就不動
+      var moved = false, stop = function () { moved = true; };
+      ['wheel', 'touchstart', 'keydown'].forEach(function (n) { window.addEventListener(n, stop, { once: true, passive: true }); });
+      [900, 1800, 3000].forEach(function (ms) {
+        setTimeout(function () {
+          var d = tgt.getBoundingClientRect().top - off;
+          if (!moved && Math.abs(d) > 24) window.scrollTo({ top: d + window.scrollY, behavior: 'smooth' });
+        }, ms);
+      });
       tgt.classList.add('flash');
       setTimeout(function () { tgt.classList.remove('flash'); }, 2200);
     }, 60);
