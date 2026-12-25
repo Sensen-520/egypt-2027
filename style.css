@@ -808,3 +808,23 @@ details.card h4{font-family:var(--serif,'Noto Serif TC',serif);font-size:1.06em;
 .content table.kvtb{table-layout:fixed}
 details.card table.kvtb td,details.card table.kvtb th{padding:7px 5px;font-size:13px;line-height:1.45;overflow-wrap:anywhere}
 table.kvtb th:first-child,table.kvtb td:first-child{width:19%}
+
+/* 帝王谷導覽 */
+.kvhl{display:grid;gap:10px;margin:12px 0 18px}
+.hlr{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:center;text-decoration:none!important;color:inherit!important;border:1px solid var(--line2);border-radius:12px;overflow:hidden;background:rgba(255,255,255,.03)}
+.hlr img{width:118px;height:92px;object-fit:cover;display:block;margin:0;border-radius:0}
+.hlr span{padding:10px 12px 10px 0;font-size:14.5px;line-height:1.55}
+.hlr b{display:block;color:var(--gold2);font:700 16px/1.4 var(--serif);margin-bottom:2px}
+@media (min-width:760px){.kvhl{grid-template-columns:repeat(3,1fr)}.hlr{grid-template-columns:1fr;align-items:start;gap:0}.hlr img{width:100%;height:150px}.hlr span{padding:10px 12px 14px}}
+details.kvsub{border:1px solid var(--line2);border-radius:12px;margin-top:10px;margin-bottom:10px;background:rgba(8,10,24,.35)}
+details.kvsub>summary{list-style:none;cursor:pointer;padding:13px 40px 13px 14px;font:700 16px/1.4 var(--serif);color:var(--gold2);position:relative}
+details.kvsub>summary::-webkit-details-marker,details.kvgrp>summary::-webkit-details-marker{display:none}
+details.kvsub>summary::after,details.kvgrp>summary::after{content:"";position:absolute;right:18px;top:50%;width:8px;height:8px;border-right:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:translateY(-70%) rotate(45deg)}
+details.kvsub[open]>summary::after,details.kvgrp[open]>summary::after{transform:translateY(-30%) rotate(-135deg)}
+details.kvsub>*:not(summary){margin-left:14px;margin-right:14px}
+details.kvsub>h3:first-of-type{margin-top:14px}
+details.kvgrp{margin:30px 0 10px}
+details.kvgrp>summary{list-style:none;cursor:pointer;position:relative;padding:15px 44px 15px 16px;border:1px solid var(--gold);border-radius:var(--r);font:700 19px/1.4 var(--serif);color:var(--gold2);background:rgba(212,175,55,.08)}
+.asimg a.mk.bk b{background:#e9e0cb;opacity:.92}
+.gobtn{display:block;margin:16px 0;padding:14px 18px;border-radius:14px;background:linear-gradient(160deg,#f9e3a0,#d2a446 60%,#b8892c);color:#14110a!important;text-decoration:none!important;font:700 18px/1.4 var(--serif);text-align:center}
+.gobtn small{display:block;font:500 13px/1.5 var(--sans);opacity:.8}
