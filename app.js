@@ -193,21 +193,55 @@
   // ---------- save everything for offline
   var btn = document.getElementById('saveAll'), msg = document.getElementById('saveMsg');
   if (btn) {
-    btn.onclick = function () {
-      if (!('serviceWorker' in navigator) || !navigator.serviceWorker.controller) {
-        msg.textContent = '這個瀏覽器還沒準備好，重新整理一次頁面再按。';
-        return;
-      }
-      btn.disabled = true; msg.textContent = '存檔中…';
-      navigator.serviceWorker.controller.postMessage({ type: 'saveAll' });
-    };
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.addEventListener('message', function (e) {
-        if (!e.data || e.data.type !== 'saveProgress') return;
-        msg.textContent = e.data.done ? ('完成！已存 ' + e.data.ok + ' 個檔案' + (e.data.fail ? '（' + e.data.fail + ' 個失敗，有網路時再按一次）' : '') + '。')
-          : ('存檔中… ' + e.data.ok + ' / ' + e.data.total);
-        if (e.data.done) btn.disabled = false;
+    var SW = 'serviceWorker' in navigator ? navigator.serviceWorker : null, busy = false;
+    var getS = function () { try { return JSON.parse(localStorage.getItem('saved') || 'null'); } catch (e) { return null; } };
+    var setS = function (v) { try { localStorage.setItem('saved', JSON.stringify(v)); } catch (e) {} };
+    var two = function (n) { return String(n).padStart(2, '0'); };
+    var when = function (t) { var d = new Date(t); return (d.getMonth() + 1) + '/' + d.getDate() + ' ' + two(d.getHours()) + ':' + two(d.getMinutes()); };
+    var askVer = function () { if (SW && SW.controller) SW.controller.postMessage({ type: 'ver' }); };
+    // make sure the newest version is in charge before saving
+    var newest = function () {
+      return SW.ready.then(function (reg) {
+        return reg.update().then(function () {
+          if (!reg.installing && !reg.waiting) return;
+          return new Promise(function (go) {
+            var t = setTimeout(go, 90000);
+            SW.addEventListener('controllerchange', function () { clearTimeout(t); go(); }, { once: true });
+          });
+        });
       });
+    };
+    btn.onclick = function () {
+      if (!SW) { msg.textContent = '這個瀏覽器不支援離線儲存，請改用 Safari 或 Chrome。'; return; }
+      if (!navigator.onLine) { msg.textContent = '現在沒有網路。手機裡已存的內容還在，連上網路再按。'; return; }
+      busy = true; btn.disabled = true; msg.textContent = '檢查有沒有新版本…';
+      newest().catch(function () { return 'x'; }).then(function (bad) {
+        if (bad || !SW.controller) {
+          busy = false; btn.disabled = false;
+          msg.textContent = bad ? '連不上網站，手機裡已存的內容沒有動。等一下再按一次。' : '還沒準備好，重新整理一次頁面再按。';
+          return;
+        }
+        msg.textContent = '下載中…';
+        SW.controller.postMessage({ type: 'saveAll' });
+      });
+    };
+    if (SW) {
+      SW.addEventListener('message', function (e) {
+        var d = e.data; if (!d) return;
+        if (d.type === 'ver' && !busy) {
+          var s = getS();
+          if (!s) return;
+          msg.textContent = s.ver === d.ver ? '手機裡已經是最新版（' + when(s.t) + ' 存的）。' : '網站有更新，手機裡是 ' + when(s.t) + ' 存的舊版，按一下更新。';
+        }
+        if (d.type !== 'saveProgress') return;
+        if (!d.done) { msg.textContent = '下載中… ' + d.ok + ' / ' + d.total; return; }
+        busy = false; btn.disabled = false;
+        if (d.fail) { msg.textContent = '還有 ' + d.fail + ' 個檔案沒下載到，舊的先保留沒刪。有網路時再按一次。'; return; }
+        setS({ ver: d.ver, t: Date.now() });
+        msg.textContent = '完成！手機裡是最新版，共 ' + d.ok + ' 個檔案' + (d.gone ? '，已刪掉 ' + d.gone + ' 個舊檔案' : '') + '。';
+      });
+      SW.addEventListener('controllerchange', askVer);
+      SW.ready.then(askVer);
     }
   }
 })();
