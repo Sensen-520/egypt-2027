@@ -767,3 +767,29 @@ figure.pt figcaption{font-size:11px;line-height:1.35;opacity:.7;margin-top:4px;t
 details.card::after{content:"";display:block;clear:both}
 
 details.card h4{font-family:var(--serif,'Noto Serif TC',serif);font-size:1.06em;line-height:1.5;margin:26px 0 10px;padding-left:12px;border-left:3px solid #d4af37;color:#f1d27a}
+
+/* ===== 一頁看懂 ===== */
+.glbar{width:100%;height:auto;display:block;margin:10px 0 4px}.glbar .gt{font:700 21px var(--serif);fill:#f1d27a}.glbar .gy{font:18px var(--sans);fill:#a99d86}
+.gleras{display:grid;gap:10px;margin:14px 0}
+.gle{border:1px solid var(--line2);border-left:7px solid var(--c);border-radius:12px;background:var(--panel);padding:12px 14px}
+.gl-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}.content .gl-h b{font:700 19px/1.4 var(--serif);color:var(--c)}.gl-h span{font-size:13.5px;color:var(--mute)}
+.content .gle p{margin:4px 0 8px;font-size:15.5px;line-height:1.65}
+.gl-k,.gl-s{display:flex;flex-wrap:wrap;gap:6px}.gl-s{margin-top:7px}
+.gl-k a{font-size:13.5px;line-height:1.3;padding:5px 10px;border-radius:99px;border:1px solid var(--c);color:var(--ivory);text-decoration:none}
+.gl-s a{font-size:13.5px;line-height:1.3;padding:5px 10px 5px 5px;border-radius:8px;background:rgba(255,248,230,.09);color:var(--ivory);text-decoration:none}
+.gl-s i{font:700 12px/1 var(--sans);background:var(--c);color:#14110a;border-radius:5px;padding:3px 6px;margin-right:7px;display:inline-block}
+.glsites{display:grid;gap:7px;margin-top:10px}
+.glr{display:grid;grid-template-columns:52px minmax(0,1.3fr) minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.5fr);gap:12px;align-items:center;text-decoration:none!important;color:var(--ivory)!important;border:1px solid var(--line2);border-left:7px solid var(--c);border-radius:10px;padding:9px 12px;font-size:14px;line-height:1.5}
+.glr .gd{font:700 15px var(--serif);color:var(--c)}.content .glr .gn b{display:block;font:700 15.5px/1.4 var(--serif);color:var(--gold2)}.glr small{color:var(--mute);font-size:12.5px}
+.glr em{font-style:normal;font-size:11.5px;color:#14110a;background:var(--c);border-radius:4px;padding:1px 5px;margin-right:6px}.glr .g1{color:#d8cdb4}
+.glgods{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:10px}
+.glgods a{background:#f8eed6;border:1px solid #d9bd78;border-radius:12px;overflow:hidden;text-align:center;text-decoration:none!important;color:#2a2114!important;padding-bottom:9px;line-height:1.4}
+.glgods img{width:100%;height:auto;display:block}.content .glgods b{display:block;font:700 17px/1.4 var(--serif);color:#8a2f1c;margin-top:4px}
+.glgods span{display:block;font-size:13px}.glgods em{display:block;font-style:normal;font-size:13px;font-weight:700;color:#1c4f86}.glgods small{display:block;font-size:12px;color:#6a5836}
+.glfam{display:grid;gap:9px;margin-top:10px}.glf{border-left:7px solid var(--c);border-radius:10px;background:var(--panel);padding:10px 12px}.content .glf>b{font:700 15px var(--serif);color:var(--c)}
+.glf div{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:7px}.glf a{font-size:14px;line-height:1.3;padding:6px 11px;border-radius:99px;border:1px solid var(--c);color:var(--ivory);text-decoration:none}.glf i{font-style:normal;font-size:12px;color:var(--mute)}.glf i::after{content:" →"}
+@media (max-width:640px){
+ .glbar .gt{font-size:33px}.glbar .gy{font-size:28px}
+ .glr{grid-template-columns:44px minmax(0,1fr);gap:3px 10px}.glr .gd{grid-row:1/5;align-self:start}.glr .gw,.glr .gg,.glr .g1{grid-column:2}.glr .gg:empty{display:none}
+ .glgods{grid-template-columns:1fr 1fr}
+}

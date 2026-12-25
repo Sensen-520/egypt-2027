@@ -206,6 +206,7 @@ PAGES = [  # page id, file, nav label, source md, hero
     ('souvenirs', 'v2_souv', '紀念品採購指南', None),
     ('food', 'v2_food', '餐廳推薦', None),
     ('arabic', 'v2_arab', '阿拉伯語', None),
+    ('glance', 'v2_glance', '一頁看懂', None),
     ('hiero', 'v2_hiero', '聖書體速成', None),
     ('symbols', 'v2_sym', '古埃及符號', None),
     ('gods', 'v2_gods', '埃及眾神', None),
@@ -435,7 +436,7 @@ def divider():
 
 # ---------------------------------------------------------------- page shell
 NAV = [('index', '首頁'), ('flights', '機票與航班'), ('weather', '天氣')] + [(p[0], p[2]) for p in PAGES]
-NAV_IC = {'index': 'pyr', 'flights': 'plane', 'weather': 'noon', 'hotels': 'bed', 'budget': 'coin', 'tips': 'info', 'souvenirs': 'bag', 'arabic': 'chat', 'hiero': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'clock', 'people': 'crown', 'guide': 'scarab', 'food': 'fork'}
+NAV_IC = {'index': 'pyr', 'flights': 'plane', 'weather': 'noon', 'hotels': 'bed', 'budget': 'coin', 'tips': 'info', 'souvenirs': 'bag', 'arabic': 'chat', 'glance': 'pyr', 'hiero': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'clock', 'people': 'crown', 'guide': 'scarab', 'food': 'fork'}
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Sans+Egyptian+Hieroglyphs&family=Noto+Serif+TC:wght@600;900&display=swap">')
 
@@ -506,6 +507,10 @@ for i, (pid, src, label, hero) in enumerate(PAGES):
     body_html, used = convert(md, pid)
     if pid == 'symbols':
         body_html = render_symbols(md)
+    elif pid == 'glance':
+        import sys as _sys; _sys.path.insert(0, HERE)
+        import glance_part
+        body_html = glance_part.render()
     elif pid == 'hiero':
         import sys as _sys; _sys.path.insert(0, HERE)
         import hiero_part
@@ -607,7 +612,7 @@ for d, wd, t, sleep, page in DAYS:
         rows += f'<a class="dc has" href="{page}.html" data-pid="{page}" data-date="{d}">{inner}<em>›</em></a>'
     else:
         rows += f'<div class="dc" data-date="{d}">{inner}<em class="soon">整理中</em></div>'
-gicons = {'hotels': 'bed', 'budget': 'coin', 'tips': 'info', 'souvenirs': 'bag', 'arabic': 'chat', 'hiero': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'clock', 'people': 'crown', 'guide': 'scarab', 'food': 'fork'}
+gicons = {'hotels': 'bed', 'budget': 'coin', 'tips': 'info', 'souvenirs': 'bag', 'arabic': 'chat', 'glance': 'pyr', 'hiero': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'clock', 'people': 'crown', 'guide': 'scarab', 'food': 'fork'}
 guides = f'<a class="guide" href="flights.html">{ic("plane")}<span>機票與航班</span></a><a class="guide" href="weather.html">{ic("noon")}<span>天氣與穿著</span></a>' + ''.join(
     f'<a class="guide" href="{p[0]}.html" data-pid="{p[0]}">{ic(gicons[p[0]])}<span>{html.escape(p[2])}</span></a>' for p in PAGES if not p[0].startswith('d'))
 days_js = json.dumps([{'d': d, 'wd': wd, 't': t, 'p': page} for d, wd, t, sleep, page in DAYS], ensure_ascii=False)
@@ -649,7 +654,7 @@ shutil.copy(f'{HERE}/phmap.jpg', f'{OUT}/phmap.jpg')
 shutil.copy(f'{HERE}/gzmap.jpg', f'{OUT}/gzmap.jpg')
 shutil.copy(f'{HERE}/krmap.jpg', f'{OUT}/krmap.jpg')
 import glob as _gl
-for _f in _gl.glob(f'{HERE}/hz_*.jpg'):
+for _f in _gl.glob(f'{HERE}/hz_*.jpg') + _gl.glob(f'{HERE}/gd_*.jpg') + _gl.glob(f'{HERE}/glance.jpg'):
     shutil.copy(_f, OUT)
 import hiero_part as _hp
 _hp.write_carts(OUT)
@@ -679,7 +684,7 @@ print('search entries', len(SEARCH))
 pages = ['index.html', 'flights.html', 'weather.html'] + [f'{p[0]}.html' for p in PAGES]
 for _f in os.listdir(HERE):
     if (_f.startswith('dh_') and _f.endswith('.jpg')) or (_f.startswith('pl_') and _f.endswith('.svg')): shutil.copy(f'{HERE}/{_f}', f'{OUT}/{_f}')
-local_assets = [_f for _f in os.listdir(HERE) if _f.startswith(('dh_', 'hz_', 'pl_'))] + [f'hz_c_{_k}.svg' for _k in _hp.KINGS] + ['style.css', 'app.js', 'icon.png', 'hero.jpg', 'manifest.webmanifest', 'search.json', 'ovmap.jpg'] + [f'{_m}.jpg' for _m in ('asmap', 'smmap', 'phmap', 'gzmap', 'krmap', 'lxmap', 'htmap', 'dnmap', 'snmap', 'scmap', 'cpmap', 'kvmap', 'sxmap', 'cy_lx', 'cy_as', 'cy_hg', 'cy_dh', 'cy_sh', 'cy_cr') if os.path.exists(f'{HERE}/{_m}.jpg')] + [f'{v[1]}' for v in local.values()]
+local_assets = [_f for _f in os.listdir(HERE) if _f.startswith(('dh_', 'hz_', 'gd_', 'pl_'))] + [f'hz_c_{_k}.svg' for _k in _hp.KINGS] + ['style.css', 'app.js', 'icon.png', 'hero.jpg', 'manifest.webmanifest', 'search.json', 'ovmap.jpg'] + [f'{_m}.jpg' for _m in ('asmap', 'smmap', 'phmap', 'gzmap', 'krmap', 'lxmap', 'htmap', 'dnmap', 'snmap', 'scmap', 'cpmap', 'kvmap', 'sxmap', 'cy_lx', 'cy_as', 'cy_hg', 'cy_dh', 'cy_sh', 'cy_cr') if os.path.exists(f'{HERE}/{_m}.jpg')] + [f'{v[1]}' for v in local.values()]
 remote_imgs = sorted(set(s for s in all_photos + sorted(PH_USED) + [W['giza'][0]['src'], W['gem'][0]['src'], W['cave'][0]['src']] if s.startswith('http')))
 ver = hashlib.md5(''.join(open(f'{OUT}/{p}', encoding='utf-8').read() for p in pages).encode()
                   + open(f'{HERE}/app.js', 'rb').read() + open(f'{HERE}/style.css', 'rb').read()).hexdigest()[:8]
