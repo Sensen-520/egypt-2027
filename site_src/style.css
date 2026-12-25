@@ -760,3 +760,8 @@ li .qk{margin:6px 0}
 /* 內文裡的王名圈、白底平面圖 */
 img.cart{height:64px;width:auto;margin:10px 0 14px;background:#f8eed6;border-radius:12px;padding:8px 12px}
 figure.ph img[src*="floor_plan"]{background:#fff;padding:10px;max-height:none;object-fit:contain}
+
+figure.pt{float:right;width:38%;max-width:200px;margin:2px 0 12px 16px}
+figure.pt img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 18%;border-radius:12px;display:block}
+figure.pt figcaption{font-size:11px;line-height:1.35;opacity:.7;margin-top:4px;text-align:left}
+details.card::after{content:"";display:block;clear:both}
