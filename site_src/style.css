@@ -765,3 +765,5 @@ figure.pt{float:right;width:38%;max-width:200px;margin:2px 0 12px 16px}
 figure.pt img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 18%;border-radius:12px;display:block}
 figure.pt figcaption{font-size:11px;line-height:1.35;opacity:.7;margin-top:4px;text-align:left}
 details.card::after{content:"";display:block;clear:both}
+
+details.card h4{font-family:var(--serif,'Noto Serif TC',serif);font-size:1.06em;line-height:1.5;margin:26px 0 10px;padding-left:12px;border-left:3px solid #d4af37;color:#f1d27a}
