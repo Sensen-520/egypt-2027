@@ -1,16 +1,15 @@
 # Trip overview map on the home page (exec'd from build.py)
 OV_STOPS = {  # id: name, x%, y%, label side, short line, pages
- 'giza':  dict(n='開羅', x=38, y=16, side='r', s='金字塔、獅身人面像、大埃及博物館、科普特開羅'),
- 'wd':    dict(n='黑白沙漠', x=14, y=39, side='b', s='黑沙漠、水晶山、白沙漠，睡在沙漠營地'),
- 'aswan': dict(n='亞斯文', x=60, y=64, side='r', s='菲萊神廟、努比亞村、尼羅河風帆船'),
- 'abu':   dict(n='阿布辛貝', x=31, y=72, side='t', s='拉美西斯二世的四尊巨像'),
- 'luxor': dict(n='盧克索', x=64, y=48, side='r', s='卡納克神廟、市集、盧克索神廟夜景'),
- 'dendera': dict(n='丹德拉', x=62, y=40.5, side='r', s='藍色天花板、埃及豔后浮雕'),
- 'hurg':  dict(n='洪加達', x=69, y=36, side='l', s='紅海度假城市，住一晚'),
- 'sharm': dict(n='沙姆', x=79, y=29.5, side='b', s='沙哈巴清真寺、老市集'),
- 'dahab': dict(n='達哈布', x=88, y=22, side='t', s='潛水、AOW 課程、海邊小鎮'),
- 'valley': dict(n='帝王谷', x=33, y=53, side='l', s='清晨坐熱氣球，再進帝王谷看法老的墓'),
- 'sinai': dict(n='西奈山', x=75, y=15, side='t', s='夜爬看日出、聖凱瑟琳修道院'),
+ 'giza':  dict(n='開羅', x=44.2, y=24.4, side='t', s='金字塔、獅身人面像、大埃及博物館、科普特開羅'),
+ 'wd':    dict(n='黑白沙漠', x=20, y=46.6, side='b', s='黑沙漠、水晶山、白沙漠，睡在沙漠營地'),
+ 'aswan': dict(n='亞斯文', x=69.8, y=64.4, side='r', s='菲萊神廟、努比亞村、尼羅河風帆船'),
+ 'abu':   dict(n='阿布辛貝', x=35, y=83.4, side='r', s='拉美西斯二世的四尊巨像'),
+ 'luxor': dict(n='盧克索', x=66, y=55.6, side='r', s='卡納克神廟、市集、盧克索神廟夜景'),
+ 'hurg':  dict(n='洪加達', x=75.2, y=47.2, side='r', s='紅海度假城市，住一晚'),
+ 'sharm': dict(n='沙姆', x=85.6, y=40.4, side='r', s='沙哈巴清真寺、老市集'),
+ 'dahab': dict(n='達哈布', x=91, y=29.6, side='b', s='潛水、AOW 課程、海邊小鎮'),
+ 'valley': dict(n='帝王谷', x=26.5, y=58.6, side='b', s='清晨坐熱氣球，再進帝王谷看法老的墓'),
+ 'sinai': dict(n='西奈山', x=79.6, y=26.6, side='t', s='夜爬看日出、聖凱瑟琳修道院'),
 }
 # per day: where you are at the end of the day, and the legs travelled that day (from, to, mode)
 OV_DAYS = {
@@ -23,7 +22,7 @@ OV_DAYS = {
  '2027-01-10': ('abu', [('aswan', 'abu', 'car'), ('abu', 'aswan', 'car')]),
  '2027-01-11': ('luxor', [('aswan', 'luxor', 'car')]),
  '2027-01-12': ('luxor', [('luxor', 'valley', 'car'), ('valley', 'luxor', 'car')]),
- '2027-01-13': ('hurg', [('luxor', 'dendera', 'car'), ('dendera', 'hurg', 'car')]),
+ '2027-01-13': ('hurg', [('luxor', 'hurg', 'car')]),
  '2027-01-14': ('dahab', [('hurg', 'sharm', 'plane'), ('sharm', 'dahab', 'car')]),
  '2027-01-15': ('sinai', [('dahab', 'sinai', 'car')]),
  '2027-01-16': ('dahab', [('sinai', 'dahab', 'car')]),
@@ -35,7 +34,7 @@ OV_DAYS = {
  '2027-01-22': ('top', []),
 }
 # the "today" stop shown for each day (1/10 shows Abu Simbel even though you sleep in Aswan)
-OV_FOCUS = {'2027-01-04': 'giza', '2027-01-12': 'valley', '2027-01-10': 'abu', '2027-01-13': 'dendera', '2027-01-21': 'giza', '2027-01-22': 'giza'}
+OV_FOCUS = {'2027-01-04': 'giza', '2027-01-12': 'valley', '2027-01-10': 'abu', '2027-01-13': 'hurg', '2027-01-21': 'giza', '2027-01-22': 'giza'}
 
 import hashlib as _h
 OV_V = _h.md5(open(f'{HERE}/ovmap.jpg','rb').read()).hexdigest()[:8]
