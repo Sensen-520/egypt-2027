@@ -252,13 +252,13 @@
 
 <table class="budget"><thead><tr><th>日期</th><th>怎麼走</th><th class="n">一台車</th></tr></thead><tbody>
 <tr><td class="d">1/14</td><td>沙姆機場 → 達哈布 Beit Reihana（約 90 公里、1 小時多）<br><b>已確定，飯店協助叫車</b>，每人 10.5 美金</td><td class="n"><b>42 美金</b><br>（信封 ① 付）</td></tr>
-<tr><td class="d">1/19</td><td>達哈布 → 沙姆 Pickalbatros Royal Grand Sharm（粗估）</td><td class="n">約 2,500 埃鎊</td></tr>
-<tr><td class="d">1/20</td><td>沙姆飯店 → 沙姆機場（約 15–20 分鐘，粗估）</td><td class="n">約 500 埃鎊</td></tr>
+<tr><td class="d">1/19</td><td>達哈布 → 沙姆 Airbnb 公寓（Hadaba 區，粗估）</td><td class="n">約 2,500 埃鎊</td></tr>
+<tr><td class="d">1/20</td><td>沙姆 Airbnb → 沙姆機場（約 15–20 分鐘，粗估）</td><td class="n">約 500 埃鎊</td></tr>
 <tr class="sum"><td></td><td><b>這個信封合計</b>（四人分，每人約 750 埃鎊；帶 1,500 埃鎊，多的當預備）</td><td class="n"><b>約 3,000 埃鎊</b></td></tr>
 </tbody></table>
 
 - **怎麼估的**：1/19 回程抓 2,500 埃鎊，比 1/14 的 42 美金多留一點；機場到飯店的短程，當地人說要先談好，約 400–500 埃鎊。
-- **1/19 回沙姆**：可以請飯店用差不多的價錢再叫一次；上車前講好是「整台車」的價錢，不是每人。
+- **1/19 回沙姆**：可以請達哈布的住宿（Beit Reihana）用差不多的價錢再叫一次；上車前講好是「整台車」的價錢，不是每人。
 - 沒用完的，最後幾天回開羅再花掉。
 
 </details>

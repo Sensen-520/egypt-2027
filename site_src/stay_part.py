@@ -14,8 +14,8 @@ HOTEL = {
                ci='14:00–23:30', co='10:00–11:30', tel='+20 10 00099133', cn='6580124407', bf='訂單沒寫含早餐', room='附陽台高級海景房 × 2'),
  'skyrock': dict(n='Beit Reihana', a='stay-6', area='達哈布燈塔區', pid='ChIJDdYWHABLqxURvyUClJfX_LY', q='Beit Reihana Dahab',
                ci='13:00–18:00（會晚到，先跟住宿說）', co='08:00–11:00', tel='+20 10 26862748', cn='5651908526', bf='不含早餐', room='豪華加大雙人床房、豪華雙人房（附陽台）'),
- 'pick': dict(n='Pickalbatros Royal Grand Sharm', a='stay-7', area='沙姆沙伊赫', pid='ChIJVRn5Cxs6UxQRv2y1SQpGPZc', q='Pickalbatros Royal Grand Sharm',
-               ci='14:00 起', co='12:00–12:30', tel='+20 11 03777667', cn='5128172708', bf='訂單沒寫含早餐', room='高級雙人或雙床房 × 2'),
+ 'pick': dict(n='Airbnb 公寓', a='stay-7', area='沙姆 Hadaba 區', pid='ChIJnQp0Xj86UxQRiaDb_z2fGf4', q='Hadaba Sharm El Sheikh',
+               ci='15:00 後', co='11:00 前', tel='', contact='房東 Caterina，用 Airbnb App 聯絡', cn='HMZE4STWSH', bf='訂單沒寫', room='4 人'),
 }
 # per page: list of (kind, hotel or text, date label, note)
 STAY = {
@@ -39,7 +39,7 @@ STAY = {
            ('stay', 'skyrock', '1/16（六）', '中午從西奈山回來，下午補眠')],
  'd0118': [('stay', 'skyrock', '1/17–1/18', '續住，考 AOW 這兩天都住這裡'),
            ('out', 'skyrock', '1/19（二）', '11:00 退房後移動到沙姆'),
-           ('in', 'pick', '1/19（二）', '限 16 歲以上成人的度假村；隔天 11:05 的飛機')],
+           ('in', 'pick', '1/19（二）', '先問房東怎麼拿鑰匙；司機定位用 Airbnb 訂單裡的「路線指引」。隔天 11:05 的飛機')],
  'd0121': [('out', 'heaven', '1/21（四）', '退房後直接去機場'),
            ('text', '1/21 晚上在飛機上，1/22 09:00 抵達桃園', '', '')],
  'd0120': [('out', 'pick', '1/20（三）', '11:05 的飛機，一早就要出發去沙姆機場'),
@@ -63,7 +63,7 @@ def stay_box(pid):
         else:
             meta = (f'<li><b>入住</b>{H_["ci"]}</li><li><b>退房</b>{H_["co"]}</li>' if kind == 'in' else f'<li><b>退房</b>{H_["co"]}（之後那天）</li>')
             meta += (f'<li><b>早餐</b>{html.escape(H_["bf"])}</li>'
-                     f'<li><b>電話</b><a href="tel:{H_["tel"].replace(" ","")}">{H_["tel"]}</a></li>')
+                     + (f'<li><b>電話</b><a href="tel:{H_["tel"].replace(" ","")}">{H_["tel"]}</a></li>' if H_['tel'] else f'<li><b>聯絡</b>{html.escape(H_["contact"])}</li>'))
         out += (f'<div class="stay stay-{kind}"><div class="stay-h"><em>{d} {KIND[kind]}</em>'
                 f'<b>{html.escape(H_["n"])}</b><span>{html.escape(H_["area"])}</span></div>'
                 f'<ul>{meta}</ul>'

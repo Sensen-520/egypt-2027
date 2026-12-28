@@ -4,7 +4,7 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/site'
 words = ['7BMPJH', 'Pingsen Wang', 'Wanting Huang', '5651908526',
          'Narmer Pyramids View', 'Eileen Hotel Cairo', 'Eileen Hotel', 'Go Inn Backpackers', 'Go Inn',
          '娜芙蒂蒂酒店 Nefertiti Hotel', '娜芙蒂蒂酒店', 'Redcon Suites', 'Redcon', 'Beit Reihana',
-         'Pickalbatros Royal Grand Sharm', 'Pickalbatros', 'Heaven Hostel', '1,300 美金']
+         'Airbnb 公寓', 'HMZE4STWSH', 'Heaven Hostel', '1,300 美金']
 DATE = r'''(?:20\d\d\s?年\s?)?\d{1,2}\s?月\s?\d{1,2}\s?日|(?:20\d\d/)?(?<![\d/])(?:1[0-2]|0?[1-9])/(?:3[01]|[12]\d|0?[1-9])(?![\d/])'''
 pat = re.compile('|'.join([re.escape(w) for w in sorted(words, key=len, reverse=True)]
                           + [DATE, r'Nefertiti Hotel', r'\b(?:EY|MS|SM)\s?\d{2,4}\b', r'\+20[\d ]{8,}\d']), re.I)

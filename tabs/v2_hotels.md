@@ -1,8 +1,8 @@
 # 住宿
 
-全部用 Booking.com 訂，每晚都是 **2 間房、4 個人**，都可以免費取消（期限見下面）。
+都是 4 個人一起住。1/19 沙姆是用 **Airbnb** 訂的，其他全部用 **Booking.com**，每晚 2 間房，可以免費取消（期限見下面）。
 
-<p class="cash-total"><b>住宿總共約 5.6 萬台幣</b><span>4 個人平分，每人約 1.4 萬台幣。Booking.com 會自動向信用卡收費，加上刷卡手續費，實際金額以帳單為準。</span></p>
+<p class="cash-total"><b>住宿總共約 4.5 萬台幣</b><span>4 個人平分，每人約 1.1 萬台幣。1/19 的 Airbnb 已經付清；Booking.com 會自動向信用卡收費，加上刷卡手續費，實際金額以帳單為準。</span></p>
 
 **⚠️ 免費取消快到期：** Redcon Suites 到 2026/12/29、Beit Reihana 到 2027/1/8，之後取消要付費。
 
@@ -14,7 +14,7 @@
 - **1/11–1/13｜盧克索**：娜芙蒂蒂酒店 Nefertiti Hotel（2 晚）
 - **1/13｜洪加達**：Redcon Suites（1 晚）
 - **1/14–1/19｜達哈布**：Beit Reihana（5 晚）
-- **1/19｜沙姆沙伊赫**：Pickalbatros Royal Grand Sharm（1 晚）
+- **1/19｜沙姆沙伊赫**：Airbnb 公寓（Hadaba 區，1 晚）
 - **1/20｜開羅市區**：Heaven Hostel（1 晚）
 
 <div id="stay-1"></div>
@@ -136,19 +136,20 @@
 
 ## 1/19　沙姆沙伊赫
 
-### Pickalbatros Royal Grand Sharm
+### Airbnb 公寓（Hadaba 區）
 
-- **入住**：1/19（二）14:00 起
-- **退房**：1/20（三）12:00–12:30
-- **地址**：Om El Sid Hill, Sharm El Sheikh　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Pickalbatros%20Royal%20Grand%20Sharm&query_place_id=ChIJVRn5Cxs6UxQRv2y1SQpGPZc)
-- **電話**：+20 11 03777667
-- **早餐**：訂單上沒寫含早餐
-- **免費取消到**：2027/1/11 23:59
+- **入住**：1/19（二）15:00 後
+- **退房**：1/20（三）11:00 前
+- **地址**：El Hadaba 97 E, Sharm El Sheikh 1, South Sinai Governorate 8762230　[Google 地圖（Hadaba 區）](https://www.google.com/maps/search/?api=1&query=Hadaba%20Sharm%20El%20Sheikh&query_place_id=ChIJnQp0Xj86UxQRiaDb_z2fGf4)
+- **房東**：Caterina，搭檔 Stefano；要聯絡就從 Airbnb App 的訂單傳訊息或打電話
+- **訂單**：Airbnb 確認碼 HMZE4STWSH，4 個人
+- **費用**：2,478 台幣，已付清（每人約 620 台幣）
 
 **提醒**
 
-- 限 16 歲以上成人、情侶房型的度假村。
-- 1/20 11:05 從沙姆機場飛開羅，要比退房時間早很多出發，記得前一晚先辦好。
+- Google 地圖查不到這個門牌，連結只會到 Hadaba 這一區。給司機看的定位，用 Airbnb 訂單裡的「路線指引」。
+- 公寓不像飯店有櫃台，**出發前先問房東**：怎麼拿鑰匙、晚上到可不可以、門口在哪裡。
+- 1/20 11:05 從沙姆機場飛開羅，08:45 前就要出門，記得前一晚先跟房東說，鑰匙怎麼還也問好。
 
 <div id="stay-8"></div>
 
