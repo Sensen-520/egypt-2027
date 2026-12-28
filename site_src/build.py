@@ -439,7 +439,7 @@ def divider():
     return f'<div class="div">{ic("eye")}</div>'
 
 # ---------------------------------------------------------------- page shell
-NAV = [('index', '首頁'), ('flights', '機票與航班'), ('weather', '天氣')] + [(p[0], p[2]) for p in PAGES]
+NAV = [('index', '首頁'), ('flights', '機票與航班'), ('weather', '天氣')] + [(p[0], p[2]) for p in PAGES if p[0] != 'valley']   # 帝王谷導覽只從 1/12 和景點導覽進去
 NAV_IC = {'index': 'pyr', 'flights': 'plane', 'weather': 'noon', 'valley': 'tomb', 'hotels': 'bed', 'budget': 'coin', 'tips': 'info', 'souvenirs': 'bag', 'arabic': 'chat', 'glance': 'pyr', 'hiero': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'clock', 'people': 'crown', 'guide': 'scarab', 'food': 'fork'}
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Sans+Egyptian+Hieroglyphs&family=Noto+Serif+TC:wght@600;900&display=swap">')
@@ -618,7 +618,7 @@ for d, wd, t, sleep, page in DAYS:
         rows += f'<div class="dc" data-date="{d}">{inner}<em class="soon">整理中</em></div>'
 gicons = {'valley': 'tomb', 'hotels': 'bed', 'budget': 'coin', 'tips': 'info', 'souvenirs': 'bag', 'arabic': 'chat', 'glance': 'pyr', 'hiero': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'clock', 'people': 'crown', 'guide': 'scarab', 'food': 'fork'}
 guides = f'<a class="guide" href="flights.html">{ic("plane")}<span>機票與航班</span></a><a class="guide" href="weather.html">{ic("noon")}<span>天氣與穿著</span></a>' + ''.join(
-    f'<a class="guide" href="{p[0]}.html" data-pid="{p[0]}">{ic(gicons[p[0]])}<span>{html.escape(p[2])}</span></a>' for p in PAGES if not p[0].startswith('d'))
+    f'<a class="guide" href="{p[0]}.html" data-pid="{p[0]}">{ic(gicons[p[0]])}<span>{html.escape(p[2])}</span></a>' for p in PAGES if not p[0].startswith('d') and p[0] != 'valley')
 days_js = json.dumps([{'d': d, 'wd': wd, 't': t, 'p': page} for d, wd, t, sleep, page in DAYS], ensure_ascii=False)
 hero = W['giza'][0]
 import hashlib as _hh
