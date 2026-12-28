@@ -111,7 +111,7 @@
 - **「免費送你」**：圍巾披上來、手環套上去，拿了就要付錢。手不要伸出去。
 - **駱駝和馬**：說好的價錢只有「上去」，下來要再付。先講好總價、幾分鐘、包含下來。
 - **幫你拍照**：手機不要交給主動說要幫忙的人。
-- **計程車不跳表**：先講價，或直接用 Uber、Careem。
+- **計程車不跳表**：先講價，或直接用 Uber、Careem、[InDrive](#indrive)。
 - **找錢少找**：小鈔的 50 埃鎊和 50 皮亞斯特長得有點像，當面數。
 
 </details>
@@ -359,6 +359,27 @@
 </details>
 
 <div id="clothes"></div>
+
+## 叫車
+
+<details><summary>▸ InDrive 怎麼叫、怎麼選司機</summary>
+
+<span id="indrive"></span>InDrive 是自己先出價，司機再接單或還價，選一位你滿意的就好。
+
+- **評分**：盡量選 4.8、4.9 以上
+- **評論數**：100 個以上
+- **車型**：選 Comfort
+- **付款**：用現金，先準備好小鈔
+
+**叫車時，備註最後面貼上這段話：**
+
+<blockquote id="indmsg">Please confirm the following notes clearly:<br>1. All fees are included, no price increase is allowed.<br>2. The air conditioner should be turned on due to the hot weather.</blockquote>
+
+<button type="button" class="gobtn" onclick="var b=this;navigator.clipboard.writeText(document.getElementById('indmsg').innerText).then(function(){b.textContent='已複製';setTimeout(function(){b.textContent='複製這段英文'},2000)})">複製這段英文</button>
+
+中文意思：請確認以下幾點：1. 價錢已包含所有費用，不可以再加價。2. 天氣熱，請開冷氣。
+
+</details>
 
 ## 建議攜帶的衣物
 
