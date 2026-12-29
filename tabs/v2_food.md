@@ -137,6 +137,6 @@ Redcon Suites 在 Sheraton Road，這幾家都在附近。
 - **Andrea El Mariouteya（New Giza）**｜⭐ 4.2（6,194 則評論）｜偏貴：有名的烤雞、現烤麵包，看得到開羅的夜景。在吉薩西邊的 New Giza，要叫車；有網友提到每人最低消費 750 埃鎊。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Andrea%20El%20Mariouteya%20New%20Giza&query_place_id=ChIJeTM5CutaWBQR0yDzM4TMHUY)
 - **Felfela（開羅市中心）**｜⭐ 3.6（2,169 則評論）｜偏貴：1959 年開的老字號，炸豆餅、蠶豆泥，裝潢很有特色；但現在評價兩極，很多人說普通。**只收現金**。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Felfela%20Cairo&query_place_id=ChIJn7EzyYRBWBQRikTixdQVLTU)
 - **Abou El Sid（扎馬雷克）**｜⭐ 3.8（7,605 則評論）｜偏貴：很多旅遊書會推的埃及菜餐廳，裝潢有氣氛，但近年評分偏低，常說太擠、服務慢；要去建議先訂位。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Abou%20El%20Sid%20Restaurant%20Zamalek&query_place_id=ChIJD1gOLOtAWBQRRXUYeJE0qiU)
-- **Farsha Mountain Lounge（沙姆）**｜⭐ 4.2（23,628 則評論）｜偏貴：蓋在懸崖上的燈光咖啡廳，沙姆最有名的打卡點。傍晚以後很容易排很久，飲料、水煙偏貴；1/19 想去要早點到。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Farsha%20mountain%20lounge&query_place_id=ChIJnSTrOz46UxQRUCvBd_dzKWU)
+- **Farsha Mountain Lounge（沙姆）**｜⭐ 4.2（23,628 則評論）｜偏貴：蓋在懸崖上的燈光咖啡廳，沙姆最有名的打卡點。傍晚以後很容易排很久，飲料、水煙偏貴；1/19 排在 21:00 去，<a href="d0118.html#g-farsha">看介紹</a>。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Farsha%20mountain%20lounge&query_place_id=ChIJnSTrOz46UxQRUCvBd_dzKWU)
 
 </details>
