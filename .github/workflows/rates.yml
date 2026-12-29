@@ -38,6 +38,7 @@ jobs:
               out['bot'] = v
           except Exception as e:
               print('BOT parse failed:', repr(e))
+              print(open('head.txt').read()[:600]); print(open('bot.csv', encoding='utf-8', errors='replace').read()[:1200])
               try: out['bot'] = json.load(open('old.json'))['bot']
               except Exception: pass
           json.dump(out, open('rates.json', 'w'), ensure_ascii=False)
