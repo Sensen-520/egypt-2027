@@ -1,9 +1,8 @@
-# 每小時抓台灣銀行美金牌價和埃鎊市場匯率，存到 rates 分支的 rates.json，給 rate.html 用
+# 抓台灣銀行美金收盤牌價（FinMind 開放資料）和埃鎊市場匯率，存到 rates 分支的 rates.json，給 rate.html 用
 name: rates
 on:
   schedule:
-    - cron: '17 1-14 * * 1-5'
-    - cron: '17 1 * * 0,6'
+    - cron: '17 1,5,9,13 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -18,26 +17,21 @@ jobs:
     steps:
       - name: fetch
         run: |
-          curl -fsS --retry 3 -A 'Mozilla/5.0' -D head.txt -o bot.csv 'https://rate.bot.com.tw/xrt/flcsv/0/day' || echo 'bot failed'
+          curl -fsS --retry 3 -o bot.json "https://api.finmindtrade.com/api/v4/data?dataset=TaiwanExchangeRate&data_id=USD&start_date=$(date -u -d '14 days ago' +%F)" || echo 'bank rates failed'
           curl -fsS --retry 3 -o mid.json 'https://open.er-api.com/v6/latest/USD'
           curl -fsS -o old.json "https://raw.githubusercontent.com/${{ github.repository }}/rates/rates.json" || true
           python3 - <<'PY'
-          import json, re, datetime as D
+          import json, datetime as D
           tw = D.timezone(D.timedelta(hours=8))
           mid = json.load(open('mid.json'))
           t = D.datetime.fromtimestamp(mid['time_last_update_unix'], tw)
           out = {'egp': mid['rates']['EGP'], 'twd': mid['rates']['TWD'], 'egpDate': f'{t.month}/{t.day}'}
           try:
-              row = next(l for l in open('bot.csv', encoding='utf-8-sig').read().splitlines() if l.startswith('USD')).split(',')
-              b = row.index('本行買入'); s = row.index('本行賣出')
-              v = dict(cb=float(row[b+1]), sb=float(row[b+2]), cs=float(row[s+1]), ss=float(row[s+2]))
-              assert all(20 < x < 50 for x in v.values())
-              m = re.search(r'(\d{4})(\d\d)(\d\d)(\d\d)(\d\d)', open('head.txt').read().split('isposition', 1)[-1])
-              n = D.datetime.now(tw)
-              v['time'] = f'{int(m[2])}/{int(m[3])} {m[4]}:{m[5]}' if m else f'{n.month}/{n.day} {n:%H:%M}'
-              out['bot'] = v
+              rows = [r for r in json.load(open('bot.json'))['data'] if all(20 < r[k] < 50 for k in ('cash_buy', 'cash_sell', 'spot_buy', 'spot_sell'))]
+              r = max(rows, key=lambda r: r['date']); y, m, d = r['date'].split('-')
+              out['bot'] = dict(cb=r['cash_buy'], cs=r['cash_sell'], sb=r['spot_buy'], ss=r['spot_sell'], time=f'{int(m)}/{int(d)}')
           except Exception as e:
-              print('BOT parse failed:', repr(e))
+              print('bank rates failed:', repr(e))
               try: out['bot'] = json.load(open('old.json'))['bot']
               except Exception: pass
           json.dump(out, open('rates.json', 'w'), ensure_ascii=False)
