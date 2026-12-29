@@ -200,6 +200,7 @@ PAGES = [  # page id, file, nav label, source md, hero
     ('d0118', 'v2_d18', '1/17–1/19 潛水 AOW・沙姆', {'src': 'dh_d0118.jpg'}),
     ('d0120', 'v2_d20', '1/20 科普特開羅・洞穴教堂', W['cave'][0]),
     ('d0121', 'v2_d21', '1/21 回台灣', {'src': 'dh_d0121.jpg'}),
+    ('mind', 'v2_mind', '埃及旅遊應有的心態', None),
     ('valley', 'v2_valley', '帝王谷導覽', None),
     ('hotels', 'v2_hotels', '住宿', None),
     ('budget', 'v2_budget', '旅費預估', None),
@@ -414,6 +415,7 @@ ICONS = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true
 <symbol id="i-bus" viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="14" rx="2.5"/><path d="M4 11h16M7.5 17.5V20M16.5 17.5V20M8 14.3h.1M16 14.3h.1"/></symbol>
 <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 8.5h4l1.6-2.5h6.8L17 8.5h4V19H3Z"/><circle cx="12" cy="13.3" r="3.4"/></symbol>
 <symbol id="i-bed" viewBox="0 0 24 24"><path d="M2.5 19V6M2.5 15h19v4M21.5 15v-3.5a3 3 0 0 0-3-3H11V15"/><circle cx="6.8" cy="11.3" r="2"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5C5.5 16 3 12.6 3 9a4.6 4.6 0 0 1 9-1.5A4.6 4.6 0 0 1 21 9c0 3.6-2.5 7-9 11.5Z"/></symbol>
 <symbol id="i-coin" viewBox="0 0 24 24"><ellipse cx="9.5" cy="8" rx="6" ry="3"/><path d="M3.5 8v4c0 1.7 2.7 3 6 3s6-1.3 6-3V8"/><path d="M8.5 15.5v3c0 1.7 2.7 3 6 3s6-1.3 6-3v-4c0-1.6-2.4-2.9-5.5-3"/></symbol>
 <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6.5V12l3.5 2.2"/></symbol>
 <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-4.5 3.5V16H4Z"/><path d="M8 9.3h8M8 12.3h5"/></symbol>
@@ -440,7 +442,7 @@ def divider():
 
 # ---------------------------------------------------------------- page shell
 NAV = [('index', '首頁'), ('flights', '機票與航班'), ('weather', '天氣')] + [(p[0], p[2]) for p in PAGES if p[0] != 'valley']   # 帝王谷導覽只從 1/12 和景點導覽進去
-NAV_IC = {'index': 'pyr', 'flights': 'plane', 'weather': 'noon', 'valley': 'tomb', 'hotels': 'bed', 'budget': 'coin', 'tips': 'info', 'souvenirs': 'bag', 'arabic': 'chat', 'glance': 'pyr', 'hiero': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'clock', 'people': 'crown', 'guide': 'scarab', 'food': 'fork'}
+NAV_IC = {'index': 'pyr', 'flights': 'plane', 'weather': 'noon', 'mind': 'heart', 'valley': 'tomb', 'hotels': 'bed', 'budget': 'coin', 'tips': 'info', 'souvenirs': 'bag', 'arabic': 'chat', 'glance': 'pyr', 'hiero': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'clock', 'people': 'crown', 'guide': 'scarab', 'food': 'fork'}
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Sans+Egyptian+Hieroglyphs&family=Noto+Serif+TC:wght@600;900&display=swap">')
 
@@ -616,9 +618,9 @@ for d, wd, t, sleep, page in DAYS:
         rows += f'<a class="dc has" href="{page}.html" data-pid="{page}" data-date="{d}">{inner}<em>›</em></a>'
     else:
         rows += f'<div class="dc" data-date="{d}">{inner}<em class="soon">整理中</em></div>'
-gicons = {'valley': 'tomb', 'hotels': 'bed', 'budget': 'coin', 'tips': 'info', 'souvenirs': 'bag', 'arabic': 'chat', 'glance': 'pyr', 'hiero': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'clock', 'people': 'crown', 'guide': 'scarab', 'food': 'fork'}
-guides = f'<a class="guide" href="flights.html">{ic("plane")}<span>機票與航班</span></a><a class="guide" href="weather.html">{ic("noon")}<span>天氣與穿著</span></a>' + ''.join(
-    f'<a class="guide" href="{p[0]}.html" data-pid="{p[0]}">{ic(gicons[p[0]])}<span>{html.escape(p[2])}</span></a>' for p in PAGES if not p[0].startswith('d') and p[0] != 'valley')
+gicons = {'mind': 'heart', 'valley': 'tomb', 'hotels': 'bed', 'budget': 'coin', 'tips': 'info', 'souvenirs': 'bag', 'arabic': 'chat', 'glance': 'pyr', 'hiero': 'eye', 'symbols': 'ankh', 'gods': 'sun', 'timeline': 'clock', 'people': 'crown', 'guide': 'scarab', 'food': 'fork'}
+guides = f'<a class="guide" href="mind.html" data-pid="mind">{ic("heart")}<span>埃及旅遊應有的心態</span></a><a class="guide" href="flights.html">{ic("plane")}<span>機票與航班</span></a><a class="guide" href="weather.html">{ic("noon")}<span>天氣與穿著</span></a>' + ''.join(
+    f'<a class="guide" href="{p[0]}.html" data-pid="{p[0]}">{ic(gicons[p[0]])}<span>{html.escape(p[2])}</span></a>' for p in PAGES if not p[0].startswith('d') and p[0] not in ('valley', 'mind'))
 days_js = json.dumps([{'d': d, 'wd': wd, 't': t, 'p': page} for d, wd, t, sleep, page in DAYS], ensure_ascii=False)
 hero = W['giza'][0]
 import hashlib as _hh
