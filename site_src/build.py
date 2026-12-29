@@ -624,7 +624,6 @@ hero = W['giza'][0]
 import hashlib as _hh
 HERO_V = _hh.md5(open(f'{HERE}/hero.jpg','rb').read()).hexdigest()[:8]
 shutil.copy(f'{HERE}/hero.jpg', f'{OUT}/hero.jpg')
-for _f in ('rate.html','rate.webmanifest','rate_icon.png'): shutil.copy(f'{HERE}/{_f}', f'{OUT}/{_f}')   # 匯率換算
 index_body = f'''<div class="hero tall home" style="background-image:url('hero.jpg?v={HERO_V}')"><div class="hero-in">
 {ic("sun", "ic crest")}
 <p class="kicker">EGYPT · MMXXVII</p><h1>噗嚨共<br>勇闖埃及</h1>
@@ -690,7 +689,7 @@ print('search entries', len(SEARCH))
 pages = ['index.html', 'flights.html', 'weather.html'] + [f'{p[0]}.html' for p in PAGES]
 for _f in os.listdir(HERE):
     if (_f.startswith('dh_') and _f.endswith('.jpg')) or (_f.startswith('pl_') and _f.endswith('.svg')): shutil.copy(f'{HERE}/{_f}', f'{OUT}/{_f}')
-local_assets = [_f for _f in os.listdir(HERE) if _f.startswith(('dh_', 'hz_', 'gd_', 'pl_'))] + [f'hz_c_{_k}.svg' for _k in _hp.KINGS] + ['style.css', 'app.js', 'icon.png', 'rate.html', 'rate.webmanifest', 'rate_icon.png', 'hero.jpg', 'manifest.webmanifest', 'search.json', 'ovmap.jpg'] + [f'{_m}.jpg' for _m in ('asmap', 'smmap', 'phmap', 'gzmap', 'krmap', 'lxmap', 'htmap', 'dnmap', 'snmap', 'scmap', 'cpmap', 'kvmap', 'sxmap', 'sqmap', 'dzmap', 'gemmap', 'chmap', 'spmap', 'dsurmap', 'dsmap', 'cy_lx', 'cy_as', 'cy_hg', 'cy_dh', 'cy_sh', 'cy_cr') if os.path.exists(f'{HERE}/{_m}.jpg')] + [f'{v[1]}' for v in local.values()]
+local_assets = [_f for _f in os.listdir(HERE) if _f.startswith(('dh_', 'hz_', 'gd_', 'pl_'))] + [f'hz_c_{_k}.svg' for _k in _hp.KINGS] + ['style.css', 'app.js', 'icon.png', 'hero.jpg', 'manifest.webmanifest', 'search.json', 'ovmap.jpg'] + [f'{_m}.jpg' for _m in ('asmap', 'smmap', 'phmap', 'gzmap', 'krmap', 'lxmap', 'htmap', 'dnmap', 'snmap', 'scmap', 'cpmap', 'kvmap', 'sxmap', 'sqmap', 'dzmap', 'gemmap', 'chmap', 'spmap', 'dsurmap', 'dsmap', 'cy_lx', 'cy_as', 'cy_hg', 'cy_dh', 'cy_sh', 'cy_cr') if os.path.exists(f'{HERE}/{_m}.jpg')] + [f'{v[1]}' for v in local.values()]
 remote_imgs = sorted(set(s for s in all_photos + sorted(PH_USED) + list(json.load(open(f'{HERE}/gods_img.json')).values()) + [W['giza'][0]['src'], W['gem'][0]['src'], W['cave'][0]['src']] if s.startswith('http')))
 ver = hashlib.md5(''.join(open(f'{OUT}/{p}', encoding='utf-8').read() for p in pages).encode()
                   + open(f'{HERE}/app.js', 'rb').read() + open(f'{HERE}/style.css', 'rb').read() + open(f'{HERE}/sw.js', 'rb').read()
