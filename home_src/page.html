@@ -6,15 +6,16 @@
 <meta name="apple-mobile-web-app-title" content="埃及旅行">
 <style>
 :root{color-scheme:light;--bg:#fdf8ec;--ink:#221b12;--sub:#5b4e3c;--blue:#12466b;--line:#d9ccb0;--card:#fff;--red:#a8321c}
-html{font-size:24px;-webkit-text-size-adjust:100%}html[data-z="1"]{font-size:28px}html[data-z="2"]{font-size:33px}
+html{--k:1;font-size:calc(var(--s,28)*var(--k)*1px);-webkit-text-size-adjust:100%}
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.7 "PingFang TC","Noto Sans TC",system-ui,sans-serif}
 button,a.b{font:inherit;font-weight:700;cursor:pointer;border-radius:16px;min-height:64px;padding:.45rem .9rem;border:3px solid var(--blue);background:#fff;color:var(--blue);line-height:1.3}
 button.p{background:var(--blue);color:#fff}button:disabled{opacity:.35}
 button:focus-visible,a:focus-visible{outline:5px solid #e0a100;outline-offset:3px}
 main{max-width:1180px;margin:0 auto;padding:18px 24px 150px}
-.top{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap;margin-bottom:14px}
-h1{font-size:1.75rem;line-height:1.3;margin:.2rem 0 .4rem;text-wrap:balance}h2{font-size:1.4rem;line-height:1.35;margin:0 0 .3rem}
+.top{display:flex;gap:10px;align-items:center;justify-content:flex-end;margin-bottom:14px;font-size:min(1rem,30px,5vw);font-weight:700}.top button{font-size:1em;padding:.4em .8em;white-space:nowrap}.top span{white-space:nowrap}
+html.xl .list button{grid-template-columns:1fr;gap:2px}html.xl .list b small{display:inline;margin-left:.5em}
+h1{font-size:min(1.75rem,14vw);line-height:1.3;margin:.2rem 0 .4rem;text-wrap:balance}h2{font-size:min(1.4rem,13.4vw);line-height:1.35;margin:0 0 .3rem}
 .hero{width:100%;height:auto;max-height:42vh;object-fit:cover;border-radius:20px;display:block}
 .now{background:var(--card);border:3px solid var(--blue);border-radius:20px;padding:20px 24px;margin:20px 0}
 .now p{margin:.2rem 0}.big{font-size:1.5rem;font-weight:700;color:var(--red);line-height:1.4}.now button{margin-top:14px;width:100%}
@@ -32,19 +33,19 @@ h1{font-size:1.75rem;line-height:1.3;margin:.2rem 0 .4rem;text-wrap:balance}h2{f
 .it .ph{display:block;width:100%;padding:0;border:0;border-radius:0;background:#e9dfc8;min-height:0}
 .it img{display:block;width:100%;height:auto;max-height:62vh;object-fit:cover}.it .tx{padding:18px 24px 22px}.it p{margin:0}
 nav{position:fixed;left:0;right:0;bottom:0;background:#fffdf6;border-top:3px solid var(--line);padding:12px 18px calc(12px + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;z-index:5}
-nav button{padding:.4rem .2rem}
+nav button{padding:.4rem .2rem;font-size:min(1rem,34px,5.4vw)}
 .view{position:fixed;inset:0;background:#000;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px}
 .view img{max-width:100%;flex:1;min-height:0;object-fit:contain}.view button{margin-top:12px;min-width:60%}
 .cr{color:var(--sub);font-size:.7rem;line-height:1.6;margin-top:40px}
-@media(min-width:1000px) and (orientation:landscape){.it.two{display:grid;grid-template-columns:1.15fr 1fr;align-items:center}.it.two img{max-height:none;aspect-ratio:4/3;height:100%}.list{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){html{font-size:20px}html[data-z="1"]{font-size:23px}html[data-z="2"]{font-size:26px}main{padding:14px 14px 130px}nav{gap:8px;padding-left:10px;padding-right:10px}.list button{grid-template-columns:4.4rem 1fr}}
+@media(min-width:1000px) and (orientation:landscape){html:not(.xl) .it.two{display:grid;grid-template-columns:1.15fr 1fr;align-items:center}html:not(.xl) .it.two img{max-height:none;aspect-ratio:4/3;height:100%}html:not(.xl) .list{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){html{--k:.8}main{padding:14px 14px 130px}nav{gap:8px;padding-left:10px;padding-right:10px}.list button{grid-template-columns:4.4rem 1fr}}
 @media(prefers-reduced-motion:no-preference){.pin.on{animation:p 2s ease-in-out infinite}@keyframes p{50%{transform:translate(-50%,-50%) scale(1.12)}}}
 </style></head><body>
 <main id="m"></main><nav id="n" hidden></nav>
 <div class="view" id="v" role="dialog" aria-modal="true" aria-label="大照片" hidden><img alt=""><button type="button">關閉照片</button></div>
 <script>var D=__DATA__;
 (function(){
-var $=function(i){return document.getElementById(i)},M=$('m'),N=$('n'),V=$('v'),days=D.days,WD='日一二三四五六',K='egypt-home-size',timer,seq=0;
+var $=function(i){return document.getElementById(i)},M=$('m'),N=$('n'),V=$('v'),days=D.days,WD='日一二三四五六',K='egypt-home-size2',timer,seq=0;
 function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 function md(d){return +d.slice(5,7)+' 月 '+ +d.slice(8)+' 日'}
 function wd(d){return'星期'+WD[new Date(d+'T00:00:00Z').getUTCDay()]}
@@ -55,7 +56,9 @@ function clock(){var h=+part('Africa/Cairo',{hour:'2-digit',hourCycle:'h23'}),mi
  return(h<5?'半夜 ':h<11?'早上 ':h<13?'中午 ':h<18?'下午 ':'晚上 ')+(h%12||12)+' 點 '+ +mi+' 分'}
 function idx(){for(var i=0;i<days.length;i++)if(days[i].d===today())return i;return -1}
 function map(at){return'<div class="map"><img src="ovmap.jpg" alt="埃及地圖">'+Object.keys(D.pin).filter(function(k){return k!=='valley'}).map(function(k){var p=D.pin[k];return'<span class="pin'+(k===at?' on':'')+'" style="left:'+Math.min(p[1],k==='dahab'?88:99)+'%;top:'+(p[2]+(k==='dahab'?3:0))+'%">'+p[0]+'</span>'}).join('')+'</div>'}
-function sizeBtn(){var z=+(document.documentElement.dataset.z||0);return'<button type="button" id="sz">'+(z<2?'字再大一點':'字變回原來')+'</button>'}
+var S=[20,24,28,33,39,46,54,62],Z=2;
+function sizeBtn(){return'<span>字的大小</span><button type="button" data-sz="-1">小一點</button><button type="button" data-sz="1">大一點</button>'}
+function size(){var h=document.documentElement;h.style.setProperty('--s',S[Z]);h.classList.toggle('xl',Z>4);[].forEach.call(document.querySelectorAll('[data-sz]'),function(b){b.disabled=b.dataset.sz<0?!Z:Z===S.length-1})}
 function wx(d){if(!d.w)return;var me=++seq,el=$('wx');el.textContent='天氣：大約 '+d.w.l+' 到 '+d.w.h+' 度';
  if(d.d!==today())return;
  fetch('https://api.open-meteo.com/v1/forecast?latitude='+d.w.la+'&longitude='+d.w.lo+'&current=temperature_2m').then(function(r){return r.json()}).then(function(j){if(me===seq&&$('wx'))$('wx').textContent='那邊現在 '+Math.round(j.current.temperature_2m)+' 度'}).catch(function(){})}
@@ -75,17 +78,17 @@ function day(k){var d=days[k-1];
  N.innerHTML='<button type="button" data-go="'+(k-1)+'"'+(k<2?' disabled':'')+'>前一天</button><button type="button" data-go="0">回首頁</button><button type="button" class="p" data-go="'+(k+1)+'"'+(k>=days.length?' disabled':'')+'>後一天</button>';
  N.hidden=false;document.title=md(d.d)+' '+d.t;wx(d)}
 function cur(){var k=+location.hash.slice(1);return k>=1&&k<=days.length?Math.floor(k):0}
-function route(keep){V.hidden=true;var k=cur(),y=scrollY;k?day(k):home();tick();scrollTo(0,keep?y:0)}
+function route(keep){V.hidden=true;var k=cur(),y=scrollY;k?day(k):home();size();tick();scrollTo(0,keep?y:0)}
 function tick(){var c=$('ck');if(c)c.textContent='埃及現在是'+clock()}
 document.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
  if(b.dataset.go!==undefined){location.hash=+b.dataset.go?b.dataset.go:'';}
- else if(b.id==='sz'){var z=((+document.documentElement.dataset.z||0)+1)%3;document.documentElement.dataset.z=z;try{localStorage.setItem(K,z)}catch(x){}route(true)}
+ else if(b.dataset.sz){Z=Math.max(0,Math.min(S.length-1,Z+ +b.dataset.sz));try{localStorage.setItem(K,Z)}catch(x){}size()}
  else if(b.dataset.ph){var x=days[cur()-1].i[+b.dataset.ph],im=V.querySelector('img');im.src=x.s;im.alt=x.h;V.hidden=false;V.querySelector('button').focus()}
  else if(V.contains(b))V.hidden=true});
 V.addEventListener('click',function(e){if(e.target!==V.querySelector('button'))V.hidden=true});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')V.hidden=true});
 addEventListener('hashchange',function(){route()});
-try{document.documentElement.dataset.z=localStorage.getItem(K)||0}catch(x){}
+try{var sv=localStorage.getItem(K);if(sv!==null&&S[+sv])Z=+sv}catch(x){}
 var last=today();setInterval(function(){tick();if(today()!==last){last=today();if(!cur())route(true)}},20000);
 route()})();
 </script></body></html>
