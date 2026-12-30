@@ -38,7 +38,9 @@ for d, title, place, wx, sleep, items in DAYS:
     days.append(dict(d=d, t=title, p=place, sl=sleep, at=AT[d], i=out, w=dict(la=c['lat'], lo=c['lon'], h=round(c['hi']), l=round(c['lo'])) if c else None))
 loc('ovmap.jpg'); im = Image.open(f'{SITE}/hero.jpg').convert('RGB'); W, H = im.size
 im.crop((0, int(H*.42), W, int(H*.86))).save(f'{OUT}/top.jpg', quality=86); shutil.copy(f'{SITE}/icon.png', f'{OUT}/icon.png')
-data = json.dumps(dict(days=days, pin=PIN, cred=creds), ensure_ascii=False).replace('</', '<\\/')
+# 照片授權要求註明作者：頁面上不顯示，另存一份文字檔
+open(f'{OUT}/credits.txt', 'w').write('照片來源（Wikimedia Commons）\n' + '\n'.join(f'{a}：{b}' for a, b in creds) + '\n天氣：Open-Meteo\n')
+data = json.dumps(dict(days=days, pin=PIN), ensure_ascii=False).replace('</', '<\\/')
 open(f'{OUT}/index.html', 'w').write(open(f'{HERE}/page.html').read().replace('__DATA__', data))
 open(f'{OUT}/manifest.webmanifest', 'w').write(json.dumps(dict(id='./', name='埃及旅行', short_name='埃及旅行', start_url='./', scope='./', display='standalone', background_color='#fdf8ec', theme_color='#fdf8ec', icons=[dict(src='icon.png', sizes='512x512', type='image/png')]), ensure_ascii=False))
 print(len(days), 'days', len(used), 'local', len(creds), 'credits')
