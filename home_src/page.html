@@ -83,7 +83,7 @@ function home(){
 function day(k){var d=days[k-1];
  M.innerHTML='<div class="top">'+sizeBtn()+'</div><p style="margin:0;color:var(--sub);font-weight:700">第 '+k+' 天・'+md(d.d)+' '+wd(d.d)+'</p><h1>'+d.t+'</h1><ul class="facts"><li>地點：'+d.p+'</li>'+(d.w?'<li id="wx"></li>':'')+'<li>晚上住：'+d.sl+'</li></ul>'+(FLY[d.d]?'<div class="fly">'+fly(d.d)+'</div>':'')+
  d.i.map(function(x,i){return'<section class="it'+(x.s?' two':'')+'">'+(x.s?'<button type="button" class="ph" data-ph="'+i+'" aria-label="把照片放大：'+x.h+'"><img src="'+x.s.replace(/"/g,'&quot;')+'" alt="'+x.h+'"'+(i?' loading="lazy"':'')+'></button>':'')+'<div class="tx"><h2>'+x.h+'</h2><p>'+x.t+'</p></div></section>'}).join('')+
- (d.at?'<h2 style="margin-top:36px">在地圖上的這裡</h2>'+map(d.at,1):'');
+ '';
  N.innerHTML='<button type="button" data-go="'+(k-1)+'"'+(k<2?' disabled':'')+'>前一天</button><button type="button" data-go="0">回首頁</button><button type="button" class="p" data-go="'+(k+1)+'"'+(k>=days.length?' disabled':'')+'>後一天</button>';
  N.hidden=false;document.title=md(d.d)+' '+d.t;wx(d)}
 function cur(){var k=+location.hash.slice(1);return k>=1&&k<=days.length?Math.floor(k):0}
