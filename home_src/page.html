@@ -69,7 +69,7 @@ function size(){var h=document.documentElement;h.style.setProperty('--s',S[Z]);h
 function wx(d){if(!d.w)return;var me=++seq,el=$('wx');el.textContent='天氣：大約 '+d.w.l+' 到 '+d.w.h+' 度';
  if(d.d!==today())return;
  fetch('https://api.open-meteo.com/v1/forecast?latitude='+d.w.la+'&longitude='+d.w.lo+'&current=temperature_2m').then(function(r){return r.json()}).then(function(j){if(me===seq&&$('wx'))$('wx').textContent='那邊現在 '+Math.round(j.current.temperature_2m)+' 度'}).catch(function(){})}
-var FLY={'2027-01-04':['出發','傍晚 6 點 40 分','從桃園機場起飛'],'2027-01-05':['到埃及','早上 5 點 10 分','到開羅機場（台灣時間中午 11 點 10 分）'],'2027-01-21':['離開埃及','下午 2 點 05 分','從開羅機場起飛（台灣時間晚上 8 點 05 分）'],'2027-01-22':['回到台灣','早上 9 點','到桃園機場']};
+var FLY={'2027-01-04':['出發','傍晚 6 點 40 分','從桃園機場起飛'],'2027-01-05':['到埃及','早上 4 點 50 分','到開羅機場（台灣時間早上 10 點 50 分）'],'2027-01-21':['離開埃及','下午 1 點 50 分','從開羅機場起飛（台灣時間晚上 7 點 50 分）'],'2027-01-22':['回到台灣','早上 9 點','到桃園機場']};
 function fly(d,full){var f=FLY[d];return f?'<div>'+f[0]+(full?'：'+md(d)+' '+wd(d):'')+'<b>'+f[1]+'</b>'+f[2]+'</div>':''}
 function home(){
  var i=idx(),t=today(),h='<div class="top">'+sizeBtn()+'</div><img class="hero" src="top.jpg" alt="金字塔和駱駝隊"><h1>他們去埃及旅行</h1><section class="now">';
