@@ -13,7 +13,8 @@ button,a.b{font:inherit;font-weight:700;cursor:pointer;border-radius:16px;min-he
 button.p{background:var(--blue);color:#fff}button:disabled{opacity:.35}
 button:focus-visible,a:focus-visible{outline:5px solid #e0a100;outline-offset:3px}
 main{max-width:1180px;margin:0 auto;padding:18px 24px 150px}
-.top{display:flex;gap:10px;align-items:center;justify-content:flex-end;margin-bottom:14px;font-size:min(1rem,30px,5vw);font-weight:700}.top button{font-size:1em;padding:.4em .8em;white-space:nowrap}.top span{white-space:nowrap}
+.top{display:flex;gap:10px;align-items:center;justify-content:flex-end;margin-bottom:14px;font-size:min(1rem,30px,5vw);font-weight:700}.top button{font-size:1em;padding:.4em .8em;white-space:nowrap}.top span{white-space:nowrap;padding-left:.4em}
+.top{position:sticky;top:calc(8px + env(safe-area-inset-top));z-index:6;width:max-content;max-width:100%;margin-left:auto;background:#fffdf6;border:2px solid var(--line);border-radius:20px;padding:6px;box-shadow:0 4px 14px rgba(60,40,10,.22)}.top button{min-height:56px}
 html.xl .list button{grid-template-columns:1fr;gap:2px}html.xl .list b small{display:inline;margin-left:.5em}
 h1{font-size:min(1.75rem,14vw);line-height:1.3;margin:.2rem 0 .4rem;text-wrap:balance}h2{font-size:min(1.4rem,13.4vw);line-height:1.35;margin:0 0 .3rem}
 .hero{width:100%;height:auto;max-height:42vh;object-fit:cover;border-radius:20px;display:block}
@@ -90,7 +91,9 @@ function route(keep){V.hidden=true;var k=cur(),y=scrollY;k?day(k):home();size();
 function tick(){var c=$('ck');if(c)c.textContent='埃及現在是'+clock()}
 document.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
  if(b.dataset.go!==undefined){location.hash=+b.dataset.go?b.dataset.go:'';}
- else if(b.dataset.sz){Z=Math.max(0,Math.min(S.length-1,Z+ +b.dataset.sz));try{localStorage.setItem(K,Z)}catch(x){}size()}
+ else if(b.dataset.sz){var y0=innerHeight*.3,a=scrollY>60&&[].filter.call(M.querySelectorAll('h1,h2,p,img,.list button,.fly div'),function(e){return e.getBoundingClientRect().bottom>y0})[0],g=a&&a.getBoundingClientRect(),q0=g&&Math.max(0,(y0-g.top)/g.height);
+  Z=Math.max(0,Math.min(S.length-1,Z+ +b.dataset.sz));try{localStorage.setItem(K,Z)}catch(x){}size();
+  if(a){var g2=a.getBoundingClientRect();scrollBy(0,g.top<y0?g2.top+q0*g2.height-y0:g2.top-g.top)}}
  else if(b.dataset.ph){var x=days[cur()-1].i[+b.dataset.ph],im=V.querySelector('img');im.src=x.s;im.alt=x.h;V.hidden=false;V.querySelector('button').focus()}
  else if(V.contains(b))V.hidden=true});
 V.addEventListener('click',function(e){if(e.target!==V.querySelector('button'))V.hidden=true});
