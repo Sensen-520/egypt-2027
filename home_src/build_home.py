@@ -2,7 +2,7 @@
 import re, sys, os, json, html, ast, shutil, glob
 from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__)); SITE, OUT = sys.argv[1:3]
-sys.path.insert(0, HERE); from content import DAYS
+sys.path.insert(0, HERE); from content import DAYS; from photos import P
 os.makedirs(OUT, exist_ok=True)
 src = open(f'{HERE}/../site_src/build.py').read()
 m = re.search(r'^CLIMATE = (\{.*?^\})', src, re.S | re.M); CL = {k: dict(lat=float(a), lon=float(b), hi=float(c), lo=float(d)) for k, a, b, c, d in re.findall(r"'(\w+)':\s*dict\(n='[^']*', lat=([\d.]+), lon=([\d.]+), hi=([\d.]+), lo=([\d.]+)", m[1])}
@@ -27,6 +27,7 @@ for d, title, place, wx, sleep, items in DAYS:
     out = []
     for key, h, t in items:
         if not key: s = ''
+        elif key[0] == '@': s, c = P[key[1:]]; creds.append((h, c))
         elif key.endswith('.jpg'): s = loc(key)
         else:
             hit = [v for k, v in figs.items() if key in k]; assert hit, key
