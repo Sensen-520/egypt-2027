@@ -11,3 +11,5 @@
 - 建置指令：TABS_DIR=src/tabs PREV_SITE=<舊網站資料夾> python3 src/site_src/build.py（PREV_SITE 用來沿用舊網站裡的自拍照片，找不到 .tmp_claude 原圖時用）
 - 鳥瞰圖：asmap/phmap/smmap/gzmap/krmap/lxmap（盧克索神廟）/htmap（哈特謝普蘇特）/dnmap（丹德拉）.jpg
 - 墓室平面圖：site_src/plans.py 產生 site_src/pl_*.svg（改圖後重跑）
+
+長輩版（/home/）：改 home_src/content.py，跑 python3 home_src/build_home.py <已建好的網站> <main 分支>/home，再推 main。
