@@ -2,7 +2,7 @@
 
 都是 4 個人一起住。1/19 沙姆是用 **Airbnb** 訂的，其他全部用 **Booking.com**，每晚 2 間房，可以免費取消（期限見下面）。
 
-<p class="cash-total"><b>住宿總共約 4.5 萬台幣</b><span>4 個人平分，每人約 1.1 萬台幣。1/19 的 Airbnb 已經付清；Booking.com 會自動向信用卡收費，加上刷卡手續費，實際金額以帳單為準。</span></p>
+<p class="cash-total"><b>住宿總共約 4.5 萬台幣</b><span>4 個人平分，每人約 1.1 萬台幣。1/19 的 Airbnb 已經付清；1/20 的 Heaven Hostel 要到現場刷卡；其他由 Booking.com 自動向信用卡收費，加上刷卡手續費，實際金額以帳單為準。</span></p>
 
 **⚠️ 免費取消快到期：** Redcon Suites 到 2026/12/29、Beit Reihana 到 2027/1/8，之後取消要付費。
 
@@ -64,12 +64,12 @@
 - **退房**：1/11（一）11:00 前
 - **地址**：3VHM+WH, Sheyakhah Oula, Aswan（尼羅河東岸，老瀑布飯店南邊的河邊，努比亞博物館附近）　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Go%20Inn%20Backpackers&query_place_id=ChIJ4wDjDadkNhQRQpzly5KwqzI)
 - **電話**：+20 12 27952197
-- **早餐**：訂單上沒寫含早餐，網友說早餐清晨就有
+- **早餐**：要另外付，每人每天 2 美金；網友說清晨就有
 - **免費取消到**：2027/1/6 23:59
 
 **提醒**
 
-- 1/9 晚上 20:25 才落地亞斯文，入住會比較晚，可以先跟住宿說。
+- 1/9 晚上 20:30 才落地亞斯文，入住會比較晚，可以先跟住宿說。
 - 網友說叫車司機常找不到位置，先傳 Google 地圖給司機或請住宿幫忙。
 - 1/10 凌晨去阿布辛貝，可以問住宿能不能準備早餐盒。
 - 可以直接走到尼羅河邊，住宿有獨木舟可以租。
@@ -102,7 +102,8 @@
 - **入住**：1/13（三）14:00–23:30
 - **退房**：1/14（四）10:00–11:30
 - **地址**：Sheraton Road, Hurghada　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Redcon%20Suites&query_place_id=ChIJ4QLl3gGHUhQRX7fmAa2_5Cc)
-- **電話**：+20 10 00099133
+- **電話**：+20 10 68827791
+- **押金**：入住時付 50 美金現金，退房檢查完會退；要出示護照和信用卡
 - **早餐**：訂單上沒寫含早餐
 - **免費取消到**：2026/12/29 23:59
 
@@ -118,7 +119,7 @@
 ### Beit Reihana
 
 - **入住**：1/14（四）13:00–18:00　⚠️ 我們傍晚才到，**要先跟住宿說會晚到**（Booking.com App 裡可以直接傳訊息）
-- **1/14 接車**：沙姆機場到達哈布，飯店協助叫車，4 人一台車共 42 美金（每人 10.5 美金），付美金現金
+- **1/14 接車**：沙姆機場到達哈布，飯店協助叫車，4 人一台車共 42 美金（每人 10.5 美金）。司機會拿寫著名字的紙在機場等；**車錢不要付給司機**，到飯店再付美金現金給助理 Ahmed
 - **退房**：1/19（二）08:00–11:00
 - **地址**：El Fanar Street, Dahab（Lighthouse 燈塔區）　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Beit%20Reihana%20Dahab&query_place_id=ChIJDdYWHABLqxURvyUClJfX_LY)
 - **電話**：+20 10 26862748
@@ -161,6 +162,7 @@
 - **退房**：1/21（四）07:00–11:00
 - **地址**：41 Noubar St, Abdeen（開羅市中心）　[Google 地圖](https://www.google.com/maps/search/?api=1&query=Heaven%20Hostel&query_place_id=ChIJ71AvFxJBWBQRu1JKdjX9uGY)
 - **電話**：+20 2 27931700
+- **付款**：到現場刷卡付 101.43 美金（Visa 或 Mastercard），不收現金；帶訂房時用的那張信用卡
 - **早餐**：免費早餐
 - **免費取消到**：2027/1/20 18:00
 

@@ -108,8 +108,8 @@ Go Inn 在尼羅河東岸南邊（老瀑布飯店、努比亞博物館附近）�
 
 Redcon Suites 在 Sheraton Road，這幾家都在附近。
 
-- **Granada Restaurant & Pub**｜⭐ 4.6（5,497 則評論）：評論數最多，什麼都有，適合一群人。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Granada%20Restaurant%20Hurghada&query_place_id=ChIJ4XgCg_uGUhQRA7H0j1O9lwc)
-- **🏆 Moby Dick**｜⭐ 4.7（3,491 則評論）｜偏貴：洪加達評論最多的餐廳，TripAdvisor 4.9 分；招牌是**駱駝排**，也有海鮮。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Moby%20Dick%20Restaurant%20Hurghada&query_place_id=ChIJQ4FCLrGHUhQRN9xXOAZyB40)
+- **Granada Restaurant & Pub**｜⭐ 4.6（5,497 則評論）：什麼都有，適合一群人。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Granada%20Restaurant%20Hurghada&query_place_id=ChIJ4XgCg_uGUhQRA7H0j1O9lwc)
+- **🏆 Moby Dick**｜⭐ 4.7（3,491 則評論）｜偏貴：TripAdvisor 4.9 分；招牌是**駱駝排**，也有海鮮。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Moby%20Dick%20Restaurant%20Hurghada&query_place_id=ChIJQ4FCLrGHUhQRN9xXOAZyB40)
 - **Charly's Hot Stone Steak**｜⭐ 4.7（1,028 則評論）｜偏貴：石板牛排，自己在熱石板上煎。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Charly%27s%20Hot%20Stone%20Steak%20Hurghada&query_place_id=ChIJva7IAamHUhQR8HUwuURYN0U)
 - **Villa 95 Lounge**｜⭐ 4.5（293 則評論）｜中等價位：安靜的花園餐廳。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Villa%2095%20Lounge%20Hurghada&query_place_id=ChIJ0SxLYoeHUhQR-21e80hgFWE)
 - **Shawa's Bro**｜⭐ 4.8（171 則評論）｜中等價位：沙威瑪小店，便宜快速。 [Google 地圖](https://www.google.com/maps/search/?api=1&query=Shawa%27s%20Bro%20Hurghada&query_place_id=ChIJU8XJTqCHUhQRDswlVfQhgLk)
