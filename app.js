@@ -154,22 +154,53 @@
     function wd(d) { return '日一二三四五六'.charAt(new Date(d + 'T12:00:00Z').getUTCDay()); }
     function cairo() {
       var p = {};
-      new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' })
+      new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
         .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
-      return { d: p.year + '-' + p.month + '-' + p.day, h: +p.hour };
+      return { d: p.year + '-' + p.month + '-' + p.day, h: +p.hour + p.minute / 60 };
     }
-    function grid(f, avg, now) {
-      var out = '';
-      ['凌晨', '上午', '下午', '晚上'].forEach(function (lab, r) {
-        out += '<i class="wxl">' + lab + '</i>';
-        for (var i = r * 6; i < r * 6 + 6; i++) {
-          var x = f && f.h[i], t = x ? x[0] : avg[i];
-          out += '<span class="wxc' + (now < 0 ? '' : i === now ? ' wxnow' : i < now ? ' wxgone' : '') + '" style="--c:' + tint(t) + '"><small>' + i + '點</small><span>' +
-            (x ? svg(sky(x[1], x[3])) : '') + '<b>' + Math.round(t) + '°</b></span>' + (x && x[2] >= 20 ? '<u>' + x[2] + '%</u>' : '') + '</span>';
+    // smooth line through the hours that never swings past a real value
+    function curve(P) {
+      var n = P.length, d = [], m = [], i, s = 'M' + P[0][0].toFixed(1) + ' ' + P[0][1].toFixed(1);
+      for (i = 0; i < n - 1; i++) d.push((P[i + 1][1] - P[i][1]) / (P[i + 1][0] - P[i][0]));
+      for (i = 0; i < n; i++) m.push(i === 0 ? d[0] : i === n - 1 ? d[n - 2] : d[i - 1] * d[i] <= 0 ? 0 : 2 * d[i - 1] * d[i] / (d[i - 1] + d[i]));
+      for (i = 0; i < n - 1; i++) {
+        var h = (P[i + 1][0] - P[i][0]) / 3;
+        s += 'C' + [P[i][0] + h, P[i][1] + m[i] * h, P[i + 1][0] - h, P[i + 1][1] - m[i + 1] * h, P[i + 1][0], P[i + 1][1]].map(function (v) { return v.toFixed(1); }).join(' ');
+      }
+      return s;
+    }
+    // the whole day as one picture, labelled every 3 hours; h = null draws the January average, which has no sky icons
+    var uid = 0;
+    function chart(T, h, now, W) {
+      var up = h ? 0 : 32, px = 15, st = (W - px * 2) / 23, top = 62 - up, bot = 116 - up, base = 150 - up, H = 176 - up, id = 'wx' + (++uid), o = '', i;
+      var lo = Math.min.apply(null, T), R = Math.max(Math.max.apply(null, T) - lo, 8);
+      var X = function (n) { return +(px + st * n).toFixed(1); }, Y = function (t) { return +(bot - (t - lo) / R * (bot - top)).toFixed(1); };
+      var line = curve(T.map(function (t, n) { return [X(n), Y(t)]; }));
+      o += '<defs><linearGradient id="' + id + 'a" gradientUnits="userSpaceOnUse" x1="' + X(0) + '" x2="' + X(23) + '">' +
+        T.map(function (t, n) { return '<stop offset="' + (n / 23).toFixed(3) + '" stop-color="rgb(' + tint(t) + ')"/>'; }).join('') + '</linearGradient>' +
+        '<linearGradient id="' + id + 'b" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>' +
+        '<mask id="' + id + 'm" maskUnits="userSpaceOnUse" x="0" y="0" width="' + W + '" height="' + H + '"><rect y="' + (top - 4) + '" width="' + W + '" height="' + (base - top + 4) + '" fill="url(#' + id + 'b)"/></mask></defs>' +
+        '<path d="' + line + 'L' + X(23) + ' ' + base + 'L' + X(0) + ' ' + base + 'Z" fill="url(#' + id + 'a)" opacity=".38" mask="url(#' + id + 'm)"/>';
+      for (i = 0; i < 24; i += 3) o += '<line x1="' + X(i) + '" x2="' + X(i) + '" y1="' + (Y(T[i]) + 5) + '" y2="' + base + '" stroke="rgb(' + tint(T[i]) + ')" stroke-width="1.2" opacity=".55"/>';
+      o += '<path d="' + line + '" fill="none" stroke="url(#' + id + 'a)" stroke-width="2.6" stroke-linecap="round"/>';
+      for (i = 0; i < 24; i += 3) {
+        if (h) {
+          var part = h.slice(i, i + 3), wet = part.filter(function (x) { return x[1] >= 51; })[0], p = Math.max.apply(null, part.map(function (x) { return x[2] || 0; }));
+          o += '<svg class="ci" x="' + (X(i) - 10) + '" y="2" width="20" height="20" viewBox="0 0 24 24"><use href="#i-' + sky((wet || part[0])[1], part[0][3]) + '"/></svg>' +
+            (p >= 20 ? '<text class="cr" x="' + X(i) + '" y="35">' + p + '%</text>' : '');
         }
-      });
-      return '<div class="wxg">' + out + '</div>';
+        o += '<circle cx="' + X(i) + '" cy="' + Y(T[i]) + '" r="3.4" fill="#12152a" stroke="rgb(' + tint(T[i]) + ')" stroke-width="2"/>' +
+          '<text class="ct" x="' + X(i) + '" y="' + (Y(T[i]) - 10) + '">' + Math.round(T[i]) + '°</text><text class="ch" x="' + X(i) + '" y="' + (base + 20) + '">' + i + '點</text>';
+      }
+      if (now >= 0) {
+        var n0 = Math.min(now, 23), t0 = at(T, now);
+        o += '<line x1="' + X(n0) + '" x2="' + X(n0) + '" y1="' + Y(t0) + '" y2="' + base + '" stroke="#f1d27a" stroke-width="2"/><circle cx="' + X(n0) + '" cy="' + Y(t0) + '" r="5.5" fill="#f1d27a" stroke="#12152a" stroke-width="2"/>';
+      }
+      o += '<g class="cur" style="display:none"><line y2="' + base + '" stroke="#fff3d6" stroke-width="1.5"/><circle r="5" fill="#fff3d6" stroke="#12152a" stroke-width="2"/></g>';
+      var say = [0, 3, 6, 9, 12, 15, 18, 21].map(function (n) { return n + ' 點 ' + Math.round(T[n]) + ' 度'; }).join('，');
+      return { T: T, h: h, W: W, px: px, st: st, X: X, Y: Y, html: '<div class="wxv"><svg width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + say + '">' + o + '</svg><div class="wxbub" hidden></div></div>' };
     }
+    function at(T, now) { var n = Math.floor(now); return n >= 23 ? T[23] : T[n] + (T[n + 1] - T[n]) * (now - n); }
     function pills(cls, items, on, label) {
       return '<div class="wxp ' + cls + '">' + items.map(function (v) {
         return '<button type="button" data-v="' + v + '" aria-pressed="' + (v === on) + '">' + label(v) + '</button>';
@@ -185,11 +216,13 @@
       var tag = '<em class="wx-tag' + (f ? ' live">即時預報' : '">一月平均') + '</em>';
       var date = days.length > 1 ? '' : '<b class="wxday">' + md(d) + '（' + wd(d) + '）</b>';
       var windAt = f ? f.h.reduce(function (m, x, i) { return x[4] > f.h[m][4] ? i : m; }, 0) : 0;
-      el.querySelector('.wx-hrs').innerHTML = (head ? '<div class="wxh">' + head + tag + '</div>' : '') +
+      var box = el.querySelector('.wx-hrs'), today = d === now.d, T = f ? f.h.map(function (x) { return x[0]; }) : c.h;
+      var ch = chart(T, f ? f.h : null, today ? now.h : -1, Math.max(220, box.clientWidth));
+      box.innerHTML = (head ? '<div class="wxh">' + head + tag + '</div>' : '') +
         (days.length > 1 ? pills('day', days, d, function (x) { return md(x) + '<small>' + wd(x) + '</small>'; }) : '') +
         '<div class="wxs"><p>' + date + (f ? '<span>' + word(f.h) + '</span>' : '<span>預報還沒出來</span>') + temp + (page ? tag : '') + '</p>' +
-        (f ? '<p class="wxr">降雨 ' + (f.p == null ? '–' : f.p + '%') + '　風最大 ' + Math.round(f.w) + ' km/h（' + windAt + ' 點）</p>' : '') + '</div>' +
-        grid(f, c.h, d === now.d ? now.h : -1);
+        (f ? '<p class="wxr">' + (today ? '<b>現在 ' + Math.round(at(T, now.h)) + '°</b>' : '') + '<span>降雨 ' + (f.p == null ? '–' : f.p + '%') + '</span><span>風最大 ' + Math.round(f.w) + ' km/h（' + windAt + ' 點）</span></p>' : '') + '</div>' + ch.html;
+      box.querySelector('.wxv')._g = ch;
       if (page) el.querySelector('.wx-big').innerHTML = '<b>' + Math.round(hi) + '°</b><span>' + Math.round(lo) + '°</span>';
     }
     function render() {
@@ -210,6 +243,21 @@
       if (b.parentNode.classList.contains('loc')) el._loc = b.dataset.v; else el._day = b.dataset.v;
       draw(el);
     });
+    // a finger (or the mouse) on the picture reads that hour
+    function read(e) {
+      var v = e.target.closest ? e.target.closest('.wxv') : null, g = v && v._g; if (!g) return;
+      var i = Math.max(0, Math.min(23, Math.round((e.clientX - v.getBoundingClientRect().left - g.px) / g.st))), x = g.X(i), y = g.Y(g.T[i]), h = g.h && g.h[i];
+      var cur = v.querySelector('.cur'), ln = cur.firstChild, dot = cur.lastChild, b = v.querySelector('.wxbub');
+      ln.setAttribute('x1', x); ln.setAttribute('x2', x); ln.setAttribute('y1', y); dot.setAttribute('cx', x); dot.setAttribute('cy', y);
+      b.innerHTML = '<b>' + i + '點　' + Math.round(g.T[i]) + '°</b>' + (h ? '<span>降雨 ' + (h[2] == null ? '–' : h[2] + '%') + '</span><span>風 ' + h[4] + ' km/h</span>' : '');
+      cur.style.display = ''; b.hidden = false;
+      b.style.left = Math.max(0, Math.min(g.W - b.offsetWidth, x - b.offsetWidth / 2)) + 'px';
+      clearTimeout(v._t); v._t = setTimeout(function () { cur.style.display = 'none'; b.hidden = true; }, 4000);
+    }
+    document.addEventListener('pointerdown', read);
+    document.addEventListener('pointermove', read);
+    var wide = window.innerWidth;
+    window.addEventListener('resize', function () { if (window.innerWidth !== wide) { wide = window.innerWidth; render(); } });
     function load() {
       if (busy || !navigator.onLine || Date.now() - stamp < 3600 * 1000) return;
       busy = true;
