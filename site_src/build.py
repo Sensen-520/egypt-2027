@@ -378,6 +378,19 @@ CLIMATE = {
  'sharm':    dict(n='沙姆沙伊赫', lat=27.97, lon=34.36, hi=21.8, lo=11.9, am=12.6, pm=21.6, ev=16.2, cold=8.5, warm=25.5, rain=0.5,
                  tip='白天溫和，晚上要一件外套。'),
 }
+# January averages for every hour 0–23, same years, same source: shown until the forecast reaches a date
+HOURS = {
+ 'cairo': [11.5, 11.1, 10.9, 10.6, 10.2, 9.9, 9.6, 9.4, 10.9, 13.4, 15.7, 17.4, 18.6, 19.4, 19.5, 19.6, 19.1, 17.5, 15.8, 15, 14.2, 13.5, 12.7, 12.1],
+ 'bahariya': [10.5, 9.9, 9.5, 9, 8.5, 8, 7.6, 7.2, 8.1, 10.3, 12.9, 15, 16.6, 17.6, 18.2, 18.4, 18.1, 17.2, 15.6, 14.6, 13.7, 12.8, 12, 11.3],
+ 'white': [10.5, 9.8, 9.4, 8.8, 8.2, 7.7, 7.3, 6.8, 7, 8.6, 10.7, 12.7, 14.7, 16.2, 17.5, 18.2, 18.2, 17.3, 15.7, 14.7, 13.8, 12.9, 12.1, 11.3],
+ 'aswan': [13.8, 12.9, 12.3, 11.5, 10.7, 10, 9.4, 9.2, 11.2, 13.8, 16.3, 18.4, 20.1, 21.3, 22.2, 22.7, 22.5, 21.5, 19.9, 18.8, 17.8, 16.8, 15.8, 14.7],
+ 'abusimbel': [13.4, 12.6, 12, 11.2, 10.6, 10, 9.4, 9.1, 11.1, 13.9, 16.3, 18.1, 19.6, 20.7, 21.7, 22.1, 22, 21.1, 19.3, 18.1, 17, 16.1, 15.1, 14.2],
+ 'luxor': [12.7, 12.1, 11.8, 11.2, 10.8, 10.3, 9.9, 9.7, 11.8, 14.6, 16.9, 18.8, 20.3, 21.4, 22, 22.2, 21.7, 19.9, 17.8, 16.7, 15.7, 15, 14.2, 13.4],
+ 'hurghada': [15.3, 15, 15, 14.7, 14.4, 14.1, 13.9, 13.8, 15.3, 17, 18.4, 19.4, 20.1, 20.6, 20.6, 20.7, 20.3, 19.5, 18.7, 18.1, 17.3, 16.7, 16.1, 15.7],
+ 'dahab': [15.4, 14.9, 14.7, 14.5, 14.1, 13.7, 13.5, 13.6, 15.6, 17.5, 18.6, 19.4, 19.8, 20, 20.2, 20.1, 19.8, 19.2, 18.7, 18.1, 17.5, 16.9, 16.4, 15.8],
+ 'sinai': [-0.1, -0.5, -0.5, -0.9, -1.2, -1.3, -1.3, -1.4, 0.7, 3.5, 5.2, 6.3, 7, 7.3, 7.4, 7.1, 6.3, 4.9, 3.7, 2.7, 1.9, 1.2, 0.7, 0.2],
+ 'sharm': [14.4, 13.9, 13.7, 13.5, 13.2, 12.9, 12.6, 12.5, 15.1, 18, 19.3, 20.2, 21, 21.4, 21.6, 21.5, 20.9, 19.9, 18.8, 17.9, 17, 16.2, 15.6, 15],
+}
 DAYLOC = {'2027-01-04': None, '2027-01-05': 'cairo', '2027-01-06': 'cairo', '2027-01-07': 'white', '2027-01-08': 'white',
           '2027-01-09': 'cairo', '2027-01-10': 'abusimbel', '2027-01-11': 'luxor', '2027-01-12': 'luxor', '2027-01-13': 'hurghada',
           '2027-01-14': 'dahab', '2027-01-15': 'sinai', '2027-01-16': 'dahab', '2027-01-17': 'dahab', '2027-01-18': 'dahab',
@@ -388,7 +401,13 @@ WHEN = {'cairo': '1/5–1/6、1/9、1/20–1/21', 'bahariya': '1/7 中午', 'whi
 PAGE_LOC = {'d0113': ['luxor', 'hurghada'], 'd0114': ['hurghada', 'dahab'], 'd0115': ['dahab', 'sinai'], 'd0118': ['dahab', 'sharm'], 'd0121': ['cairo'], 'd0110': ['abusimbel', 'aswan'], 'd0111': ['aswan', 'luxor'], 'd0112': ['luxor'], 'd0104': ['cairo'], 'd0105': ['cairo'], 'd0106': ['cairo'], 'd0107': ['white'], 'd0109': ['cairo', 'aswan'], 'd0120': ['cairo']}
 PAGE_DATES = {'d0113': ['2027-01-13'], 'd0114': ['2027-01-14'], 'd0115': ['2027-01-15', '2027-01-16'], 'd0118': ['2027-01-17', '2027-01-18', '2027-01-19'], 'd0121': ['2027-01-21'], 'd0110': ['2027-01-10'], 'd0111': ['2027-01-11'], 'd0112': ['2027-01-12'], 'd0104': ['2027-01-05'], 'd0105': ['2027-01-05'], 'd0106': ['2027-01-06'], 'd0107': ['2027-01-07', '2027-01-08'],
               'd0109': ['2027-01-09'], 'd0120': ['2027-01-20']}
-WX_JS = 'window.WX=' + json.dumps({'climate': CLIMATE, 'dayloc': DAYLOC}, ensure_ascii=False) + ';'
+# dates shown per place on the weather page, and where a day page needs fewer dates than PAGE_DATES
+def _jan(*d): return [f'2027-01-{x:02d}' for x in d]
+LOC_DATES = {'cairo': _jan(5, 6, 9, 20, 21), 'bahariya': _jan(7), 'white': _jan(7, 8), 'aswan': _jan(9, 10, 11), 'abusimbel': _jan(10),
+             'luxor': _jan(11, 12), 'hurghada': _jan(13, 14), 'dahab': _jan(14, 15, 16, 17, 18, 19), 'sinai': _jan(15, 16), 'sharm': _jan(19)}
+PAGE_LOC_DATES = {('d0118', 'sharm'): _jan(19)}
+WX_JS = 'window.WX=' + json.dumps({'climate': {k: dict(n=c['n'], lat=c['lat'], lon=c['lon'], hi=c['hi'], lo=c['lo'], h=HOURS[k]) for k, c in CLIMATE.items()}}, ensure_ascii=False, separators=(',', ':')) + ';'
+def wx_set(d): return html.escape(json.dumps(d, separators=(',', ':')))
 
 # ---------------------------------------------------------------- icons (inline SVG sprite)
 ICONS = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -405,6 +424,11 @@ ICONS = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true
 <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/><path d="M17 3.5l.6 1.4 1.4.6-1.4.6L17 7.5l-.6-1.4-1.4-.6 1.4-.6Z"/></symbol>
 <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18.5a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.3 1.6A3.8 3.8 0 0 1 17.5 18.5Z"/></symbol>
 <symbol id="i-rain" viewBox="0 0 24 24"><path d="M7 15a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.3 1.6A3.8 3.8 0 0 1 17.5 15Z"/><path d="M8 18l-1 3M12 18l-1 3M16 18l-1 3"/></symbol>
+<symbol id="i-pcd" viewBox="0 0 24 24"><path d="M5.4 12.2A4 4 0 1 1 12.9 8.6"/><path d="M9 2.2v1.6M3.3 4.6l1.1 1.1M1.4 10.2H3M14.7 4.6l-1.1 1.1"/><path d="M9.3 20a3.7 3.7 0 0 1-.4-7.4 5 5 0 0 1 9.4 1.3A3.1 3.1 0 0 1 18 20Z"/></symbol>
+<symbol id="i-pcn" viewBox="0 0 24 24"><path d="M5.6 12.6A5 5 0 0 1 8.3 3a4.6 4.6 0 0 0 5.2 5.6"/><path d="M9.3 20a3.7 3.7 0 0 1-.4-7.4 5 5 0 0 1 9.4 1.3A3.1 3.1 0 0 1 18 20Z"/></symbol>
+<symbol id="i-fog" viewBox="0 0 24 24"><path d="M7 14a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.3 1.6A3.8 3.8 0 0 1 17.5 14Z"/><path d="M4 17.5h16M7 21h10"/></symbol>
+<symbol id="i-snow" viewBox="0 0 24 24"><path d="M7 14a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.3 1.6A3.8 3.8 0 0 1 17.5 14Z"/><path d="M8.5 17.2v4M6.8 18.2l3.4 2M10.2 18.2l-3.4 2M15.5 17.2v4M13.8 18.2l3.4 2M17.2 18.2l-3.4 2"/></symbol>
+<symbol id="i-storm" viewBox="0 0 24 24"><path d="M7 14a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.3 1.6A3.8 3.8 0 0 1 17.5 14Z"/><path d="M12.8 12.5 10 17h4l-2.6 4.5"/></symbol>
 <symbol id="i-plane" viewBox="0 0 24 24"><path d="M10.5 21l1.8-.6 1.2-6.9 6.2-2.2c1.3-.5 1.3-2.3 0-2.6l-6.2-1.1L12.3 1.6 10.5 1l.4 6.2-5 2-2.3-2.1L2 7.4l1.6 3.6L2 14.6l1.6.3 2.3-2.1 5 2Z"/></symbol>
 <symbol id="i-cross" viewBox="0 0 24 24"><path d="M12 2v20M6 8h12"/></symbol>
 <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h7"/></symbol>
@@ -483,14 +507,9 @@ def wx_strip(pid):
     locs = PAGE_LOC.get(pid)
     if not locs:
         return ''
-    cards = ''
-    for k in locs:
-        c = CLIMATE[k]
-        cards += (f'<div class="wx-mini" data-loc="{k}" data-dates="{",".join(PAGE_DATES[pid])}">'
-                  f'<div class="wx-mini-h"><b>{html.escape(c["n"])}</b><em class="wx-tag">一月平均</em></div>'
-                  f'<div class="wx-row"><span>{ic("dawn")}早上 <b>{c["am"]:.0f}°</b></span><span>{ic("noon")}下午 <b>{c["pm"]:.0f}°</b></span><span>{ic("moon")}晚上 <b>{c["ev"]:.0f}°</b></span></div>'
-                  f'<div class="wx-live"></div></div>')
-    return f'<section class="wxbox">{sec("天氣", "sun")}{cards}<p class="hint"><a href="weather.html">看每個地方的天氣與穿著 ›</a></p></section>'
+    days = {k: PAGE_LOC_DATES.get((pid, k), PAGE_DATES[pid]) for k in locs}
+    return (f'<section class="wxbox">{sec("天氣", "sun")}<div class="wx-mini" data-set="{wx_set(days)}"><div class="wx-hrs"></div></div>'
+            f'<p class="hint"><span class="wx-upd"></span><a href="weather.html">看每個地方的天氣與穿著 ›</a></p></section>')
 
 exec(open(f'{HERE}/flights_part.py', encoding='utf-8').read())
 exec(open(f'{HERE}/special_pages.py', encoding='utf-8').read())
@@ -570,27 +589,20 @@ for i, (pid, src, label, hero) in enumerate(PAGES):
 
 # ---------------------------------------------------------------- weather page
 order = ['cairo', 'bahariya', 'white', 'aswan', 'abusimbel', 'luxor', 'hurghada', 'dahab', 'sinai', 'sharm']
-tmin, tmax = -8, 28
-def bar(lo, hi):
-    l = (lo - tmin) / (tmax - tmin) * 100; w = (hi - lo) / (tmax - tmin) * 100
-    return f'<div class="trange"><i style="left:{l:.1f}%;width:{w:.1f}%"></i></div>'
 wcards = ''
 for k in order:
     c = CLIMATE[k]
-    wcards += f'''<article class="wx" id="{k}" data-loc="{k}" data-t="{html.escape(c["n"])} 天氣">
+    wcards += f'''<article class="wx" id="{k}" data-set="{wx_set({k: LOC_DATES[k]})}" data-t="{html.escape(c["n"])} 天氣">
 <header><div><h3>{html.escape(c["n"])}</h3><p class="wx-when">{WHEN[k]}</p></div><div class="wx-big"><b>{c["hi"]:.0f}°</b><span>{c["lo"]:.0f}°</span></div></header>
-{bar(c["lo"], c["hi"])}
-<div class="wx-row"><span>{ic("dawn")}早上 6 點<b>{c["am"]:.0f}°</b></span><span>{ic("noon")}下午 2 點<b>{c["pm"]:.0f}°</b></span><span>{ic("moon")}晚上 9 點<b>{c["ev"]:.0f}°</b></span></div>
-<p class="wx-extra">比較冷的夜晚會到 <b>{c["cold"]:.0f}°C</b>，比較熱的白天到 <b>{c["warm"]:.0f}°C</b>；一月平均下雨 {c["rain"]:.1f} 天。</p>
+<div class="wx-hrs"></div>
+<p class="wx-extra">一月平均 <b>{c["hi"]:.0f}° / {c["lo"]:.0f}°</b>；比較冷的夜晚會到 <b>{c["cold"]:.0f}°C</b>，比較熱的白天到 <b>{c["warm"]:.0f}°C</b>，平均下雨 {c["rain"]:.1f} 天。</p>
 <p class="wx-tip">{ic("scarab")}<span>{html.escape(c["tip"])}</span></p>
-<div class="wx-live"></div>
 </article>'''
 weather_body = f'''<div class="hero plain sunbg"><div class="hero-in"><p class="kicker">{ic("sun")}WEATHER</p><h1>天氣與穿著</h1></div></div>
 <main class="wrap">
-<section class="wx-intro"><p>下面是每個地方<b>一月的平均溫度</b>，用過去 10 年（2016–2025）的逐時資料算出來的：平均最高、最低溫，還有早上 6 點、下午 2 點、晚上 9 點大概幾度。</p>
-<p>出發前 16 天內（大約 12/20 起），每張卡片會自動多一塊<b>即時預報</b>，顯示你們在那裡那幾天的預報。</p>
-<p class="hint" id="wx-status"></p></section>
-<div class="wx-legend"><span>{ic("dawn")}清晨</span><span>{ic("noon")}午後</span><span>{ic("moon")}夜晚</span><span class="lg-bar"><i></i>最低 → 最高</span></div>
+<section class="wx-intro"><p>每個地方在你們去的那幾天，<b>一整天每個小時</b>的天氣。打開網頁會自動更新；還沒有預報的日期先顯示一月平均。</p>
+<p class="hint"><span class="wx-upd"></span></p></section>
+<div class="wx-legend"><span class="lg-bar"><i></i>冷 → 熱</span><span><u>40%</u>降雨機率</span></div>
 {wcards}
 <p class="hint">資料來源：Open-Meteo（ERA5 歷史資料與預報）。平均值是大範圍網格算出來的，沙漠、山頂的實際溫度常常更冷，尤其是日出前。</p>
 {divider()}
