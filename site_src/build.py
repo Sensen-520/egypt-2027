@@ -409,6 +409,9 @@ PAGE_LOC_DATES = {('d0118', 'sharm'): _jan(19)}
 WX_JS = 'window.WX=' + json.dumps({'climate': {k: dict(n=c['n'], lat=c['lat'], lon=c['lon'], hi=c['hi'], lo=c['lo'], h=HOURS[k]) for k, c in CLIMATE.items()}}, ensure_ascii=False, separators=(',', ':')) + ';'
 def wx_set(d): return html.escape(json.dumps(d, separators=(',', ':')))
 
+# a page always asks for the script and styles it was built with, never an older copy the phone still holds
+FILE_V = {f: hashlib.md5(open(f'{HERE}/{f}', 'rb').read()).hexdigest()[:8] for f in ('style.css', 'app.js')}
+
 # ---------------------------------------------------------------- icons (inline SVG sprite)
 ICONS = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="i-pyr" viewBox="0 0 24 24"><path d="M12 3 22 20H2Z"/><path d="M12 3l3.5 17"/><path d="M5.5 14h13M8.5 9h7"/></symbol>
@@ -482,7 +485,7 @@ def shell(pid, title, body, extra_head=''):
 <link rel="icon" href="icon.png?v=3"><link rel="apple-touch-icon" href="icon.png?v=3">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 {FONTS}
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v={FILE_V["style.css"]}">
 {extra_head}</head><body data-page="{pid}">
 {ICONS}
 <header class="bar"><a class="home" href="{"index.html" if pid == "index" else "index.html#from-" + pid}" aria-label="回首頁">{ic("pyr")}<span>首頁</span></a><span class="bar-t">{"" if pid == "index" else html.escape(title)}</span>
@@ -494,7 +497,7 @@ def shell(pid, title, body, extra_head=''):
 <div id="lb" class="lb" hidden><button class="lb-x" aria-label="關閉">✕</button><button class="lb-p" aria-label="上一張">‹</button><button class="lb-n" aria-label="下一張">›</button><figure><img alt=""><figcaption></figcaption></figure></div>
 {'' if pid == 'index' else '<button class="backbtn" type="button" aria-label="回上一頁" onclick="if(history.length>1&&document.referrer.indexOf(location.host)>-1)history.back();else location.href=\'index.html\'"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span>上一頁</span></button>'}
 <script>{WX_JS}</script>
-<script src="app.js"></script>
+<script src="app.js?v={FILE_V["app.js"]}"></script>
 </body></html>'''
 
 LEAF = ('<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">'
