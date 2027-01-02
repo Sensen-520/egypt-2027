@@ -114,80 +114,136 @@
   }
 
 
-  // ---------- weather (Open-Meteo live forecast, cached for offline)
+  // ---------- weather (Open-Meteo live forecast for every hour, cached for offline)
   (function () {
     var WX = window.WX; if (!WX) return;
-    var C = WX.climate, keys = Object.keys(C);
-    var EXTRA = { bahariya: ['2027-01-07'], aswan: ['2027-01-09', '2027-01-10', '2027-01-11'], sharm: ['2027-01-19'], white: [], abusimbel: [] };
-    function tripDates(loc) {
-      var out = (EXTRA[loc] || []).slice();
-      Object.keys(WX.dayloc).forEach(function (d) { if (WX.dayloc[d] === loc && out.indexOf(d) < 0) out.push(d); });
-      return out.sort();
+    var C = WX.climate, keys = Object.keys(C), KEY = 'wx-fc2', FROM = '2027-01-04', TO = '2027-01-22';
+    var data = {}, stamp = 0, busy = false;
+    function svg(n) { return '<svg class="ic" aria-hidden="true"><use href="#i-' + n + '"/></svg>'; }
+    function sky(c, day) {
+      if (c <= 1) return day ? 'noon' : 'moon';
+      if (c === 2) return day ? 'pcd' : 'pcn';
+      if (c === 3) return 'cloud';
+      if (c <= 48) return 'fog';
+      if ((c >= 71 && c <= 77) || c === 85 || c === 86) return 'snow';
+      return c >= 95 ? 'storm' : 'rain';
     }
-    function icon(code) {
-      var n = code <= 1 ? 'noon' : (code >= 51 && code <= 67) || (code >= 80 && code <= 99) ? 'rain' : 'cloud';
-      return '<svg class="ic" aria-hidden="true"><use href="#i-' + n + '"/></svg>';
+    // one phrase for the day, from its hours (the daily code only names the worst hour)
+    function word(h) {
+      var k = h.map(function (x) { return sky(x[1], 1); });
+      if (k.indexOf('storm') >= 0) return '可能有雷雨';
+      if (k.indexOf('snow') >= 0) return '可能下雪';
+      if (k.indexOf('rain') >= 0) return '可能下雨';
+      var day = k.slice(7, 18), n = function (names) { return day.filter(function (x) { return names.indexOf(x) >= 0; }).length / day.length; };
+      if (n(['fog']) > 0.4) return '有霧';
+      if (n(['cloud']) > 0.6) return '陰天';
+      var c = n(['cloud', 'pcd', 'fog']);
+      return c > 0.5 ? '多雲' : c > 0.15 ? '晴時多雲' : '晴天';
+    }
+    // cold blue → turquoise → gold → warm orange
+    var STOPS = [[-5, 111, 155, 255], [8, 127, 224, 212], [18, 241, 210, 122], [28, 233, 137, 79]];
+    function tint(t) {
+      if (t <= STOPS[0][0]) return STOPS[0].slice(1).join(',');
+      for (var i = 1; i < STOPS.length; i++) {
+        var a = STOPS[i - 1], b = STOPS[i];
+        if (t <= b[0]) { var k = (t - a[0]) / (b[0] - a[0]); return [1, 2, 3].map(function (j) { return Math.round(a[j] + (b[j] - a[j]) * k); }).join(','); }
+      }
+      return STOPS[STOPS.length - 1].slice(1).join(',');
     }
     function md(d) { return (+d.slice(5, 7)) + '/' + (+d.slice(8, 10)); }
-    function cairoToday() {
-      return new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    function wd(d) { return '日一二三四五六'.charAt(new Date(d + 'T12:00:00Z').getUTCDay()); }
+    function cairo() {
+      var p = {};
+      new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' })
+        .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+      return { d: p.year + '-' + p.month + '-' + p.day, h: +p.hour };
     }
-    function row(d, f, label) {
-      return '<div class="fc"><span class="d">' + (label || md(d)) + '</span>' + icon(f.c) +
-        '<span class="t"><b>' + Math.round(f.hi) + '°</b> / <span>' + Math.round(f.lo) + '°</span></span>' +
-        '<span class="p">降雨 ' + (f.p == null ? '–' : f.p + '%') + '・風 ' + Math.round(f.w) + ' km/h</span></div>';
-    }
-    function apply(data, stamp) {
-      var today = cairoToday();
-      document.querySelectorAll('.dc-wx[data-loc]').forEach(function (el) {
-        var f = data[el.dataset.loc] && data[el.dataset.loc][el.dataset.date];
-        if (f && f.hi != null && f.lo != null) { el.textContent = '預報 ' + Math.round(f.hi) + '° / ' + Math.round(f.lo) + '°'; el.classList.add('live'); }
-      });
-      document.querySelectorAll('.wx-mini[data-loc]').forEach(function (el) {
-        var d = data[el.dataset.loc] || {}, html = '';
-        el.dataset.dates.split(',').forEach(function (dt) { if (d[dt] && d[dt].hi != null) html += row(dt, d[dt]); });
-        if (html) {
-          el.querySelector('.wx-live').innerHTML = '<div class="fc-h">即時預報</div>' + html;
-          var tag = el.querySelector('.wx-tag'); tag.textContent = '有預報了'; tag.classList.add('live');
+    function grid(f, avg, now) {
+      var out = '';
+      ['凌晨', '上午', '下午', '晚上'].forEach(function (lab, r) {
+        out += '<i class="wxl">' + lab + '</i>';
+        for (var i = r * 6; i < r * 6 + 6; i++) {
+          var x = f && f.h[i], t = x ? x[0] : avg[i];
+          out += '<span class="wxc' + (now < 0 ? '' : i === now ? ' wxnow' : i < now ? ' wxgone' : '') + '" style="--c:' + tint(t) + '"><small>' + i + '點</small><span>' +
+            (x ? svg(sky(x[1], x[3])) : '') + '<b>' + Math.round(t) + '°</b></span>' + (x && x[2] >= 20 ? '<u>' + x[2] + '%</u>' : '') + '</span>';
         }
       });
-      document.querySelectorAll('.wx[data-loc]').forEach(function (el) {
-        var loc = el.dataset.loc, d = data[loc] || {}, html = '';
-        tripDates(loc).forEach(function (dt) { if (d[dt] && d[dt].hi != null) html += row(dt, d[dt]); });
-        if (html) html = '<div class="fc-h">你們在這裡的那幾天：即時預報</div>' + html;
-        else if (d[today]) html = '<div class="fc-h">現在這裡的天氣（今天 ' + md(today) + ' 的預報）</div>' + row(today, d[today], '今天');
-        el.querySelector('.wx-live').innerHTML = html;
-      });
-      var st = document.getElementById('wx-status');
-      if (st && stamp) {
-        var t = new Date(stamp);
-        st.textContent = '預報更新時間：' + (t.getMonth() + 1) + '/' + t.getDate() + ' ' + String(t.getHours()).padStart(2, '0') + ':' + String(t.getMinutes()).padStart(2, '0') + (navigator.onLine ? '' : '（離線，顯示上次的資料）');
-      }
+      return '<div class="wxg">' + out + '</div>';
     }
-    var cached = null;
-    try { cached = JSON.parse(localStorage.getItem('wx-fc') || 'null'); } catch (e) {}
-    if (cached && cached.data) apply(cached.data, cached.t);
-    if (!navigator.onLine || (cached && Date.now() - cached.t < 2 * 3600 * 1000)) return;
-    var lat = keys.map(function (k) { return C[k].lat; }).join(','), lon = keys.map(function (k) { return C[k].lon; }).join(',');
-    var el = keys.map(function (k) { return k === 'sinai' ? 2285 : 'nan'; }).join(',');
-    fetch('https://api.open-meteo.com/v1/forecast?latitude=' + lat + '&longitude=' + lon + '&elevation=' + el +
-      '&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code,wind_speed_10m_max&forecast_days=16&timezone=Africa%2FCairo')
-      .then(function (r) { return r.json(); })
-      .then(function (arr) {
-        if (!Array.isArray(arr)) arr = [arr];
-        var data = {};
-        arr.forEach(function (res, i) {
-          var dd = res.daily, o = {};
-          dd.time.forEach(function (t, j) {
-            if (dd.temperature_2m_max[j] == null || dd.temperature_2m_min[j] == null) return;  // last forecast day can come back empty
-            o[t] = { hi: dd.temperature_2m_max[j], lo: dd.temperature_2m_min[j], p: dd.precipitation_probability_max[j], c: dd.weather_code[j], w: dd.wind_speed_10m_max[j] };
+    function pills(cls, items, on, label) {
+      return '<div class="wxp ' + cls + '">' + items.map(function (v) {
+        return '<button type="button" data-v="' + v + '" aria-pressed="' + (v === on) + '">' + label(v) + '</button>';
+      }).join('') + '</div>';
+    }
+    function draw(el) {
+      var set = el._set || (el._set = JSON.parse(el.dataset.set)), places = Object.keys(set), now = cairo();
+      var loc = el._loc || (el._loc = places[0]), days = set[loc];
+      var d = days.indexOf(el._day) >= 0 ? el._day : days.indexOf(now.d) >= 0 ? now.d : days.filter(function (x) { return x > now.d; })[0] || days[0];
+      var f = data[loc] && data[loc][d], c = C[loc], hi = f ? f.hi : c.hi, lo = f ? f.lo : c.lo, page = el.classList.contains('wx');
+      var head = page ? '' : places.length > 1 ? pills('loc', places, loc, function (k) { return C[k].n.split('（')[0]; }) : '<b class="wxn">' + c.n + '</b>';
+      var temp = page ? '' : '<span class="wxt"><b>' + Math.round(hi) + '°</b> / <i>' + Math.round(lo) + '°</i></span>';
+      var tag = '<em class="wx-tag' + (f ? ' live">即時預報' : '">一月平均') + '</em>';
+      var date = days.length > 1 ? '' : '<b class="wxday">' + md(d) + '（' + wd(d) + '）</b>';
+      var windAt = f ? f.h.reduce(function (m, x, i) { return x[4] > f.h[m][4] ? i : m; }, 0) : 0;
+      el.querySelector('.wx-hrs').innerHTML = (head ? '<div class="wxh">' + head + tag + '</div>' : '') +
+        (days.length > 1 ? pills('day', days, d, function (x) { return md(x) + '<small>' + wd(x) + '</small>'; }) : '') +
+        '<div class="wxs"><p>' + date + (f ? '<span>' + word(f.h) + '</span>' : '<span>預報還沒出來</span>') + temp + (page ? tag : '') + '</p>' +
+        (f ? '<p class="wxr">降雨 ' + (f.p == null ? '–' : f.p + '%') + '　風最大 ' + Math.round(f.w) + ' km/h（' + windAt + ' 點）</p>' : '') + '</div>' +
+        grid(f, c.h, d === now.d ? now.h : -1);
+      if (page) el.querySelector('.wx-big').innerHTML = '<b>' + Math.round(hi) + '°</b><span>' + Math.round(lo) + '°</span>';
+    }
+    function render() {
+      document.querySelectorAll('.dc-wx[data-loc]').forEach(function (el) {
+        var f = data[el.dataset.loc] && data[el.dataset.loc][el.dataset.date];
+        if (f) { el.textContent = '預報 ' + Math.round(f.hi) + '° / ' + Math.round(f.lo) + '°'; el.classList.add('live'); }
+      });
+      document.querySelectorAll('[data-set]').forEach(draw);
+      if (!stamp) return;
+      var t = new Date(stamp), two = function (n) { return String(n).padStart(2, '0'); };
+      document.querySelectorAll('.wx-upd').forEach(function (el) {
+        el.textContent = '預報更新：' + (t.getMonth() + 1) + '/' + t.getDate() + ' ' + two(t.getHours()) + ':' + two(t.getMinutes()) + (navigator.onLine ? '' : '（離線，這是上次的資料）');
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('.wxp button'); if (!b) return;
+      var el = b.closest('[data-set]');
+      if (b.parentNode.classList.contains('loc')) el._loc = b.dataset.v; else el._day = b.dataset.v;
+      draw(el);
+    });
+    function load() {
+      if (busy || !navigator.onLine || Date.now() - stamp < 3600 * 1000) return;
+      busy = true;
+      var all = function (f) { return keys.map(f).join(','); };
+      fetch('https://api.open-meteo.com/v1/forecast?latitude=' + all(function (k) { return C[k].lat; }) + '&longitude=' + all(function (k) { return C[k].lon; }) +
+        '&elevation=' + all(function (k) { return k === 'sinai' ? 2285 : 'nan'; }) +
+        '&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max' +
+        '&hourly=temperature_2m,weather_code,precipitation_probability,is_day,wind_speed_10m&forecast_days=16&timezone=Africa%2FCairo')
+        .then(function (r) { if (!r.ok) throw r.status; return r.json(); })
+        .then(function (arr) {
+          (Array.isArray(arr) ? arr : [arr]).forEach(function (res, i) {
+            var D = res.daily, H = res.hourly, o = data[keys[i]] = data[keys[i]] || {};   // days already gone keep their last forecast
+            D.time.forEach(function (day, j) {
+              var hi = D.temperature_2m_max[j], lo = D.temperature_2m_min[j], s = H.time.indexOf(day + 'T00:00');
+              if (day < FROM || day > TO || hi == null || lo == null || s < 0) return;
+              var T = H.temperature_2m.slice(s, s + 24);
+              if (T.length < 24 || T.indexOf(null) >= 0) return;   // the last forecast day can come back half empty
+              // far-off days only have a value every few hours and miss the coldest moment: stretch them to the day's own low and high
+              var a = Math.min.apply(null, T), b = Math.max.apply(null, T), k = b > a ? (hi - lo) / (b - a) : 1;
+              o[day] = { hi: hi, lo: lo, p: D.precipitation_probability_max[j], w: D.wind_speed_10m_max[j], h: T.map(function (v, n) {
+                return [Math.round((lo + (v - a) * k) * 10) / 10, H.weather_code[s + n], H.precipitation_probability[s + n], H.is_day[s + n], Math.round(H.wind_speed_10m[s + n])];
+              }) };
+            });
           });
-          data[keys[i]] = o;
-        });
-        var rec = { t: Date.now(), data: data };
-        try { localStorage.setItem('wx-fc', JSON.stringify(rec)); } catch (e) {}
-        apply(data, rec.t);
-      }).catch(function () {});
+          stamp = Date.now();
+          try { localStorage.setItem(KEY, JSON.stringify({ t: stamp, data: data })); localStorage.removeItem('wx-fc'); } catch (e) {}
+          render();
+        }).catch(function () {}).then(function () { busy = false; });
+    }
+    try { var c0 = JSON.parse(localStorage.getItem(KEY) || 'null'); if (c0 && c0.data) { data = c0.data; stamp = c0.t; } } catch (e) {}
+    render(); load();
+    // a page left open on the phone refreshes when it is looked at again
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) { render(); load(); } });
+    window.addEventListener('online', load);
   })();
 
   // ---------- save everything for offline
