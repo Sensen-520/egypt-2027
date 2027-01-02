@@ -603,9 +603,8 @@ for k in order:
 </article>'''
 weather_body = f'''<div class="hero plain sunbg"><div class="hero-in"><p class="kicker">{ic("sun")}WEATHER</p><h1>天氣與穿著</h1></div></div>
 <main class="wrap">
-<section class="wx-intro"><p>每個地方在你們去的那幾天，<b>一整天每個小時</b>的天氣。打開網頁會自動更新；還沒有預報的日期先顯示一月平均。</p>
+<section class="wx-intro"><p>每個地方在你們去的那幾天，<b>一整天</b>的天氣。手指在圖上左右滑，可以看每個小時。打開網頁會自動更新；還沒有預報的日期先顯示一月平均。</p>
 <p class="hint"><span class="wx-upd"></span></p></section>
-<div class="wx-legend"><span class="lg-bar"><i></i>冷 → 熱</span><span><u>40%</u>降雨機率</span></div>
 {wcards}
 <p class="hint">資料來源：Open-Meteo（ERA5 歷史資料與預報）。平均值是大範圍網格算出來的，沙漠、山頂的實際溫度常常更冷，尤其是日出前。</p>
 {divider()}
